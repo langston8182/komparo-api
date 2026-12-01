@@ -42,7 +42,7 @@ Aucune dépendance de scraping (Cheerio, Playwright…) n'a été ajoutée : les
 | GymPulse | Komparo | Raison |
 |---|---|---|
 | Node.js 20 | **Node.js 22**, `arm64` | Node 20 en fin de vie sur Lambda (avril 2026) ; Graviton ≈ 20 % moins cher. Serverless v3 émet un simple avertissement de schéma (`configValidationMode: warn`). |
-| Pool Cognito créé à la main (IDs en dur dans `custom.cognito`) | Pool **Cognito Lite** + client créés par le stack (`resources`) | Infrastructure as Code reproductible ; création d'utilisateur réservée à l'administrateur (utilisateur unique). |
+| Pool Cognito créé à la main (IDs en dur dans `custom.cognito`) | **Identique** : pool créé à la main avec Google, identifiants dans `custom.cognito` | Choix de l'utilisateur ; le client n'autorise aucun mot de passe. Tout compte Google peut obtenir un jeton. |
 | Pas de limite de débit | Throttling HTTP API (5 req/s, rafale 10) + `reservedConcurrency` sur les routes coûteuses | Maîtrise du budget et respect des sources externes. |
 | Rétention de logs par défaut (illimitée) | 3 jours (dev) / 14 jours (prod) | Coût CloudWatch. |
 | `console.error` seul | Logs JSON structurés + `x-correlation-id` (`utils/logger.ts`) | Exigence d'observabilité (recherches, collecteurs, durées, résultats partiels). |

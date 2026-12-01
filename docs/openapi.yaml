@@ -11,7 +11,7 @@ info:
     2026-11-30) : leurs sources sont signalées UNAVAILABLE, jamais simulées.
 
 
-    Authentification : `Authorization: Bearer <jeton d'accès Cognito>` (sauf /v1/health et /v1/openapi.json). En stage
+    Authentification : `Authorization: Bearer <jeton d'accès Cognito>`, obtenu par la connexion Google (code + PKCE) (sauf /v1/health et /v1/openapi.json). En stage
     dev uniquement, l'en-tête `x-user-id` est accepté.
 
 

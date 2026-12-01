@@ -3,7 +3,7 @@
   "info": {
     "title": "Komparo API",
     "version": "1.0.0",
-    "description": "Comparateur de prix alimentaires à la demande (V1). Magasins : OpenStreetMap. Prix : prospectus E.Leclerc du magasin (produits des catalogues en cours, période de validité indiquée) et Open Prices (Open Food Facts, relevés participatifs datés et vérifiables). Les Drive E.Leclerc, Carrefour et Super U bloquent l'accès automatisé (test du 2026-11-30) : leurs sources sont signalées UNAVAILABLE, jamais simulées.\n\nAuthentification : `Authorization: Bearer <jeton d'accès Cognito>` (sauf /v1/health et /v1/openapi.json). En stage dev uniquement, l'en-tête `x-user-id` est accepté.\n\nChaque réponse porte un en-tête `x-correlation-id` (repris de la requête s'il est fourni)."
+    "description": "Comparateur de prix alimentaires à la demande (V1). Magasins : OpenStreetMap. Prix : prospectus E.Leclerc du magasin (produits des catalogues en cours, période de validité indiquée) et Open Prices (Open Food Facts, relevés participatifs datés et vérifiables). Les Drive E.Leclerc, Carrefour et Super U bloquent l'accès automatisé (test du 2026-11-30) : leurs sources sont signalées UNAVAILABLE, jamais simulées.\n\nAuthentification : `Authorization: Bearer <jeton d'accès Cognito>`, obtenu par la connexion Google (code + PKCE) (sauf /v1/health et /v1/openapi.json). En stage dev uniquement, l'en-tête `x-user-id` est accepté.\n\nChaque réponse porte un en-tête `x-correlation-id` (repris de la requête s'il est fourni)."
   },
   "servers": [
     {

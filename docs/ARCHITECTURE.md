@@ -90,8 +90,8 @@ Le cache tient compte du magasin exact et de la requête normalisée, et conserv
 ## Sécurité
 
 - Chaque route, sauf `/v1/health` et `/v1/openapi.json`, exige un jeton d'accès **Cognito** vérifié dans la Lambda (signature, émetteur, client, expiration).
-- Le pool Cognito Lite est créé par le stack, avec création d'utilisateur réservée à l'administrateur.
-- Aucun secret n'est embarqué dans l'application Android : celle-ci s'authentifie avec ses identifiants (SRP) et rafraîchit son jeton.
+- Le pool Cognito est créé à la main, comme GymPulse (Google comme seul fournisseur, client public code + PKCE, sans mot de passe) ; ses identifiants publics sont dans `custom.cognito` de `serverless.yml`.
+- Aucun secret n'est embarqué dans l'application Android : celle-ci ouvre la connexion Google (AppAuth) et rafraîchit son jeton.
 - `x-user-id` est accepté en `dev` uniquement.
 - Validation stricte de tous les paramètres : motifs d'identifiants, bornes, 10 magasins au plus, corps limité à 64 Ko.
 - Limites de débit HTTP API et concurrence réservée (`compareProducts` : 5, `searchStores` : 3).

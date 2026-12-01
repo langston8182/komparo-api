@@ -14,7 +14,7 @@ Le projet reprend les conventions de [GymPulse API](../../gympulse/gympulse-api)
 
 - Node.js 22 + TypeScript (strict)
 - [Serverless Framework v3](https://www.serverless.com/) (`serverless-esbuild`, `serverless-offline`, `serverless-dotenv-plugin`)
-- AWS Lambda (arm64), API Gateway HTTP API, Cognito (palier Lite)
+- AWS Lambda (arm64), API Gateway HTTP API, Cognito (pool créé à la main avec Google, comme GymPulse)
 - MongoDB Atlas M0 via Mongoose
 - Jest : tests unitaires, d'intégration (`mongodb-memory-server`) et *live* (sources réelles)
 - Sources : OpenStreetMap (Nominatim, Overpass en option) et Open Prices
@@ -125,7 +125,7 @@ Sans base Atlas, `npm run validate:live -- <lat> <lon> <rayonKm> "<recherche>"..
 | `STALE_PRICE_DAYS` | `90` | Au-delà, le prix est marqué `stale` |
 | `AI_PROVIDER` / `AI_MAX_CALLS_PER_REQUEST` | `none` / `1` | IA facultative |
 | `ALLOW_DEV_USER_HEADER` | `true` en dev uniquement | Fixé par `serverless.yml` |
-| `COGNITO_USER_POOL_ID`, `COGNITO_CLIENT_ID` | — | Fixés par `serverless.yml` (ressources du stack) |
+| `COGNITO_USER_POOL_ID`, `COGNITO_CLIENT_ID` | — | Fixés par `serverless.yml` (`custom.cognito`, pool créé à la main) |
 
 ## Tests
 
@@ -150,27 +150,47 @@ export CONTACT_EMAIL='<email>'
 npm run deploy            # = serverless deploy --stage dev
 npm run deploy:prod
 
-# 2. Récupérer l'URL et les identifiants Cognito (sorties du stack)
+# 2. Récupérer l'URL de l'API
 npx serverless info --stage dev --verbose
 
-# 3. Créer l'utilisateur unique (création réservée à l'administrateur)
-aws cognito-idp admin-create-user --user-pool-id <CognitoUserPoolId> --username <email> \
-  --user-attributes Name=email,Value=<email> Name=email_verified,Value=true --message-action SUPPRESS
-aws cognito-idp admin-set-user-password --user-pool-id <CognitoUserPoolId> --username <email> --password '<mdp ≥ 12 car.>' --permanent
-
-# 4. Obtenir un jeton (test) et appeler l'API
-TOKEN=$(aws cognito-idp initiate-auth --client-id <CognitoUserPoolClientId> --auth-flow USER_PASSWORD_AUTH \
-  --auth-parameters USERNAME=<email>,PASSWORD='<mdp>' --query AuthenticationResult.AccessToken --output text)
-curl -H "Authorization: Bearer $TOKEN" "https://<apiId>.execute-api.eu-west-3.amazonaws.com/v1/sources"
+# 3. Créer le pool Cognito à la main et renseigner custom.cognito (voir « Connexion Google » ci-dessous)
 
 # 5. Alerte budgétaire (une fois par compte)
 aws cloudformation deploy --template-file infra/budget.yml --stack-name komparo-budget \
   --parameter-overrides NotificationEmail=<email> MonthlyLimitUsd=2 --region us-east-1
 ```
 
-Côté Android, l'application s'authentifie auprès de Cognito (SRP, client sans secret) et envoie `Authorization: Bearer <accessToken>`. Aucune clé n'est embarquée.
+### Connexion Google (comme GymPulse)
 
-**Suppression** : `npm run remove` (dev) ou `npm run remove:prod`. Cela supprime les Lambdas, l'API, les journaux et le pool Cognito ; la base Atlas n'est pas touchée.
+Comme pour GymPulse, le pool Cognito **n'est pas créé par le stack** : on le crée une fois dans la console AWS, puis on reporte ses identifiants (publics) dans `custom.cognito` de `serverless.yml`. Le client n'accepte que `Google`. Tout compte Google peut obtenir un jeton, mais les données sont isolées par utilisateur et le débit est plafonné.
+
+À faire une fois par stage (`preprod` puis `prod`) :
+
+1. **Google Cloud Console** > Identifiants > Créer un ID client OAuth, type « Application Web ». Note l'ID et le secret. L'URI de redirection autorisée sera celle du domaine Cognito choisi à l'étape 3 : `https://<préfixe>.auth.eu-west-3.amazoncognito.com/oauth2/idpresponse`.
+2. **Console AWS > Cognito > Créer un pool d'utilisateurs** (région eu-west-3) :
+   - nom `komparo-preprod` / `komparo-prod`, palier **Essentials**, connexion par **e-mail** (c'est le réglage de GymPulse) ;
+   - pas de mot de passe à gérer : seul Google sera proposé ;
+   - e-mail vérifié automatiquement.
+3. **Domaine** : Cognito > Marque > Domaine, préfixe unique (ex. `komparo-preprod-489767271637`). Déclare l'URI `…/oauth2/idpresponse` correspondante dans le client OAuth Google (étape 1).
+4. **Fournisseur Google** : Cognito > Fournisseurs d'identité > Google, avec l'ID client et le secret, scopes `profile email openid`. Mappage des attributs : `email` → email, `name` → name, `sub` → username.
+5. **Client d'application** (public, **sans secret**), nom `komparo-android` :
+   - flux d'authentification : **seulement** « renouvellement du jeton » (`ALLOW_REFRESH_TOKEN_AUTH`) ;
+   - fournisseur d'identité : **Google uniquement** ;
+   - flux OAuth : code d'autorisation ; scopes `email`, `openid`, `profile` ;
+   - URL de rappel : `komparo-preprod://auth/callback` (prod : `komparo://auth/callback`) et, pour tester avec Postman, `https://oauth.pstmn.io/v1/callback` en preprod uniquement ;
+   - URL de déconnexion : `komparo-preprod://auth/signout` (prod : `komparo://auth/signout`) ;
+   - validité des jetons : accès et ID 60 minutes, renouvellement 5 jours ; « empêcher la révélation de l'existence des utilisateurs » activé.
+6. **Reporter les identifiants** (ID du pool et ID du client) dans `custom.cognito.dev` / `custom.cognito.prod` de `serverless.yml`, puis pousser : le pipeline redéploie les Lambdas avec ces valeurs. Tant qu'ils sont vides, l'API répond 401 partout.
+
+**Postman** (preprod) : Authorization > OAuth 2.0 > « Authorization Code (With PKCE) ».
+- Auth URL : `https://<préfixe>.auth.eu-west-3.amazoncognito.com/oauth2/authorize?identity_provider=Google`
+- Access Token URL : `https://<préfixe>.auth.eu-west-3.amazoncognito.com/oauth2/token`
+- Client ID : celui du client d'application ; Client Secret : vide ; Scope : `openid email profile` ; Callback URL : `https://oauth.pstmn.io/v1/callback` ; cocher « Authorize using browser ».
+- Utiliser l'**Access Token** (pas l'ID token) comme Bearer.
+
+Côté Android, l'application s'authentifie comme GymPulse (AppAuth) et envoie `Authorization: Bearer <accessToken>`. Aucune clé n'est embarquée.
+
+**Suppression** : `npm run remove` (dev) ou `npm run remove:prod`. Cela supprime les Lambdas, l'API et les journaux ; le pool Cognito (créé à la main) et la base Atlas ne sont pas touchés. 
 
 **CI/CD (facultatif)** : `infra/pipeline.yml` (CodePipeline + CodeBuild : Source → Deploy Dev → approbation → Deploy Prod), avec le secret `komparo/secrets` (`{ "preprod": { "MONGO_URI", "DB_NAME", "CONTACT_EMAIL" }, "prod": {…} }`). La procédure est identique à celle de GymPulse ([infra/README.md de GymPulse](../../gympulse/gympulse-api/infra/README.md)), en remplaçant `gympulse` par `komparo`.
 
@@ -183,7 +203,7 @@ Hypothèse : environ 1 000 appels/mois, chaque comparaison durant environ 1 s à
 | Lambda (arm64) | ~1 000 invocations, ~250 Go-s | 0 € (offre gratuite permanente : 1 M requêtes, 400 000 Go-s) |
 | API Gateway HTTP API | ~1 000 requêtes | ≈ 0,001 € (1 $/million) |
 | CloudWatch Logs | Quelques Mo, rétention 3 à 14 jours | 0 € (5 Go gratuits) |
-| Cognito Lite | 1 utilisateur actif | 0 € (gratuit jusqu'à 10 000 MAU) |
+| Cognito (palier Essentials, connexion Google) | 1 utilisateur actif | 0 € (gratuit jusqu'à 10 000 utilisateurs actifs/mois) |
 | S3 (artefacts Serverless) | Quelques Mo | < 0,01 € |
 | MongoDB Atlas M0 | < 5 Mo | 0 € |
 | **Total sans CI** | | **≈ 0,01 à 0,05 €/mois** |
