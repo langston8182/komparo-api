@@ -1,5 +1,5 @@
 import { clearProspectusCache, LeclercProspectusCollector, parseStorePage } from '../../src/collectors/leclerc/prospectus.collector';
-import { advertisedUnitPrice, dedupeByProduct, parseLot, pricingOf, quantityOf, toNormalizedProduct } from '../../src/collectors/leclerc/prospectus.mapper';
+import { advertisedUnitPrice, dedupeByProduct, parseLot, pricingOf, quantityOf, toNormalizedProduct, withoutCaliber } from '../../src/collectors/leclerc/prospectus.mapper';
 import { ProspectusMeta, ProspectusProduct } from '../../src/collectors/leclerc/prospectus.types';
 import { CollectorUnavailableError } from '../../src/collectors/types';
 import { classifyProduct } from '../../src/domain/matching';
@@ -137,12 +137,54 @@ describe('prospectus E.Leclerc — quantités vérifiées par le prix au kg affi
     expect(guess(name)).toEqual(expected);
   });
 
+  it('un lot vendu au prix de la pièce se déduit du prix (cas réel : kiwi jaune, lot de 3 à 1,65 €)', () => {
+    const kiwi = normalize(pick(/^Kiwi jaune/));
+    // « Calibre : 88-103g » est la taille d'une pièce : ce n'est pas le poids du produit.
+    expect(kiwi).toMatchObject({ price: 1.65, quantity: 3, unit: 'unit', packCount: 3 });
+    const r = buildResult(kiwi, parseQuery('kiwi'), now);
+    expect(r.price.normalized).toEqual({ value: 0.55, measure: 'PER_UNIT', label: 'EUR/unité' });
+    expect(r.quality.flags).toEqual([]);
+  });
+
+  it('autres cas réels : avocat (lot de 2), pomme de terre (2 kg), œufs (20), ananas (1,2 kg environ)', () => {
+    expect(normalize(pick(/^Avocat/))).toMatchObject({ price: 1.65, quantity: 2, unit: 'unit', packCount: 2 });
+    expect(normalize(pick(/^Pomme de terre consommation/))).toMatchObject({ price: 3.02, quantity: 2000, unit: 'g', packCount: null });
+    expect(normalize(pick(/^20 ŒUFS/))).toMatchObject({ quantity: 20, unit: 'unit', packCount: 20 });
+    expect(normalize(pick(/^ANANAS/))).toMatchObject({ quantity: 1200, unit: 'g' });
+  });
+
+  it('un calibre n’est jamais pris pour une quantité : inconnue plutôt que fausse (cas réels : courgette, kiwis, poires, oignons)', () => {
+    for (const name of [/^COURGETTE/, /^KIWIS MÛRS/, /^POIRES BIO/, /^OIGNONS JAUNES/]) {
+      const p = normalize(pick(name));
+      expect({ name: p.name, quantity: p.quantity, unit: p.unit }).toEqual({ name: p.name, quantity: null, unit: null });
+      expect(buildResult(p, parseQuery('kiwi'), now).quality.flags).toContain('UNKNOWN_QUANTITY');
+    }
+    // Une quantité réelle à côté du calibre reste lue (« 500 g. Le kg : 4,18 € »).
+    expect(normalize(pick(/^CHAMPIGNON/))).toMatchObject({ quantity: 500, unit: 'g' });
+  });
+
+  it('retire le calibre sans toucher au reste', () => {
+    expect(withoutCaliber('Catégorie : 1\nCalibre : 88-103g\nSoit 0,55 € la pièce du lot indivisible.')).toBe('Catégorie : 1\nSoit 0,55 € la pièce du lot indivisible.');
+    expect(withoutCaliber('Calibre : 95/105g Variété : Hayward.')).not.toMatch(/105/);
+    expect(withoutCaliber('Calibre moyen à gros (entre 53 g et 73 g). Soit l’œuf : 0,22 €.')).toContain('Soit l’œuf : 0,22 €');
+    expect(withoutCaliber('500 g. Le kg : 4,18 €.')).toBe('500 g. Le kg : 4,18 €.');
+  });
+
   it('prix au kg, au litre et à la pièce affichés', () => {
     expect(advertisedUnitPrice('250 g. / Le kg : 13,60 €. / Par 2 (500 g) : 5,10 € au lieu de 5,78 €. Le kg : 9 €')).toEqual({ measure: 'g', value: 13.6 });
     expect(advertisedUnitPrice('8 x 1 L (8 L).Le L : 1,24 €.')).toEqual({ measure: 'ml', value: 1.24 });
     expect(advertisedUnitPrice("Calibre 53 g à 73 g. / Soit l’œuf du lot indivisible : 0,22 €.")).toEqual({ measure: 'unit', value: 0.22 });
+    expect(advertisedUnitPrice('Soit 0,55 € la pièce du lot indivisible.')).toEqual({ measure: 'unit', value: 0.55 });
+    expect(advertisedUnitPrice('Calibre : 35/55mm\nSoit 1,51 € le kg')).toEqual({ measure: 'g', value: 1.51 });
     expect(advertisedUnitPrice('Par 2 (1 kg) : Le kg : 3,39 €')).toBeNull();
     expect(advertisedUnitPrice('')).toBeNull();
+  });
+
+  it('une quantité déduite du prix annoncé doit être entière pour une pièce', () => {
+    expect(quantityOf('Kiwi', 'Soit 0,55 € la pièce du lot indivisible.', 1.65)).toEqual({ quantity: 3, unit: 'unit', packCount: 3 });
+    expect(quantityOf('Kiwi', 'Soit 0,55 € la pièce du lot indivisible.', 0.55)).toEqual({ quantity: 1, unit: 'unit', packCount: null });
+    expect(quantityOf('Kiwi', 'Soit 0,55 € la pièce du lot indivisible.', 1.7)).toEqual({ quantity: null, unit: null, packCount: null });
+    expect(quantityOf('Pommes', 'Soit 1,51 € le kg', 3.02)).toEqual({ quantity: 2000, unit: 'g', packCount: null });
   });
 
   it('quantité inconnue plutôt que devinée quand elle contredit le prix au kg', () => {

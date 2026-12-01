@@ -31,15 +31,33 @@ export function parseLot(description: string): { count: number; lotPrice: number
 }
 
 /**
- * Prix par unité de mesure affiché par le catalogue : « Le kg : 29,34 € », « Le L : 1,24 € »
- * ou « Soit l'œuf du lot indivisible : 0,22 € » (prix à la pièce).
+ * Prix par unité de mesure affiché par le catalogue : « Le kg : 29,34 € », « Le L : 1,24 € », « Soit 1,51 € le kg »,
+ * « Soit l'œuf du lot indivisible : 0,22 € » ou « Soit 0,55 € la pièce du lot indivisible » (prix à la pièce).
  */
 export function advertisedUnitPrice(description: string): { measure: 'g' | 'ml' | 'unit'; value: number } | null {
   const text = beforeLot(description).replace(/\s+/g, ' ');
   const weighed = text.match(/\bLe\s+(kg|kilo|l|litre)\s*:\s*([\d.,]+)\s*€/i);
   if (weighed) return { measure: /^k/i.test(weighed[1]) ? 'g' : 'ml', value: euros(weighed[2]) };
-  const piece = text.match(/\bSoit\s+(?:l['’]|la\s+|le\s+)?(?:œuf|oeuf|pièce|piece|unité|unite)[^:]{0,40}:\s*([\d.,]+)\s*€/i);
-  return piece ? { measure: 'unit', value: euros(piece[1]) } : null;
+  const perWeight = text.match(/\bSoit\s+([\d.,]+)\s*€\s*(?:le|par|du)\s+(kg|kilo|l|litre)\b/i);
+  if (perWeight) return { measure: /^k/i.test(perWeight[2]) ? 'g' : 'ml', value: euros(perWeight[1]) };
+  const pieceBefore = text.match(/\bSoit\s+([\d.,]+)\s*€\s*(?:la|le|l['’]|par|chaque)?\s*(?:pièce|piece|unité|unite|œuf|oeuf)\b/i);
+  if (pieceBefore) return { measure: 'unit', value: euros(pieceBefore[1]) };
+  const pieceAfter = text.match(/\bSoit\s+(?:l['’]|la\s+|le\s+)?(?:œuf|oeuf|pièce|piece|unité|unite)[^:]{0,40}:\s*([\d.,]+)\s*€/i);
+  return pieceAfter ? { measure: 'unit', value: euros(pieceAfter[1]) } : null;
+}
+
+/**
+ * Retire le calibre (« Calibre : 88-103g », « Calibre moyen à gros (entre 53 g et 73 g) ») : c'est la taille d'une
+ * pièce, jamais le poids du conditionnement vendu.
+ */
+export function withoutCaliber(description: string): string {
+  const range = '\\d+(?:[.,]\\d+)?\\s*(?:kg|g)?\\s*(?:[-/]|à|et|ou)\\s*\\d+(?:[.,]\\d+)?\\s*(?:kg|g|mm|cm)?';
+  return description
+    .split('\n')
+    // Une ligne de calibre sans prix disparaît ; avec un prix (« … Soit 0,55 € la pièce »), seul le calibre est retiré.
+    .filter((line) => !(/^\s*calibre\b/i.test(line) && !line.includes('€')))
+    .join('\n')
+    .replace(new RegExp(`calibre[^\\d.\\n]*(?:\\(?\\s*entre\\s*)?${range}`, 'gi'), ' ');
 }
 
 interface QuantityGuess {
@@ -53,18 +71,43 @@ interface QuantityGuess {
  * la description, quantité du nom. Si le catalogue affiche un prix au kg ou au litre, seul un candidat cohérent
  * (à 3 % près) est retenu ; sinon la quantité reste inconnue plutôt que devinée.
  */
-export function quantityOf(name: string, description: string, price: number): QuantityGuess {
+export function quantityOf(name: string, rawDescription: string, price: number): QuantityGuess {
+  const description = withoutCaliber(rawDescription);
   const head = beforeLot(description);
   const total = head.match(/\(\s*(\d[\d.,]*\s*(?:kg|g|l|cl|ml))\s*\)/i)?.[1];
   const candidates = [total ? parseQuantity(total) : null, parseQuantity(head), parseQuantity(name)].filter((q) => q !== null);
-  const advertised = advertisedUnitPrice(description);
-  const pick = advertised
-    ? candidates.find((q) => q.unit === advertised.measure && Math.abs((advertised.measure === 'unit' ? price / q.value : (price * 1000) / q.value) - advertised.value) / advertised.value <= 0.03)
-    : candidates[0];
-  if (!pick) return { quantity: null, unit: null, packCount: null };
+  const advertised = advertisedUnitPrice(rawDescription);
   // Le total entre parenthèses ne porte pas le nombre d'éléments : on le reprend d'un autre candidat de même quantité.
-  const packCount = pick.packCount ?? candidates.find((q) => q.unit === pick.unit && q.value === pick.value && q.packCount)?.packCount ?? null;
-  return { quantity: pick.value, unit: pick.unit, packCount };
+  const guess = (q: NonNullable<(typeof candidates)[number]>): QuantityGuess => ({
+    quantity: q.value,
+    unit: q.unit,
+    packCount: q.packCount ?? candidates.find((c) => c.unit === q.unit && c.value === q.value && c.packCount)?.packCount ?? null,
+  });
+  if (!advertised) return candidates[0] ? guess(candidates[0]) : { quantity: null, unit: null, packCount: null };
+  const gap = (q: { value: number; unit: string }) =>
+    Math.abs((advertised.measure === 'unit' ? price / q.value : (price * 1000) / q.value) - advertised.value) / advertised.value;
+  const pick = candidates.find((q) => q.unit === advertised.measure && gap(q) <= 0.03);
+  if (pick) return guess(pick);
+  // Des quantités annoncées qui contredisent le prix : on ne sait pas laquelle est fausse. Sans aucune quantité, on la déduit.
+  return candidates.length === 0 ? derivedFromAdvertisedPrice(price, advertised) : { quantity: null, unit: null, packCount: null };
+}
+
+/**
+ * Le catalogue annonce un prix à la pièce (« Soit 0,55 € la pièce du lot indivisible ») ou au kilo (« Soit 1,51 € le kg »)
+ * sans donner la quantité : elle se déduit du prix. 1,65 € à 0,55 € la pièce = lot de 3 ; 3,02 € à 1,51 €/kg = 2 kg.
+ * Une pièce n'est retenue que si le nombre obtenu est entier (à 3 % près), sinon la quantité reste inconnue.
+ */
+function derivedFromAdvertisedPrice(price: number, advertised: { measure: 'g' | 'ml' | 'unit'; value: number }): QuantityGuess {
+  const unknown: QuantityGuess = { quantity: null, unit: null, packCount: null };
+  if (!(advertised.value > 0)) return unknown;
+  if (advertised.measure === 'unit') {
+    const count = price / advertised.value;
+    const rounded = Math.round(count);
+    if (rounded < 1 || rounded > 100 || Math.abs(count - rounded) / rounded > 0.03) return unknown;
+    return { quantity: rounded, unit: 'unit', packCount: rounded > 1 ? rounded : null };
+  }
+  const amount = Math.round((price / advertised.value) * 1000);
+  return amount > 0 ? { quantity: amount, unit: advertised.measure, packCount: null } : unknown;
 }
 
 /** Prix et promotions d'une ligne de catalogue selon sa mécanique (`discountLabel`). */
