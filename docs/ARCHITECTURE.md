@@ -90,7 +90,7 @@ Le cache tient compte du magasin exact et de la requête normalisée, et conserv
 ## Sécurité
 
 - Chaque route, sauf `/v1/health` et `/v1/openapi.json`, exige un jeton d'accès **Cognito** vérifié dans la Lambda (signature, émetteur, client, expiration).
-- Le pool Cognito est créé à la main, comme GymPulse (Google comme seul fournisseur, client public code + PKCE, sans mot de passe) ; ses identifiants publics sont dans `custom.cognito` de `serverless.yml`.
+- Le pool Cognito est créé à la main, comme GymPulse (Google comme seul fournisseur, client public code + PKCE, sans mot de passe) ; ses identifiants publics sont dans `custom.cognito` de `serverless.yml`. Les jetons des applications déclarées dans `extraClients` (Kaddie) sont acceptés au même titre, après vérification de la signature, du pool, du client et de l'expiration.
 - Aucun secret n'est embarqué dans l'application Android : celle-ci ouvre la connexion Google (AppAuth) et rafraîchit son jeton.
 - `x-user-id` est accepté en `dev` uniquement.
 - Validation stricte de tous les paramètres : motifs d'identifiants, bornes, 10 magasins au plus, corps limité à 64 Ko.

@@ -88,7 +88,6 @@ Resources:
                   - cloudformation:*
                   - lambda:*
                   - apigateway:*
-                  - cognito-idp:*
                   - s3:*
                   - logs:*
                   - iam:GetRole

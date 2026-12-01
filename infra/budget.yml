@@ -1,8 +1,9 @@
 AWSTemplateFormatVersion: '2010-09-09'
 Description: >
-  Alerte budgétaire mensuelle (à déployer une fois par compte). Le budget porte sur tout le compte
-  (Komparo + autres projets) : un filtre par tag `project` nécessite d'activer ce tag de répartition
-  des coûts dans la console Billing. Notifie à 50 % et 100 % du réel, et à 100 % du prévisionnel.
+  Alerte budgétaire mensuelle de Komparo : seules les ressources taguées `project=komparo` (posé par
+  serverless.yml) sont comptées. Prérequis : le tag de répartition des coûts `project` doit être actif
+  (aws ce update-cost-allocation-tags-status) ; ses données apparaissent après environ 24 h.
+  Notifie à 50 % et 100 % du réel, et à 100 % du prévisionnel.
 
 Parameters:
   NotificationEmail:
@@ -24,6 +25,9 @@ Resources:
         BudgetLimit:
           Amount: !Ref MonthlyLimitUsd
           Unit: USD
+        CostFilters:
+          TagKeyValue:
+            - 'user:project$komparo'
       NotificationsWithSubscribers:
         - Notification: { NotificationType: ACTUAL, ComparisonOperator: GREATER_THAN, Threshold: 50, ThresholdType: PERCENTAGE }
           Subscribers: [{ SubscriptionType: EMAIL, Address: !Ref NotificationEmail }]

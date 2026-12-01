@@ -20,17 +20,48 @@ export interface ApiContext {
 
 type ApiFn = (ctx: ApiContext) => Promise<APIGatewayProxyStructuredResultV2>;
 
-type AccessTokenVerifier = { verify(token: string): Promise<{ sub: string }> };
+export interface AcceptedClient {
+  userPoolId: string;
+  clientId: string;
+}
+
+export interface AccessTokenVerifier {
+  verify(token: string): Promise<{ sub: string }>;
+  cacheJwks(jwks: { keys: any[] }, userPoolId: string): void;
+}
+
+const POOL_ID_RE = /^[a-z]{2}-[a-z]+-\d_[A-Za-z0-9]+$/;
+const CLIENT_ID_RE = /^[a-z0-9]{20,40}$/;
+
+/**
+ * Couples (pool, client) dont les jetons d'accès sont acceptés : celui de Komparo (`COGNITO_USER_POOL_ID` /
+ * `COGNITO_CLIENT_ID`) puis ceux d'applications du même propriétaire (`COGNITO_EXTRA_CLIENTS` =
+ * `pool:client,pool:client`, ex. l'application Kaddie). Les entrées mal formées sont ignorées.
+ */
+export function acceptedClients(env: NodeJS.ProcessEnv = process.env): AcceptedClient[] {
+  const out: AcceptedClient[] = [];
+  const add = (userPoolId?: string, clientId?: string) => {
+    if (!userPoolId || !clientId || !POOL_ID_RE.test(userPoolId) || !CLIENT_ID_RE.test(clientId)) return;
+    if (!out.some((c) => c.userPoolId === userPoolId && c.clientId === clientId)) out.push({ userPoolId, clientId });
+  };
+  add(env.COGNITO_USER_POOL_ID?.trim(), env.COGNITO_CLIENT_ID?.trim());
+  for (const pair of (env.COGNITO_EXTRA_CLIENTS ?? '').split(',')) {
+    const [userPoolId, clientId] = pair.trim().split(':');
+    add(userPoolId, clientId);
+  }
+  return out;
+}
+
 let cachedVerifier: { key: string; verifier: AccessTokenVerifier } | null = null;
 
 /** Vérificateur de jetons d'accès Cognito, créé à la demande (les JWKS sont mis en cache par la bibliothèque). */
-function cognitoVerifier(): AccessTokenVerifier | null {
-  const userPoolId = process.env.COGNITO_USER_POOL_ID;
-  const clientId = process.env.COGNITO_CLIENT_ID;
-  if (!userPoolId || !clientId) return null;
-  const key = `${userPoolId}/${clientId}`;
+export function cognitoVerifier(): AccessTokenVerifier | null {
+  const clients = acceptedClients();
+  if (!clients.length) return null;
+  const key = clients.map((c) => `${c.userPoolId}/${c.clientId}`).join(',');
   if (cachedVerifier?.key !== key) {
-    cachedVerifier = { key, verifier: CognitoJwtVerifier.create({ userPoolId, clientId, tokenUse: 'access' }) };
+    const verifier = CognitoJwtVerifier.create(clients.map((c) => ({ ...c, tokenUse: 'access' as const })));
+    cachedVerifier = { key, verifier: verifier as unknown as AccessTokenVerifier };
   }
   return cachedVerifier.verifier;
 }
@@ -38,7 +69,8 @@ function cognitoVerifier(): AccessTokenVerifier | null {
 /**
  * Identité de l'appelant, dans l'ordre :
  * 1. claim `sub` d'un JWT déjà validé par un authorizer API Gateway ;
- * 2. `Authorization: Bearer <jeton d'accès Cognito>`, vérifié ici (signature, émetteur, client, expiration) ;
+ * 2. `Authorization: Bearer <jeton d'accès Cognito>`, vérifié ici (signature, émetteur, client, expiration)
+ *    pour l'un des couples pool/client acceptés (voir {@link acceptedClients}) ;
  * 3. en dev uniquement (ALLOW_DEV_USER_HEADER=true), l'en-tête `x-user-id`.
  */
 export async function resolveUserId(event: APIGatewayProxyEventV2): Promise<string> {

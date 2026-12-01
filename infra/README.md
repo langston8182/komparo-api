@@ -4,7 +4,7 @@
 |---|---|
 | `pipeline.yml` | CodePipeline + CodeBuild : Source GitHub → Deploy Dev (lint + tests unitaires et d'intégration) → approbation manuelle → Deploy Prod (lint + tests unitaires). Copie de GymPulse, renommée. |
 | `buildspec-dev.yml`, `buildspec-prod.yml` | Lecture du secret `komparo/secrets` puis `serverless deploy`. |
-| `budget.yml` | Alerte budgétaire mensuelle (50 % et 100 % réels, 100 % prévisionnel). |
+| `budget.yml` | Alerte budgétaire mensuelle de Komparo, filtrée sur le tag `project=komparo` (50 % et 100 % réels, 100 % prévisionnel). Déployée : stack `komparo-budget` (us-east-1), limite 2 $. |
 
 ## Secret Secrets Manager
 

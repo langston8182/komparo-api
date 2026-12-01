@@ -127,6 +127,7 @@ Sans base Atlas, `npm run validate:live -- <lat> <lon> <rayonKm> "<recherche>"..
 | `AI_PROVIDER` / `AI_MAX_CALLS_PER_REQUEST` | `none` / `1` | IA facultative |
 | `ALLOW_DEV_USER_HEADER` | `true` en dev uniquement | Fixé par `serverless.yml` |
 | `COGNITO_USER_POOL_ID`, `COGNITO_CLIENT_ID` | — | Fixés par `serverless.yml` (`custom.cognito`, pool créé à la main) |
+| `COGNITO_EXTRA_CLIENTS` | vide | Couples `pool:client` d'autres applications acceptées (Kaddie), fixés par `serverless.yml` |
 
 ## Tests
 
@@ -156,10 +157,29 @@ npx serverless info --stage dev --verbose
 
 # 3. Créer le pool Cognito à la main et renseigner custom.cognito (voir « Connexion Google » ci-dessous)
 
-# 5. Alerte budgétaire (une fois par compte)
+# 5. Alerte budgétaire (une fois par compte) : compte les ressources taguées project=komparo.
+#    Prérequis : activer le tag de répartition des coûts (données disponibles après ~24 h).
+aws ce update-cost-allocation-tags-status --cost-allocation-tags-status TagKey=project,Status=Active --region us-east-1
 aws cloudformation deploy --template-file infra/budget.yml --stack-name komparo-budget \
   --parameter-overrides NotificationEmail=<email> MonthlyLimitUsd=2 --region us-east-1
 ```
+
+### Applications clientes supplémentaires (Kaddie)
+
+L'API accepte aussi les jetons d'accès Cognito d'autres applications du même propriétaire, pour éviter une seconde connexion : `custom.cognito.<stage>.extraClients` de `serverless.yml` (variable `COGNITO_EXTRA_CLIENTS`, format `pool:client`, séparés par des virgules). Aujourd'hui : l'application Kaddie (preprod -> API de dev, prod -> API de prod). Un jeton n'est accepté que si son pool **et** son client correspondent à un couple déclaré, qu'il est signé par ce pool, non expiré, et que c'est un jeton d'accès. L'utilisateur est identifié par le `sub` du pool d'origine : les préférences d'un même compte Google restent donc distinctes entre Komparo et Kaddie.
+
+### Domaines personnalisés (créés à la main)
+
+Les domaines `komparo-api-preprod.cyrilmarchive.com` (dev) et `komparo-api.cyrilmarchive.com` (prod) sont des domaines personnalisés API Gateway créés dans la console, **hors stack** : `serverless.yml` ne les gère pas. Chacun doit être relié à l'API de son stage, sinon il répond 403 :
+
+```bash
+# Identifiant de l'API : HttpApiId, sortie du stack (komparo-api-dev ou komparo-api-prod)
+aws apigatewayv2 create-api-mapping --domain-name komparo-api-preprod.cyrilmarchive.com \
+  --api-id <HttpApiId dev> --stage '$default' --region eu-west-3
+aws apigatewayv2 create-api-mapping --domain-name komparo-api.cyrilmarchive.com \
+  --api-id <HttpApiId prod> --stage '$default' --region eu-west-3
+```
+Si le stack est supprimé puis recréé, l'API change d'identifiant : recréer le lien (`aws apigatewayv2 get-api-mappings --domain-name <domaine>` pour l'afficher).
 
 ### Connexion Google (comme GymPulse)
 

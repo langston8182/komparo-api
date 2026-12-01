@@ -37,6 +37,8 @@ provider:
     # Identifiants publics (non secrets) du pool Cognito du stage. Vide = aucune connexion possible (401).
     COGNITO_USER_POOL_ID: ${self:custom.cognito.${sls:stage}.userPoolId, ''}
     COGNITO_CLIENT_ID: ${self:custom.cognito.${sls:stage}.clientId, ''}
+    # Autres applications du même propriétaire dont les jetons sont acceptés (pool:client, séparés par des virgules).
+    COGNITO_EXTRA_CLIENTS: ${self:custom.cognito.${sls:stage}.extraClients, ''}
   httpApi:
     # Application Android uniquement : pas de CORS.
     payload: '2.0'
@@ -58,9 +60,13 @@ custom:
     dev:
       userPoolId: eu-west-3_uf1S5Ait8
       clientId: 7vppie98ppk5gc42fqabl92lhl
+      # Application Kaddie (preprod) : même utilisateur, pas de seconde connexion.
+      extraClients: eu-west-3_OsyTOT8pu:2828tgigt5ckmqn9oqoknhfac5
     prod:
       userPoolId: eu-west-3_fkue7Shs5
       clientId: 3qk7j8b3ehbbgjjo5gfvc43qol
+      # Application Kaddie (prod).
+      extraClients: eu-west-3_qpZYXbiLE:1idl8aqbcettt4cr716n26i9sk
   throttling:
     rate: 5
     burst: 10
