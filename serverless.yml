@@ -80,6 +80,22 @@ functions:
     memorySize: 128
     events:
       - httpApi: { path: /v1/health, method: get }
+  # Pages publiques exigées par Google (écran de consentement OAuth), sans authentification.
+  siteHome:
+    handler: src/handlers/site/pages.home
+    memorySize: 128
+    events:
+      - httpApi: { path: /, method: get }
+  sitePrivacy:
+    handler: src/handlers/site/pages.privacy
+    memorySize: 128
+    events:
+      - httpApi: { path: /confidentialite, method: get }
+  siteTerms:
+    handler: src/handlers/site/pages.terms
+    memorySize: 128
+    events:
+      - httpApi: { path: /conditions, method: get }
   openapi:
     handler: src/handlers/docs/openapi.handler
     memorySize: 128

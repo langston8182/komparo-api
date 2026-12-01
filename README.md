@@ -47,6 +47,7 @@ serverless.yml
 
 | Méthode | Route | Description |
 |---|---|---|
+| GET | `/` (hors préfixe `/v1`), `/confidentialite`, `/conditions` | Pages HTML publiques exigées par Google (écran de consentement OAuth), sans authentification |
 | GET | `/health` | Santé (sans authentification) |
 | GET | `/openapi.json` | Contrat OpenAPI 3 (sans authentification), généré depuis [docs/openapi.yaml](docs/openapi.yaml) |
 | GET | `/sources` | Sources de prix et disponibilité |

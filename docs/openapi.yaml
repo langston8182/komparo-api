@@ -24,11 +24,54 @@ servers:
 security:
   - bearerAuth: []
 tags:
+  - name: Pages publiques
   - name: Service
   - name: Magasins
   - name: Produits
   - name: Préférences
 paths:
+  /:
+    get:
+      tags:
+        - Pages publiques
+      summary: Page d'accueil
+      description: Page HTML publique, sans authentification (exigée par l'écran de consentement OAuth de Google).
+      security: []
+      responses:
+        '200':
+          description: Page HTML
+          content:
+            text/html:
+              schema:
+                type: string
+  /confidentialite:
+    get:
+      tags:
+        - Pages publiques
+      summary: Politique de confidentialité
+      description: Page HTML publique, sans authentification (exigée par l'écran de consentement OAuth de Google).
+      security: []
+      responses:
+        '200':
+          description: Page HTML
+          content:
+            text/html:
+              schema:
+                type: string
+  /conditions:
+    get:
+      tags:
+        - Pages publiques
+      summary: Conditions d'utilisation
+      description: Page HTML publique, sans authentification (exigée par l'écran de consentement OAuth de Google).
+      security: []
+      responses:
+        '200':
+          description: Page HTML
+          content:
+            text/html:
+              schema:
+                type: string
   /v1/health:
     get:
       tags:
