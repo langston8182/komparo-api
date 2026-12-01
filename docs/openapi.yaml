@@ -29,6 +29,7 @@ tags:
   - name: Magasins
   - name: Produits
   - name: Préférences
+  - name: Tickets de caisse
 paths:
   /:
     get:
@@ -323,6 +324,172 @@ paths:
             application/json:
               schema:
                 $ref: '#/components/schemas/Error'
+  /v1/receipts/analyze:
+    post:
+      tags:
+        - Tickets de caisse
+      summary: Lire un ticket (photo ou PDF) sans l'enregistrer
+      description: >-
+        Envoie le document à un modèle de vision Amazon Bedrock (Nova 2 Lite, profil d'inférence UE) qui en extrait le
+        magasin, la date, le total et les lignes. Le document n'est jamais conservé. La sortie du modèle est contrôlée
+        (lignes invalides écartées, date et total vérifiés) et `warnings` signale tout écart (ex. somme des lignes
+        différente du total) : l'utilisateur doit vérifier et corriger avant d'enregistrer le ticket avec
+        `POST /v1/receipts`. Limité à 15 analyses par jour et par utilisateur. Document : 3,5 Mo maximum.
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/ReceiptAnalyzeRequest'
+      responses:
+        '200':
+          description: Lecture du ticket, à vérifier
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ReceiptAnalysis'
+        '400':
+          description: Données invalides (type, contenu non conforme au type annoncé)
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+        '401':
+          description: Non authentifié
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+        '413':
+          description: Document trop volumineux
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+        '429':
+          description: Limite quotidienne d'analyses atteinte
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+        '502':
+          description: Lecture impossible pour le moment
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+  /v1/receipts:
+    post:
+      tags:
+        - Tickets de caisse
+      summary: Enregistrer un ticket vérifié
+      description: >-
+        Enregistre un ticket après vérification par l'utilisateur. Les tickets sont privés : leurs lignes alimentent
+        `POST /v1/products/compare` pour leur propriétaire seul (source `receipt`, magasin `storeId`), au prix payé à la
+        date du ticket. Aucune image n'est conservée. Limité à 500 tickets par utilisateur.
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/ReceiptInput'
+      responses:
+        '201':
+          description: Ticket enregistré
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Receipt'
+        '400':
+          description: Données invalides
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+        '401':
+          description: Non authentifié
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+        '409':
+          description: Limite de tickets atteinte
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+    get:
+      tags:
+        - Tickets de caisse
+      summary: Tickets de l'utilisateur
+      parameters:
+        - name: limit
+          in: query
+          schema:
+            type: integer
+            minimum: 1
+            maximum: 50
+            default: 20
+      responses:
+        '200':
+          description: Tickets, du plus récent au plus ancien
+          content:
+            application/json:
+              schema:
+                type: object
+                required:
+                  - receipts
+                properties:
+                  receipts:
+                    type: array
+                    items:
+                      $ref: '#/components/schemas/Receipt'
+        '400':
+          description: Données invalides
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+        '401':
+          description: Non authentifié
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+  /v1/receipts/{receiptId}:
+    delete:
+      tags:
+        - Tickets de caisse
+      summary: Supprimer un ticket
+      parameters:
+        - name: receiptId
+          in: path
+          required: true
+          schema:
+            type: string
+            pattern: '^[a-f0-9]{24}$'
+      responses:
+        '200':
+          description: Ticket supprimé
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  deleted:
+                    type: boolean
+        '401':
+          description: Non authentifié
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+        '404':
+          description: Ticket introuvable
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
 components:
   securitySchemes:
     bearerAuth:
@@ -340,6 +507,111 @@ components:
         details:
           description: Erreurs par champ pour les 400
           nullable: true
+    ReceiptLine:
+      type: object
+      required:
+        - label
+        - total
+      properties:
+        label:
+          type: string
+          minLength: 2
+          maxLength: 120
+          example: Kiwi jaune lot de 3
+        quantity:
+          type: number
+          minimum: 1
+          maximum: 99
+          default: 1
+          description: Nombre d'articles achetés (1 pour un produit au poids).
+        weightKg:
+          type: number
+          nullable: true
+          description: Poids acheté, pour un produit vendu au poids.
+        total:
+          type: number
+          minimum: 0.01
+          maximum: 500
+          description: Montant payé pour la ligne (quantité comprise), remise de la ligne déduite.
+    ReceiptAnalyzeRequest:
+      type: object
+      required:
+        - mimeType
+        - data
+      properties:
+        mimeType:
+          type: string
+          enum:
+            - image/jpeg
+            - image/png
+            - image/webp
+            - application/pdf
+        data:
+          type: string
+          format: byte
+          description: Contenu du document encodé en base64 (3,5 Mo maximum une fois décodé).
+    ReceiptAnalysis:
+      type: object
+      properties:
+        merchant:
+          type: string
+          nullable: true
+        purchasedOn:
+          type: string
+          format: date
+          nullable: true
+        total:
+          type: number
+          nullable: true
+        sumOfLines:
+          type: number
+        lines:
+          type: array
+          items:
+            $ref: '#/components/schemas/ReceiptLine'
+        warnings:
+          type: array
+          items:
+            type: string
+        reader:
+          type: string
+          example: bedrock
+    ReceiptInput:
+      type: object
+      required:
+        - purchasedOn
+        - lines
+      properties:
+        storeId:
+          type: string
+          nullable: true
+          description: Magasin Komparo (voir GET /v1/stores). Sans lui, le ticket n'alimente aucune comparaison.
+        merchant:
+          type: string
+          nullable: true
+        purchasedOn:
+          type: string
+          format: date
+          description: Date du ticket (passée, moins de 5 ans).
+        total:
+          type: number
+          nullable: true
+        lines:
+          type: array
+          minItems: 1
+          maxItems: 200
+          items:
+            $ref: '#/components/schemas/ReceiptLine'
+    Receipt:
+      allOf:
+        - $ref: '#/components/schemas/ReceiptInput'
+        - type: object
+          properties:
+            id:
+              type: string
+            createdAt:
+              type: string
+              format: date-time
     ChainId:
       type: string
       enum:
@@ -354,6 +626,7 @@ components:
         - leclerc-drive
         - carrefour-drive
         - superu-drive
+        - receipt
     Source:
       type: object
       properties:
@@ -366,6 +639,7 @@ components:
           enum:
             - CROWDSOURCED
             - MERCHANT_SITE
+            - PERSONAL_RECEIPT
         chains:
           oneOf:
             - type: string

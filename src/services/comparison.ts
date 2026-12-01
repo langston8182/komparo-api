@@ -17,6 +17,7 @@ import { storeToDto, storeToRef } from '../mappers';
 import { StoreModel } from '../models/store.model';
 import { Logger } from '../utils/logger';
 import { HttpError } from '../utils/validation';
+import { receiptOffers } from './receipts';
 
 export interface CompareInput {
   query: string;
@@ -24,6 +25,8 @@ export interface CompareInput {
   sortBy: SortKey;
   forceRefresh: boolean;
   includeNotComparable: boolean;
+  /** Utilisateur appelant : ajoute les prix de ses propres tickets de caisse (jamais ceux des autres). */
+  userId?: string;
 }
 
 export interface CompareDeps {
@@ -143,6 +146,7 @@ const LIMITATIONS = [
   'Les prix Open Prices sont des relevés participatifs datés (ticket ou étiquette) : vérifier `source.observedAt` et `source.stale`.',
   "Les prospectus E.Leclerc (leclerc-prospectus) ne contiennent que les produits des catalogues en cours (promotions et mises en avant), valables sur la période `source.validFrom`/`validTo` : ce n'est pas l'intégralité du rayon.",
   'Les catalogues Drive E.Leclerc, Carrefour et Super U ne sont pas interrogés (accès automatisé bloqué par les sites) : leurs sources sont signalées UNAVAILABLE.',
+  'Les prix « Ticket de caisse » (collector receipt) sont vos propres achats, visibles de vous seul : ce sont des prix payés à la date du ticket (`source.observedAt`), pas des prix actuels.',
   'Les promotions conditionnelles, fidélité ou de validité inconnue ne sont jamais appliquées au prix effectif.',
   'Un prix unitaire invraisemblable pour la catégorie (quantité source probablement erronée) est signalé (`quality.flags`) et exclu du calcul du moins cher.',
 ];
@@ -176,7 +180,8 @@ export async function compareProducts(input: CompareInput, deps: CompareDeps) {
     now,
   });
 
-  const all = products.map((p) => buildResult(p, query, now));
+  const ownReceipts = input.userId ? await receiptOffers(input.userId, [...known], now) : [];
+  const all = [...products, ...ownReceipts].map((p) => buildResult(p, query, now));
   const kept = input.includeNotComparable ? all : all.filter((r) => r.matchLevel !== 'NOT_COMPARABLE');
   const sorted = sortResults(kept, input.sortBy);
   const cheapest = explainCheapest(findCheapest(sorted), sorted);

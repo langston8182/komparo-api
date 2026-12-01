@@ -33,9 +33,9 @@ export interface Promotion {
   observedOn?: string | null;
 }
 
-export type CollectorId = 'open-prices' | 'leclerc-prospectus' | 'leclerc-drive' | 'carrefour-drive' | 'superu-drive';
+export type CollectorId = 'open-prices' | 'leclerc-prospectus' | 'leclerc-drive' | 'carrefour-drive' | 'superu-drive' | 'receipt';
 
-export type SourceKind = 'CROWDSOURCED' | 'MERCHANT_SITE';
+export type SourceKind = 'CROWDSOURCED' | 'MERCHANT_SITE' | 'PERSONAL_RECEIPT';
 
 export interface PriceSource {
   name: string;

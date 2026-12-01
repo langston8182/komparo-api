@@ -96,9 +96,9 @@ export async function resolveUserId(event: APIGatewayProxyEventV2): Promise<stri
   throw new HttpError(401, 'Authentification requise');
 }
 
-function parseBody(event: APIGatewayProxyEventV2): Record<string, any> {
+function parseBody(event: APIGatewayProxyEventV2, maxBytes = 64_000): Record<string, any> {
   if (!event.body) return {};
-  if (event.body.length > 64_000) throw new HttpError(413, 'Corps de requête trop volumineux');
+  if (event.body.length > maxBytes) throw new HttpError(413, 'Corps de requête trop volumineux');
   const raw = event.isBase64Encoded ? Buffer.from(event.body, 'base64').toString('utf8') : event.body;
   let parsed: unknown;
   try {
@@ -119,7 +119,7 @@ function correlationIdOf(event: APIGatewayProxyEventV2): string {
 }
 
 /** Enveloppe commune des lambdas : corrélation, auth, connexion DB, parsing et gestion centralisée des erreurs. */
-export function api(fn: ApiFn, options: { auth?: boolean; db?: boolean } = {}) {
+export function api(fn: ApiFn, options: { auth?: boolean; db?: boolean; maxBodyBytes?: number } = {}) {
   const auth = options.auth !== false;
   return async (event: APIGatewayProxyEventV2): Promise<APIGatewayProxyStructuredResultV2> => {
     const correlationId = correlationIdOf(event);
@@ -128,7 +128,7 @@ export function api(fn: ApiFn, options: { auth?: boolean; db?: boolean } = {}) {
     const started = Date.now();
     try {
       const userId = auth ? await resolveUserId(event) : '';
-      const body = parseBody(event);
+      const body = parseBody(event, options.maxBodyBytes);
       if (options.db !== false) await connectToDatabase();
       const res = await fn({
         event,

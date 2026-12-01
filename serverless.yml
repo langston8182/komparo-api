@@ -32,6 +32,8 @@ provider:
     STORE_LOCATOR: ${env:STORE_LOCATOR, 'nominatim'}
     SEARCH_CACHE_TTL_MINUTES: ${env:SEARCH_CACHE_TTL_MINUTES, '360'}
     AI_PROVIDER: ${env:AI_PROVIDER, 'none'}
+    BEDROCK_MODEL_ID: ${env:BEDROCK_MODEL_ID, 'eu.amazon.nova-2-lite-v1:0'}
+    RECEIPT_ANALYSES_PER_DAY: ${env:RECEIPT_ANALYSES_PER_DAY, '15'}
     # L'en-tête x-user-id (identité factice) n'est accepté qu'en dev.
     ALLOW_DEV_USER_HEADER: ${self:custom.devUserHeader.${sls:stage}, 'false'}
     # Identifiants publics (non secrets) du pool Cognito du stage. Vide = aucune connexion possible (401).
@@ -42,6 +44,16 @@ provider:
   httpApi:
     # Application Android uniquement : pas de CORS.
     payload: '2.0'
+  # Lecture des tickets : seul le modèle Nova 2 Lite (profil d'inférence UE) peut être invoqué.
+  iam:
+    role:
+      statements:
+        - Effect: Allow
+          Action:
+            - bedrock:InvokeModel
+          Resource:
+            - arn:aws:bedrock:*:${aws:accountId}:inference-profile/eu.amazon.nova-2-lite-v1:0
+            - arn:aws:bedrock:*::foundation-model/amazon.nova-2-lite-v1:0
 
 plugins:
   - serverless-esbuild
@@ -140,6 +152,27 @@ functions:
     handler: src/handlers/preferences/update.handler
     events:
       - httpApi: { path: /v1/preferences, method: put }
+
+  # Tickets de caisse : lecture par un modèle de vision Amazon Bedrock, puis enregistrement privé des lignes vérifiées.
+  analyzeReceipt:
+    handler: src/handlers/receipts/analyze.handler
+    memorySize: 512
+    timeout: 28
+    reservedConcurrency: 2
+    events:
+      - httpApi: { path: /v1/receipts/analyze, method: post }
+  createReceipt:
+    handler: src/handlers/receipts/create.handler
+    events:
+      - httpApi: { path: /v1/receipts, method: post }
+  listReceipts:
+    handler: src/handlers/receipts/list.handler
+    events:
+      - httpApi: { path: /v1/receipts, method: get }
+  deleteReceipt:
+    handler: src/handlers/receipts/delete.handler
+    events:
+      - httpApi: { path: '/v1/receipts/{receiptId}', method: delete }
 
 resources:
   extensions:

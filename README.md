@@ -55,6 +55,11 @@ serverless.yml
 | GET | `/stores/{storeId}` | Détail d'un magasin (`leclerc-w74471994`…) |
 | POST | `/products/compare` | Comparaison d'un produit dans 1 à 10 magasins |
 | GET, PUT | `/preferences` | Enseignes, rayon, magasins favoris, tri (mise à jour partielle) |
+| POST | `/receipts/analyze` | Lit un ticket de caisse (photo ou PDF en base64) avec Amazon Bedrock, sans l'enregistrer ; renvoie lignes, total et avertissements à vérifier |
+| POST, GET | `/receipts` | Enregistre un ticket vérifié (privé) ; liste ses tickets |
+| DELETE | `/receipts/{receiptId}` | Supprime un ticket |
+
+**Tickets de caisse.** `analyze` envoie le document à Nova 2 Lite (`eu.amazon.nova-2-lite-v1:0`, profil d'inférence UE, via le rôle IAM de la Lambda : aucune clé). La sortie du modèle n'est jamais crue sur parole : lignes invalides écartées, date et total contrôlés, écart entre la somme des lignes et le total signalé dans `warnings`. Le document n'est pas conservé ; l'utilisateur vérifie, puis `POST /receipts` enregistre les lignes. Les lignes d'un ticket rattaché à un `storeId` apparaissent dans `POST /products/compare` pour leur propriétaire seul (collecteur `receipt`, source « Ticket de caisse », prix payé à la date du ticket, le plus récent par libellé). Garde-fous : 15 analyses par jour et par utilisateur, 3,5 Mo par document, 500 tickets par utilisateur, 2 exécutions simultanées. Essai en ligne de commande : `npx ts-node scripts/read-receipt.ts ticket.pdf`.
 
 Exemple de comparaison :
 
@@ -125,6 +130,8 @@ Sans base Atlas, `npm run validate:live -- <lat> <lon> <rayonKm> "<recherche>"..
 | `OPEN_PRICES_MAX_AGE_DAYS` | `365` | Ancienneté maximale des relevés retenus |
 | `STALE_PRICE_DAYS` | `90` | Au-delà, le prix est marqué `stale` |
 | `AI_PROVIDER` / `AI_MAX_CALLS_PER_REQUEST` | `none` / `1` | IA facultative |
+| `BEDROCK_MODEL_ID` / `BEDROCK_REGION` | `eu.amazon.nova-2-lite-v1:0` / région de la Lambda | Modèle de vision qui lit les tickets de caisse |
+| `RECEIPT_ANALYSES_PER_DAY` / `MAX_RECEIPTS_PER_USER` | `15` / `500` | Plafonds par utilisateur |
 | `ALLOW_DEV_USER_HEADER` | `true` en dev uniquement | Fixé par `serverless.yml` |
 | `COGNITO_USER_POOL_ID`, `COGNITO_CLIENT_ID` | — | Fixés par `serverless.yml` (`custom.cognito`, pool créé à la main) |
 | `COGNITO_EXTRA_CLIENTS` | vide | Couples `pool:client` d'autres applications acceptées (Kaddie), fixés par `serverless.yml` |
@@ -227,10 +234,11 @@ Hypothèse : environ 1 000 appels/mois, chaque comparaison durant environ 1 s à
 | Cognito (palier Essentials, connexion Google) | 1 utilisateur actif | 0 € (gratuit jusqu'à 10 000 utilisateurs actifs/mois) |
 | S3 (artefacts Serverless) | Quelques Mo | < 0,01 € |
 | MongoDB Atlas M0 | < 5 Mo | 0 € |
-| **Total sans CI** | | **≈ 0,01 à 0,05 €/mois** |
+| Amazon Bedrock (Nova 2 Lite, lecture des tickets) | ~20 tickets, ~2 500 tokens en entrée et ~1 200 en sortie chacun | ≈ 0,12 $ (≈ 0,006 $ par ticket ; 15 par jour maximum par utilisateur) |
+| **Total sans CI** | | **≈ 0,01 à 0,05 €/mois** (+ Bedrock si tickets) |
 | CodePipeline V1 + Secrets Manager (si CI) | 1 pipeline + 1 secret | ≈ 1 $ + 0,40 $ |
 
-L'architecture n'utilise ni NAT, ni VPC, ni EC2, ni RDS. Le throttling (5 req/s) et la concurrence réservée plafonnent le coût en cas d'abus. Aucun service payant externe n'est utilisé.
+L'architecture n'utilise ni NAT, ni VPC, ni EC2, ni RDS. Le throttling (5 req/s) et la concurrence réservée plafonnent le coût en cas d'abus. Aucun service payant externe n'est utilisé : seule la lecture des tickets passe par Amazon Bedrock (facturé à l'usage, budget d'alerte `komparo-bedrock`).
 
 ## Fonctionnalités
 

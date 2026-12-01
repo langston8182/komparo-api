@@ -5,8 +5,8 @@ import { api, ok } from '../../utils/handler';
 import { validateCompare } from '../../validators/komparo.validators';
 
 /** POST /v1/products/compare */
-export const handler = api(async ({ body, log }) => {
+export const handler = api(async ({ body, log, userId }) => {
   const input = validateCompare(body);
-  const result = await compareProducts({ ...input, sortBy: canonicalSort(input.sortBy) }, { log, cache: mongoResultCache });
+  const result = await compareProducts({ ...input, sortBy: canonicalSort(input.sortBy), userId }, { log, cache: mongoResultCache });
   return ok(result);
 });

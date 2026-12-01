@@ -39,6 +39,18 @@ export const config = {
   get stalePriceDays(): number {
     return int('STALE_PRICE_DAYS', 90, 1, 3650);
   },
+  get bedrockModelId(): string {
+    return process.env.BEDROCK_MODEL_ID || 'eu.amazon.nova-2-lite-v1:0';
+  },
+  get bedrockRegion(): string {
+    return process.env.BEDROCK_REGION || process.env.AWS_REGION || 'eu-west-3';
+  },
+  get receiptAnalysesPerDay(): number {
+    return int('RECEIPT_ANALYSES_PER_DAY', 15, 0, 1000);
+  },
+  get maxReceiptsPerUser(): number {
+    return int('MAX_RECEIPTS_PER_USER', 500, 1, 10_000);
+  },
   get aiProvider(): string {
     return process.env.AI_PROVIDER ?? 'none';
   },

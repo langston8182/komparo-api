@@ -84,6 +84,7 @@ export const privacy = async () => {
   <li><strong>Préférences</strong> : enseignes choisies, rayon de recherche, magasins favoris et critère de tri.</li>
   <li><strong>Recherches</strong> : le produit recherché et les magasins sélectionnés sont traités pour calculer la comparaison. Ils ne sont pas rattachés à votre compte, mais ils apparaissent dans les journaux techniques (voir plus bas).</li>
   <li><strong>Position</strong> : avec votre autorisation, la position envoyée sert uniquement à trouver les magasins proches. Elle n'est pas enregistrée avec votre compte. Seule la zone de recherche, arrondie à environ 1 km et sans lien avec vous, est conservée quelques jours pour éviter de répéter la recherche.</li>
+  <li><strong>Tickets de caisse</strong> : si vous importez un ticket, la photo ou le PDF est envoyé au service d'analyse d'images Amazon Bedrock (AWS, Europe) pour en lire les lignes, puis <strong>n'est pas conservé</strong>. Seuls le magasin, la date, le total et les lignes que vous avez vérifiées sont enregistrés avec votre compte ; ils restent privés et ne servent qu'à vos propres comparaisons. Vous pouvez supprimer chaque ticket depuis l'application.</li>
 </ul>
 
 <h2>Pourquoi ces données</h2>
@@ -92,8 +93,8 @@ export const privacy = async () => {
 <h2>Hébergement et prestataires</h2>
 <ul>
   <li>Connexion : Google (fournisseur de connexion) et Amazon Cognito (AWS).</li>
-  <li>API, traitement et journaux techniques : AWS (région Europe, Paris).</li>
-  <li>Base de données : MongoDB Atlas (préférences, magasins connus et résultats de recherche mis en cache quelques heures).</li>
+  <li>API, traitement et journaux techniques : AWS (région Europe, Paris). Lecture des tickets de caisse : Amazon Bedrock (AWS, traitement dans l'Union européenne).</li>
+  <li>Base de données : MongoDB Atlas (préférences, tickets de caisse vérifiés, magasins connus et résultats de recherche mis en cache quelques heures).</li>
   <li>Sources de données publiques : OpenStreetMap (recherche de magasins, la zone de recherche leur est transmise depuis nos serveurs, sans votre identité), Open Prices / Open Food Facts (prix et produits) et pages publiques des enseignes (catalogues promotionnels). Aucune donnée personnelle ne leur est transmise.</li>
 </ul>
 <p>Ces prestataires traitent les données pour notre compte uniquement.</p>
@@ -102,7 +103,7 @@ export const privacy = async () => {
 <p>Pour diagnostiquer les erreurs, les serveurs enregistrent le produit recherché, le nombre de magasins interrogés, les durées et un identifiant de corrélation, sans votre e-mail ni votre position. Ces journaux sont conservés 14 jours au plus.</p>
 
 <h2>Conservation et suppression</h2>
-<p>Vos préférences sont conservées tant que votre compte existe. Les résultats de recherche en cache sont supprimés automatiquement après quelques heures et les zones de recherche après quelques jours. Pour supprimer votre compte et vos préférences, écrivez à <a href="mailto:${contact}">${contact}</a> : la suppression est faite sans frais.</p>
+<p>Vos préférences et vos tickets de caisse sont conservés tant que vous ne les supprimez pas ou que votre compte existe. Les résultats de recherche en cache sont supprimés automatiquement après quelques heures et les zones de recherche après quelques jours. Pour supprimer votre compte et vos données, écrivez à <a href="mailto:${contact}">${contact}</a> : la suppression est faite sans frais.</p>
 
 <h2>Vos droits</h2>
 <p>Vous pouvez demander l'accès à vos données, leur correction ou leur suppression à tout moment à <a href="mailto:${contact}">${contact}</a>.</p>`,
