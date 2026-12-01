@@ -1,0 +1,1111 @@
+{
+ "26C041H": {
+  "uid": "057395bdd4720606daaa96bbbf8ce2ea",
+  "code": "26C041H",
+  "name": "CORBEILLES DIGITALE",
+  "catch_phrase": "Corbeilles gourmandes",
+  "start_date": "2026-11-10T00:00:00Z",
+  "display_start_date": "2026-11-08T00:00:00Z",
+  "end_date": "2026-12-12T23:59:59Z",
+  "updatedDate": "2026-12-01T08:02:32Z",
+  "pageCount": "1",
+  "shop": {
+   "name": "SAINTE EULALIE",
+   "centrale": "SCASO",
+   "zone": "3",
+   "coords": {
+    "lat": "44.906420",
+    "long": "-0.489199"
+   },
+   "sue_url": "https://e.leclerc/mag/e-leclerc-sainte-eulalie",
+   "caterer_url": "",
+   "contact_info": {
+    "address": "AVENUE DE L'AQUITAINE CENTRE COMM. GRAND TOUR",
+    "city": "SAINTE EULALIE",
+    "country": "France",
+    "email": "romain.bazouin@scaso.fr, alexandra.garces@scaso.fr, damien.favre@scaso.fr, elodie.amilhat@scaso.fr, florian.chaput@scaso.fr",
+    "location_code": "33560",
+    "phone": "05.56.77.35.35"
+   },
+   "opening_hours": null
+  },
+  "exclusions": "CORBEILLES GOURMANDES\nDU 10 NOVEMBRE AU 12 DÉCEMBRE 2026\nMagasin de Brive\nHors CD, DVD, jeux vidéo, télévisions, librairie et gros électroménager.\nMagasin de Bergerac, route de Périgueux\nHors produits rayons textile et bazar.\nMagasin d’Arès\nHors mobilier et ameublement, les produits Auto sont disponibles au magasin L'Auto, les produits Jardin, Plein Air, Bricolage sont disponibles au magasin Brico/Jardi\nMagasin de Langon\nHors vélos adultes.\nMagasin de Libourne \nHors textile.\nMagasin de Pessac\nHors produits micro-informatiques, son, Hi-Fi, TV, consoles de jeux, vidéo & gros électroménager.\nNous vous remercions de votre compréhension.",
+  "is_paf": false,
+  "show_paf": true,
+  "catalogVisibilityMax": false,
+  "show_zone": false,
+  "documentUid": "4009bd0f010105aad5d1f0765d6f585e",
+  "background_url": "",
+  "trade_brands": [],
+  "errata": [],
+  "activities": [
+   "101-1"
+  ],
+  "display_catalog": true,
+  "is_food": true,
+  "starting_date_from": false,
+  "theme": null,
+  "activity": null,
+  "geo_area": "SCASO",
+  "tags": [],
+  "external_redirect": null
+ },
+ "26D001D": {
+  "uid": "b640df77f086c8692d3eeb29363c89fc",
+  "code": "26D001D",
+  "name": "MARIAGE",
+  "catch_phrase": "Alliances et bijoux",
+  "start_date": "2026-04-20T00:00:00Z",
+  "display_start_date": "2026-04-06T00:00:00Z",
+  "end_date": "2026-12-31T23:59:59Z",
+  "updatedDate": "2026-04-17T16:30:47Z",
+  "pageCount": "18",
+  "shop": {
+   "name": "SAINTE EULALIE",
+   "centrale": "SCASO",
+   "zone": "3",
+   "coords": {
+    "lat": "44.906420",
+    "long": "-0.489199"
+   },
+   "sue_url": "https://e.leclerc/mag/e-leclerc-sainte-eulalie",
+   "caterer_url": "",
+   "contact_info": {
+    "address": "AVENUE DE L'AQUITAINE CENTRE COMM. GRAND TOUR",
+    "city": "SAINTE EULALIE",
+    "country": "France",
+    "email": "romain.bazouin@scaso.fr, alexandra.garces@scaso.fr, damien.favre@scaso.fr, elodie.amilhat@scaso.fr, florian.chaput@scaso.fr",
+    "location_code": "33560",
+    "phone": "05.56.77.35.35"
+   },
+   "opening_hours": null
+  },
+  "exclusions": "",
+  "is_paf": true,
+  "show_paf": true,
+  "catalogVisibilityMax": false,
+  "show_zone": false,
+  "documentUid": "8d9c7659c709c6c978dc152b9f08f0f3",
+  "background_url": "",
+  "trade_brands": [],
+  "errata": [],
+  "activities": [
+   "003-1"
+  ],
+  "display_catalog": true,
+  "is_food": true,
+  "starting_date_from": false,
+  "theme": null,
+  "activity": null,
+  "geo_area": "",
+  "tags": [],
+  "external_redirect": null
+ },
+ "26D003D": {
+  "uid": "058172979cecf7b0e482bc999a17c2f7",
+  "code": "26D003D",
+  "name": "ENFANTS",
+  "catch_phrase": "Bijoux pour enfants",
+  "start_date": "2026-02-17T00:00:00Z",
+  "display_start_date": "2026-02-15T00:00:00Z",
+  "end_date": "2026-12-31T23:59:59Z",
+  "updatedDate": "2026-12-01T08:03:47Z",
+  "pageCount": "18",
+  "shop": {
+   "name": "SAINTE EULALIE",
+   "centrale": "SCASO",
+   "zone": "3",
+   "coords": {
+    "lat": "44.906420",
+    "long": "-0.489199"
+   },
+   "sue_url": "https://e.leclerc/mag/e-leclerc-sainte-eulalie",
+   "caterer_url": "",
+   "contact_info": {
+    "address": "AVENUE DE L'AQUITAINE CENTRE COMM. GRAND TOUR",
+    "city": "SAINTE EULALIE",
+    "country": "France",
+    "email": "romain.bazouin@scaso.fr, alexandra.garces@scaso.fr, damien.favre@scaso.fr, elodie.amilhat@scaso.fr, florian.chaput@scaso.fr",
+    "location_code": "33560",
+    "phone": "05.56.77.35.35"
+   },
+   "opening_hours": null
+  },
+  "exclusions": "",
+  "is_paf": true,
+  "show_paf": true,
+  "catalogVisibilityMax": false,
+  "show_zone": false,
+  "documentUid": "f1626c0e98673bae2fb0fdbdb01fd3ed",
+  "background_url": "",
+  "trade_brands": [],
+  "errata": [],
+  "activities": [
+   "003-1"
+  ],
+  "display_catalog": true,
+  "is_food": true,
+  "starting_date_from": false,
+  "theme": null,
+  "activity": null,
+  "geo_area": "",
+  "tags": [],
+  "external_redirect": null
+ },
+ "26D010D": {
+  "uid": "0ded9f10d9cdfa70c0496503980880b9",
+  "code": "26D010D",
+  "name": "HIVER",
+  "catch_phrase": "Bijoux d'hiver",
+  "start_date": "2026-11-03T00:00:00Z",
+  "display_start_date": "2026-11-01T00:00:00Z",
+  "end_date": "2026-12-31T23:59:59Z",
+  "updatedDate": "2026-12-01T08:04:03Z",
+  "pageCount": "24",
+  "shop": {
+   "name": "SAINTE EULALIE",
+   "centrale": "SCASO",
+   "zone": "3",
+   "coords": {
+    "lat": "44.906420",
+    "long": "-0.489199"
+   },
+   "sue_url": "https://e.leclerc/mag/e-leclerc-sainte-eulalie",
+   "caterer_url": "",
+   "contact_info": {
+    "address": "AVENUE DE L'AQUITAINE CENTRE COMM. GRAND TOUR",
+    "city": "SAINTE EULALIE",
+    "country": "France",
+    "email": "romain.bazouin@scaso.fr, alexandra.garces@scaso.fr, damien.favre@scaso.fr, elodie.amilhat@scaso.fr, florian.chaput@scaso.fr",
+    "location_code": "33560",
+    "phone": "05.56.77.35.35"
+   },
+   "opening_hours": null
+  },
+  "exclusions": "",
+  "is_paf": true,
+  "show_paf": true,
+  "catalogVisibilityMax": false,
+  "show_zone": false,
+  "documentUid": "d759fd4dafe627c51cbe658bd8180de4",
+  "background_url": "",
+  "trade_brands": [],
+  "errata": [],
+  "activities": [
+   "003-1"
+  ],
+  "display_catalog": true,
+  "is_food": true,
+  "starting_date_from": false,
+  "theme": null,
+  "activity": null,
+  "geo_area": "",
+  "tags": [],
+  "external_redirect": null
+ },
+ "26D011D": {
+  "uid": "9de9cddbb759e00cb90ed9bd43f00e76",
+  "code": "26D011D",
+  "name": "CADEAUX",
+  "catch_phrase": "Bijoux à offrir",
+  "start_date": "2026-11-24T00:00:00Z",
+  "display_start_date": "2026-11-22T00:00:00Z",
+  "end_date": "2026-12-05T23:59:59Z",
+  "updatedDate": "2026-12-01T08:04:15Z",
+  "pageCount": "8",
+  "shop": {
+   "name": "SAINTE EULALIE",
+   "centrale": "SCASO",
+   "zone": "3",
+   "coords": {
+    "lat": "44.906420",
+    "long": "-0.489199"
+   },
+   "sue_url": "https://e.leclerc/mag/e-leclerc-sainte-eulalie",
+   "caterer_url": "",
+   "contact_info": {
+    "address": "AVENUE DE L'AQUITAINE CENTRE COMM. GRAND TOUR",
+    "city": "SAINTE EULALIE",
+    "country": "France",
+    "email": "romain.bazouin@scaso.fr, alexandra.garces@scaso.fr, damien.favre@scaso.fr, elodie.amilhat@scaso.fr, florian.chaput@scaso.fr",
+    "location_code": "33560",
+    "phone": "05.56.77.35.35"
+   },
+   "opening_hours": null
+  },
+  "exclusions": "",
+  "is_paf": true,
+  "show_paf": true,
+  "catalogVisibilityMax": false,
+  "show_zone": false,
+  "documentUid": "037221bdf6faae2f12ef7014a2905932",
+  "background_url": "",
+  "trade_brands": [],
+  "errata": [],
+  "activities": [
+   "003-1"
+  ],
+  "display_catalog": true,
+  "is_food": true,
+  "starting_date_from": false,
+  "theme": null,
+  "activity": null,
+  "geo_area": "",
+  "tags": [],
+  "external_redirect": null
+ },
+ "26G002V": {
+  "uid": "500fbed47146aa3cff60666e69a941e2",
+  "code": "26G002V",
+  "name": "Voyages AH 2026/2027",
+  "catch_phrase": "Voyages automne-hiver",
+  "start_date": "2026-07-27T00:00:00Z",
+  "display_start_date": "2026-07-25T00:00:00Z",
+  "end_date": "2027-03-31T23:59:59Z",
+  "updatedDate": "2026-12-01T08:05:22Z",
+  "pageCount": "1",
+  "shop": {
+   "name": "SAINTE EULALIE",
+   "centrale": "SCASO",
+   "zone": "3",
+   "coords": {
+    "lat": "44.906420",
+    "long": "-0.489199"
+   },
+   "sue_url": "https://e.leclerc/mag/e-leclerc-sainte-eulalie",
+   "caterer_url": "",
+   "contact_info": {
+    "address": "AVENUE DE L'AQUITAINE CENTRE COMM. GRAND TOUR",
+    "city": "SAINTE EULALIE",
+    "country": "France",
+    "email": "romain.bazouin@scaso.fr, alexandra.garces@scaso.fr, damien.favre@scaso.fr, elodie.amilhat@scaso.fr, florian.chaput@scaso.fr",
+    "location_code": "33560",
+    "phone": "05.56.77.35.35"
+   },
+   "opening_hours": null
+  },
+  "exclusions": "",
+  "is_paf": true,
+  "show_paf": true,
+  "catalogVisibilityMax": false,
+  "show_zone": false,
+  "documentUid": "8f5e9e353c45e1e62b9e79948bfb5e4b",
+  "background_url": "",
+  "trade_brands": [],
+  "errata": [],
+  "activities": [
+   "011-1"
+  ],
+  "display_catalog": true,
+  "is_food": true,
+  "starting_date_from": false,
+  "theme": null,
+  "activity": {
+   "inactive": false,
+   "name": "GSA",
+   "sector_uids": [
+    "d65ec4d37a06c782280d23ab7ef40e5e",
+    "a2557ce063b0e76c52a5a295987dbef2",
+    "ca1f1695d4836e6706a900cb14c588dd",
+    "8f2f8c2f0dde135ac53cd715cbb18f62",
+    "8a9b9464acbc2ddcb49fab782ddafcdc",
+    "8bfe69ef1ad47a4b791797dfa64e109d",
+    "49e66f23c2a7765e226dc4abbb94a415",
+    "545722bd400b1bfb70bbd4baa387240c",
+    "c1e14e044d1c6006218e65eb2f414a00",
+    "69aaf3919084cac24459ae3e73b04f20",
+    "06e0bb95e6427d4fd95aa5c2a52eb0ff",
+    "cad1ec7becdc689b4bb24a542bf8f261",
+    "5614d6ff35206a567f02faf5b5d99d81",
+    "39382a58ec21db9eef544971416881ff",
+    "fa56b7f74d8898775788c1c3053a4338",
+    "a026ba20eb1dd65d180840e4f0538e0d",
+    "00640f1972ef381b95cedfa80f9cc8f9",
+    "17ea91f02a16049f712c24b57b1d6e04",
+    "6da448c27725553bf20647563e043d7b",
+    "edf1e184b01e2b70ff99269244d0d328",
+    "ab87fb18f7a5d159a4e8ebd21e21ea22",
+    "26fb76e93788149b2c00425e3b04dc20",
+    "2b09252d7a5c896f8ca1db4ec60c8bcb",
+    "9b0228e73ad0c0e23733bac9514c9b9e",
+    "1de1b910db0c9606fb9023b0884c0876",
+    "559fe3041303809ce92df7d2cf9ba032",
+    "fcd064b77aa55f39943f533864019b58",
+    "47daeea45d1f6243d518431996c809a4",
+    "7480935f528108284dc4722586d3b115",
+    "e5b335d4b002b6408cfc0beece1855fd",
+    "3af428501d3940788bd699c84ae3b8ee",
+    "2900fa65469f9a81cba74832530b912c",
+    "fb0b689ca13963f4d29fb3e0202b3222",
+    "26595236eaaf672f1726062ec25f8710",
+    "b429720a9efedff398e3d16f66c60820",
+    "8cd16a05f37c65f3d1fa693a78d4780d",
+    "76ce72c6589c41bbee400f44a017f2c1",
+    "f6aba016186bd5826300efe9364121b6",
+    "911d8e3a742ad1d92e0aa49a83e7507c",
+    "62de2ec16b2ab193f66f178385c7379c",
+    "35a244300f7b590c91254b8e244c352f",
+    "99d63d5c1a44c0de27c15e74749d181a",
+    "3aa4d1321527c2fdae48b3022441b95b",
+    "c999965212fbe38ae834792e24be28c2",
+    "316f2e70da266599640cfd161800f316",
+    "286e5e9b0b399ab7258cf87d191e8c6d",
+    "de6915b1025ae2dc7c31968cd56d46e9",
+    "a8aedbda60a67a89c8b733aeee1510e3",
+    "774384e5b624acf50f2ae89225c8023d",
+    "e378ffe345e2dc231349cc920c58f6a4",
+    "0c91a87bfc68a611a0d9f120443648aa",
+    "9eaea248221978e602a6de192fb94e89",
+    "fda98c2fc37b7395d3d48a3d044e51e0",
+    "f7fa020c251e293260a4861486620f91",
+    "010795782a344c4f045d2d184f6b033f",
+    "0235f510ee82c9c60ff95f2cf942c7e3",
+    "7c1bc7282f8285a9d35ab8c32012b473",
+    "8b9c0bbd01c4ca7c007c7033c39fc4c2",
+    "cb5f925b49c45da4d90b2c35ce12787a",
+    "c746fe86bfca7bbba75b18bffddadedd",
+    "04ff4a71196e9c177a0f7fc9b065044b",
+    "e08da6503934874c9f8a3d0537922e17",
+    "39ffe0b89fc75085bb7596ef8830c4ea",
+    "4f65dbba932b96adc4cb5049115fe476",
+    "56fd86fe2f92e0e261fa36bbff63c842",
+    "148357cfa474ccae6f745f3536267174",
+    "1e8016f23a98e6f03db8555ba58db3db",
+    "0295164f29cbe5528afc07d81693cc2a",
+    "49491df7b6894a790606532f3c0de092",
+    "78141709e1740f021bc4669ad191f9d5",
+    "6719e5a871118bd65144d49d32499b3c",
+    "eea7ddec91377f84c5517c6c9770b9bb",
+    "789b718ac70193411aa89f182092932a",
+    "7069b57282962cca538ee8bf0c9dae5e",
+    "ecec9596baa519e8f60ed21087f7c482",
+    "ef010a64301d38b00037d5880a173bdd",
+    "9bfd0e0fbc6fb869a01a3fa01d0d5fe0",
+    "882c749f0771f73f46b9b9d98f7e8d0c",
+    "bd3d81258fe4ec0da9d479ca976216f0",
+    "44c14ffb0e50669c6dd3a8012932dcef",
+    "c53cd661bc9b7915715746ea9b34fac7",
+    "fd64314972c1c26a4a4227941c68b745",
+    "fc65df8a261e37bb904ef03a10410732",
+    "a844458d2e0659a240d205c68e0ca291"
+   ],
+   "uid": "e1ce25038615908bc1f0827dedabbbaa"
+  },
+  "geo_area": "",
+  "tags": [],
+  "external_redirect": null
+ },
+ "26G007G": {
+  "uid": "85811c40c8472cfb0f7382b0b9e792fb",
+  "code": "26G007G",
+  "name": "CADEAUX 2",
+  "catch_phrase": "Cadeaux pour tous",
+  "start_date": "2026-12-01T00:00:00Z",
+  "display_start_date": "2026-11-29T00:00:00Z",
+  "end_date": "2026-12-19T23:59:59Z",
+  "updatedDate": "2026-12-01T08:05:48Z",
+  "pageCount": "72",
+  "shop": {
+   "name": "SAINTE EULALIE",
+   "centrale": "SCASO",
+   "zone": "3",
+   "coords": {
+    "lat": "44.906420",
+    "long": "-0.489199"
+   },
+   "sue_url": "https://e.leclerc/mag/e-leclerc-sainte-eulalie",
+   "caterer_url": "",
+   "contact_info": {
+    "address": "AVENUE DE L'AQUITAINE CENTRE COMM. GRAND TOUR",
+    "city": "SAINTE EULALIE",
+    "country": "France",
+    "email": "romain.bazouin@scaso.fr, alexandra.garces@scaso.fr, damien.favre@scaso.fr, elodie.amilhat@scaso.fr, florian.chaput@scaso.fr",
+    "location_code": "33560",
+    "phone": "05.56.77.35.35"
+   },
+   "opening_hours": null
+  },
+  "exclusions": "DU 1ER DÉCEMBRE AU 19 DÉCEMBRE 2026\n16 RIVIÈRES/LA ROCHEFOUCAULD Hypermarché et Brico E.Leclerc, Route de Limoges\n 05 45 63 06 82 RCS 388 081 986 ANGOULÊME\n50 AGNEAUX/ST-LÔ  02 33 06 18 18 RCS 307 615 757 COUTANCES\n61 L’AIGLE  02 33 24 44 44 RCS 423 734 367 ALENÇON\nLA FERTÉ MACÉ  02 33 37 51 00 RCS 344 681 473 ALENÇON\n76 GONFREVILLE L’ORCHER  02 35 13 45 00 RCS 321 377 079 LE HAVRE\nST PIERRE LÈS ELBEUF  02 32 96 24 00 RCS 340 774 827 ROUEN\nYVETOT  02 35 95 97 35 RCS 379 767 379 YVETOT\n86 POITIERS Espace Culturel, Parapharmacie, Optique, Manège à Bijoux, Drive, L’Auto, Location, Voyages\n 05 49 42 20 00 RCS 327 280 319 POITIERS\n87 SAINT-JUNIEN  05 55 02 00 20 RCS 413 891 011 LIMOGES\n\nDU 1ER DÉCEMBRE AU 19 DÉCEMBRE 2026\n78 BOIS D’ARCY  01 30 14 41 41 RCS 514 930 320 VERSAILLES\n94 BONNEUIL SUR MARNE(1), 1 et 3 avenue du Bicentenaire  01 56 71 70 00 RCS 521 165 654 CRÉTEIL\nORLY, 8 Place Gaston Viens  01 48 92 18 18 RCS 381 499 151 CRÉTEIL\nVITRY - SUR - SEINE  01 47 18 19 20 RCS 328 386 669 CRÉTEIL\n(1) Ne participe pas aux offres CD, DVD, textile et chaussures.\n\nDU 1ER DÉCEMBRE AU 19 DÉCEMBRE 2026\n22 DINAN(3)(P) Pays de Rance et sa Galerie Commerciale  02 96 87 67 67 RCS 027 250 323 ST-MALO\n35 ST-GRÉGOIRE RENNES-NORD(2)(P)  02 99 84 86 86 RCS 320 292 204 RENNES\n44 ANCENIS ST GÉRÉON(P)  02 40 96 12 44 RCS 328 400 023 NANTES - CLISSON(3)  02 40 36 17 90 RCS 872 801 089 NANTES\nNANTES PARIDIS(2)(P) Route de Paris  02 40 18 65 65 RCS 871 800 769 NANTES\nST NICOLAS DE REDON  02 99 71 38 22 RCS 316 514 546 SAINT-NAZAIRE\nST-HERBLAIN ATLANTIS(2)(P)  02 40 92 09 10 RCS 869 800 508 NANTES\n49 SEGRÉ  02 41 92 25 54 RCS 070 201 132 ANGERS\n56 VANNES(1)(2)(P) Parc-Lann  02 97 46 60 40 RCS 438 911 927 VANNES\n85 CHALLANS(3)  02 51 49 79 80 RCS 385 254 008 LA ROCHE-SUR-YON\nLES HERBIERS  02 51 92 93 13 RCS 330 598 202 LA ROCHE-SUR-YON\nLES SABLES-D’OLONNE(3)(P)  02 51 23 84 84 RCS 350 665 022 LA ROCHE-SUR-YON\n(1) Les produits gros électroménager ne sont pas suivis par le Centre E.LECLERC de Vannes (56).\n(2) Les produits cycles ne sont pas suivis par les Centres E.LECLERC de St-Grégoire Rennes-Nord (35), de Nantes Paridis (44), de St-Herblain Atlantis (44) et de Vannes (56).\n(3) Les produits chaussures ne sont pas suivis par les Centres E.LECLERC de Dinan (22), de Clisson (44), de Challans (85) et des Sables d’Olonne (85). (P) Parking couvert.\n\n\nDU 1ER DÉCEMBRE AU 12 DÉCEMBRE 2026\n25 MONTBÉLIARD  03 81 99 58 58 RCS 349 213 983 BELFORT - 57 CREUTZWALD  03 87 29 23 33 RCS 493 767 198 METZ\nFREYMING MERLEBACH  03 87 29 77 90 RCS 831 677 661 SARREGUEMINES\nSARREBOURG  03 87 03 13 52 RCS 324 730 761 METZ - 67 MARMOUTIER  03 88 71 64 00 RCS 800 261 323 SAVERNE\nSÉLESTAT Z.I. Nord  03 88 58 83 43 RCS 500 430 152 COLMAR - WASSELONNE  03 88 04 80 60 RCS 450 331 301 SAVERNE\n68 CERNAY(26)(31)  03 89 75 40 20 RCS 326 258 670 MULHOUSE - SAINT-LOUIS(9)(11)(26)  03 89 70 97 00 RCS 388 344 814 SAINT-LOUIS\nWINTZENHEIM-LOGELBACH  03 89 30 29 29 RCS 800 249 559 COLMAR\n70 LURE Centre Commercial des Cloyes  03 84 62 88 22 RCS 389 284 662 VESOUL\nPUSEY  03 84 97 30 30 RCS 324 418 904 VESOUL - 88 NEUFCHÂTEAU  03 29 06 02 02 RCS 345 219 117 ÉPINAL\n90 BELFORT Avenue du Général De Gaulle  03 84 90 36 50 RCS 324 106 764 BELFORT\n(9) Ne participe pas à l’offre végétaux. (11) Ne participe pas à l’offre mobilier. (26) Ne participe pas à l’offre décorations de Noël. (31) Ne participe pas à l’offre bougie.\n\n\nDU 1ER DÉCEMBRE AU 12 DÉCEMBRE 2026\n59 BAILLEUL  03 28 42 63 63 RCS 403 521 909 HAZEBROUCK\nBELLAING entre Denain et Valenciennes  03 27 21 96 96 RCS 350 166 120 VALENCIENNES\nHAZEBROUCK(1)  03 28 49 50 00 RCS 442 308 920 DUNKERQUE\nST AMAND LES EAUX  03 27 21 67 30 RCS 387 580 541 VALENCIENNES\n62 DAINVILLE  03 21 51 11 45 RCS 385 110 085 ARRAS\nETAPLES SUR MER / LE TOUQUET(2)  03 21 94 20 14 RCS 804 911 592 BOULOGNE SUR MER\nNOEUX-LES-MINES(3)  03 21 61 06 00 RCS 323 859 249 ARRAS\nOUTREAU(4)  03 21 10 28 28 RCS 400 149 092 BOULOGNE SUR MER\n(1) Ne participe pas aux offres textile, puériculture, meubles, chaussures et offres sport. (2) Ne participe pas aux offres CD-DVD-Vinyles et jeux vidéos.\n(3) Ne participe pas aux offres téléphonie mobile. (4) Ne participe pas à l’opération vignettage.\n\n\nDU 1ER DÉCEMBRE AU 12 DÉCEMBRE 2026\n10 SAINT PARRES AUX TERTRES Centre Commercial E.Leclerc  03 25 72 16 16 RCS 452 013 667 TROYES\n51 DIZY ÉPERNAY(1)  03 26 55 14 55 RCS 450 945 266 REIMS - FAGNIÈRES(4)  03 26 69 35 35 RCS 306 216 482 CHÂLONS EN CHAMPAGNE\nPIERRY  03 26 54 06 33 RCS 488 768 284 REIMS - SAINT BRICE COURCELLES  03 26 86 98 00 RCS 352 711 147 REIMS\nVITRY LE FRANÇOIS  03 26 74 27 27 RCS 442 365 375 CHÂLONS EN CHAMPAGNE\n54 VANDOEUVRE LES NANCY(2) Boulevard de l’Europe  03 83 50 80 00 RCS 507 608 578 NANCY\n55 BAR LE DUC(3) Centre Commercial de la Grande Terre  03 29 79 27 45 RCS 513 254 920 BAR LE DUC\nVERDUN  03 29 86 02 00 RCS 439 317 280 VERDUN - 57 FAMECK A30  03 82 82 20 50 RCS 485 277 289 THIONVILLE\nHAUCONCOURT A31 Sortie Maizières les Metz  03 87 80 53 33 RCS 484 058 664 METZ\nMARLY METZ METROPOLE(3) 1, La Belle Fontaine  03 87 62 80 00 RCS 326 233 574 METZ - THIONVILLE Linkling III  03 82 59 50 00 RCS 302 572 227 THIONVILLE\n77 COULOMMIERS ZI Boulevard de la Marne  01 64 03 62 12 RCS 325 437 622 MEAUX - PROVINS Z.I. de la Voulzie  01 60 67 61 62 RCS 451 156 244 PROVINS\nVARENNES SUR SEINE Espace Commercial E.Leclerc “Le Bréau” - Route du Bréau  01 64 70 55 10 RCS 498 417 005 MELUN\n89 MIGENNES  03 86 80 08 66 RCS 451 096 101 SENS\nMagasins agréés pour les activités de distribution de produits phytopharmaceutiques à des utilisateurs non professionnels, par le Ministère en charge de l’agriculture.\n(1) Les articles textile ne sont pas disponibles dans le centre E.Leclerc de Dizy Epernay (51). (2) Les articles textile Enfants et Juniors ne sont pas disponibles dans le centre E.Leclerc de Vandoeuvre (54).\n(3) Les articles fleurs et plantes ne sont pas disponibles dans les centres E.Leclerc de Bar Le Duc (55) et de Marly Metz Métropole (57). (4) Le rayon puériculture n’est pas disponible dans le centre E.Leclerc de Fagnières (51).\n\n\nDU 1ER DÉCEMBRE AU 12 DÉCEMBRE 2026\n60 PONT - SAINTE - MAXENCE Centre Commercial VAL D’HALATTE\n(ouvert le dimanche de 9h à 12h30)  03 44 72 27 77 RCS 344 781 919 COMPIÈGNE\n89 SENS  03 86 64 40 00 RCS 331 260 927 SENS\n93 CLICHY - SOUS - BOIS/LIVRY - GARGAN\n(ouvert tous les dimanches de 9h à 12h45)  01 43 01 50 00 RCS 328 762 570 BOBIGNY\nLE BLANC - MESNIL Centre Commercial PLEIN AIR - 192 Avenue Charles Floquet\n(ouvert le dimanche matin)  01 49 39 57 30 RCS 501 219 323 BOBIGNY\n95 OSNY/PONTOISE (ouvert tous les dimanches de 8h30 à 12h45)  01 30 30 12 26 RCS 521 251 082 PONTOISE\n\nDU 1ER DÉCEMBRE AU 12 DÉCEMBRE 2026\n22 PLÉRIN  02 96 79 27 92 RCS 309 410 025\n29 GOUESNOU  02 98 41 20 20 RCS 802 611 095\nLANDERNEAU  02 98 21 47 11 RCS 442 439 873\nLANDIVISIAU (Sauf Textile et Chaussures)  02 98 68 16 49 RCS 306 664 350\nQUIMPER  02 98 98 50 50 RCS 339 838 559\n56 QUÉVEN (Sauf Gros électroménager)  02 97 80 13 13 RCS 344 309 703\n71 AUTUN Centre Commercial PORTE SAINT-ANDRÉ  03 85 86 52 80 RCS 448 848 507 CHALON S/SAONE\n79 NIORT Espace Mendès-France  05 49 17 80 00 RCS 331 302 562 NIORT\n\nDU 1ER DÉCEMBRE AU 19 DÉCEMBRE 2026\n13 ARLES(1)(17)  04 90 99 09 00 RCS 497 630 459 TARASCON\n17 JONZAC Av. Monseigneur Chauvin - Ouvert tous les Dimanches matin de 9h à 12h30  05 46 48 45 11 RCS 329 651 129 JONZAC\n20 GRAND BASTIA*(16)  04 95 30 14 50 RCS 344 125 984 BASTIA - OLETTA*(1)(3)(5)(6)(8)(9)(10)(11)(12)(13)(15)(16)(17)  04 95 55 55 25 RCS 533 217 766 BASTIA\n24 BERGERAC Route de Bordeaux  05 53 63 68 68 RCS 389 881 343 BERGERAC - 33 BLAYE  05 57 42 60 60 RCS 319 227 559 BLAYE\nCOUTRAS Ouvert du Lundi au Samedi de 8h30 à 20h - Ouvert tous les Dimanches matin de 8h45 à 12h15  05 57 56 02 56 RCS 319 471 959 LIBOURNE\nLE NOUVEL ESPACE - Ouvert du Lundi au Samedi de 9h à 12h et de 14h à 19h  05 57 49 02 24 Drive - Ouvert du Lundi au Samedi de 8h30 à 20h  05 57 56 02 55\nLESPARRE RD 1215 C.C. Terre Rouge - ZAC de Belloc - Horaires disponibles sur www.e-leclerc.com  05 56 73 25 00 RCS 314 197 575 BORDEAUX\nMIOS RD 216 - Ouvert du Lundi au Samedi de 8h30 à 20h et le Dimanche matin de 9h à 12h45  05 56 82 78 37 RCS 515 227 742 BORDEAUX\nSAINT MÉDARD EN JALLES 34 Av. Descartes, Sortie rocade 8 ou 9  05 56 70 80 80 RCS 470 202 995 BORDEAUX\nSAINTE EULALIE A10, Sortie 43  05 56 77 35 35 RCS 424 342 475 BORDEAUX - 40 ST-PIERRE-DU-MONT  05 58 05 54 54 RCS B322 376 161 MONT DE MARSAN\nST-PAUL-LES-DAX(18)  05 58 56 55 55 RCS B987 020 336 DAX - 47 VILLENEUVE-SUR-LOT  05 53 01 58 58 RCS B340 683 473 AGEN\n65 MÉRIDIEN IBOS/TARBES(19)  05 62 90 62 62 RCS B592 780 043 TARBES - 84 CARPENTRAS(6)(16)  04 90 63 16 83 RCS 399 410 919 CARPENTRAS\n(1) Pas d’offre promotionnelle Textile. (2) Pas d’offre promotionnelle Bazar. (3) Pas d’offre promotionnelle Multimédia. (4) Pas d’offres promotionnelles Fleurs et Plantes. (5) Pas d’offre promotionnelle sur le pétrole Clam.\n(6) Pas d’offre promotionnelle Gros électroménager. (7) Pas d’offres promotionnelles Boulangerie/Pâtisserie. (8) Pas d’offre promotionnelle Téléphonie. (9) Pas d’offre promotionnelle Culturel. (10) Pas d’offre promotionnelle Jardin.\n(11) Pas d’offres promotionnelles Meubles. (12) Pas d’offres promotionnelles Cycles. (13) Pas d’offres promotionnelles Chaussures. (14) Pas d’offres promotionnelles Poissonnerie. (15) Pas d’offre promotionnelle outillage de jardin motorisé.\n(16) Ne dispose pas de terminal de cuisson certifié bio. (17) Pas d’offre promotionnelle Puériculture. (18) Ne participe pas aux offres Mobilier d’intérieur et Gros électroménager.\n(19) Ne participe pas aux offres mobilier d’intérieur, produits de musculation, natation et sports collectifs. *Offres promotionnelles valables du 02/12 au 19/12/2026.\n\nDU 1ER DÉCEMBRE AU 12 DÉCEMBRE 2026\n28 CHARTRES/BARJOUVILLE  02 37 91 59 70 RCS 326 554 607 CHARTRES\nCHATEAUDUN/ST - DENIS LES PONTS  02 37 45 39 23 RCS 312 397 029 CHARTRES\n35 RENNES CLEUNAY  02 23 40 23 23 RCS 305 008 476 RENNES\nVITRE(1)  02 99 75 20 40 RCS 304 690 332 RENNES - 37 AMBOISE  02 47 23 35 80 RCS 350 580 320 AMBOISE\nCHINON  02 47 93 59 30 RCS 319 531 034 TOURS - TOURS NORD  02 47 51 68 09 RCS 402 379 093 TOURS\n45 AMILLY/MONTARGIS  02 38 95 05 15 RCS 330 066 531 MONTARGIS - CHÉCY(2)  02 38 46 55 50 RCS 316 779 693 ORLÉANS\nFLEURY - LES - AUBRAIS  02 38 61 43 69 RCS 399 766 831 ORLÉANS\net/ou FLEURY - LES - AUBRAIS JARDI BRICO ANIMALERIE  02 38 84 66 20 RCS 428 889 422 ORLÉANS\nOLIVET/LA SOURCE  02 38 41 79 79 RCS 325 184 596 ORLÉANS - 61 ALENÇON, Rte du Mans  02 33 81 41 00 RCS 312 068 307 MAMERS\n72 ALLONNES  02 43 39 40 41 RCS 791 230 725 LE MANS - LE MANS  02 43 74 60 00 RCS 577 050 578 LE MANS\n(1) Ne participe pas aux offres gros électroménager et végétaux. (2) Ne participe pas aux offres textile et chaussures.\n\nDU 1ER DÉCEMBRE AU 19 DÉCEMBRE 2026\n\n12 ONET - LE - CHÂTEAU Pôle commercial Comtal Sud, L’Estréniol Hypermarché et Espace Culturel RCS 325 930 139 RODEZ\n31 ST-ORENS(1) rocade est, sortie 18 - Parking couvert - Ouvert du lundi au jeudi de 9h à 20h30\nvendredi et samedi de 9h à 21h et le dimanche 9h à 12h30 RCS 309 066 876 TOULOUSE\n34 ST - AUNÈS RN 113 direction Nîmes ou autoroute A709 sortie 28 Vendargues\nEcoparc départemental - Parking couvert RCS 480 393 164 MONTPELLIER\n66 PERPIGNAN Centre Commercial Perpignan POLYGONE RCS 348 284 597 PERPIGNAN\nPERPIGNAN SUD RCS 316 539 071 PERPIGNAN\n82 MONTAUBAN Sapiac RCS 319 822 953 MONTAUBAN\n(1) Les offres des rayons meuble, appareil photo et accessoires animalerie ne sont pas disponibles dans ce magasi\n\nDU 1ER DÉCEMBRE AU 19 DÉCEMBRE 2026\n01 BOURG-EN-BRESSE(1)  04 74 22 54 41 RCS 326 684 917 BOURG-EN-BRESSE\nFERNEY-VOLTAIRE(2)  04 50 42 80 00 RCS 440 676 989 BOURG-EN-BRESSE\n26 SAINT-PAUL-LÈS-ROMANS  04 75 05 50 00 RCS 436 580 070 ROMANS\n38 ÉCHIROLLES/COMBOIRE  04 76 33 31 38 RCS 493 150 239 GRENOBLE\nVIENNE  04 74 31 97 05 RCS 347 831 851 VIENNE\n42 ANDRÉZIEUX-BOUTHÉON  04 77 02 10 21 RCS 339 377 467 SAINT-ÉTIENNE\n69 CIVRIEUX D’AZERGUES  04 78 43 15 55 RCS 323 086 827 LYON\n(1) Bourg-en-Bresse : Magasin ne détenant pas : meubles, vélos, produits multimédia et culturel, gros électroménager et l’ensemble des produits petits électroménagers.\n(2) Ferney-Voltaire : Magasin ne détenant pas l’ensemble des articles textiles, chaussures, sous-vêtements, chaussants, accessoires de mode, linge de maison et d’office.",
+  "is_paf": false,
+  "show_paf": true,
+  "catalogVisibilityMax": false,
+  "show_zone": false,
+  "documentUid": "34cf6477f55a54a74e44a832219f57d4",
+  "background_url": "",
+  "trade_brands": [
+   {
+    "name": "PHILIPS",
+    "logo_url": "https://leclerc.solidwind.io/v2/datafiles/075c0647926e88781d9e3eae5027bff7",
+    "ban_url": "https://leclerc.solidwind.io/v2/datafiles/d6d058a2dddd618a51150f379a056ed2"
+   },
+   {
+    "name": "L'ORÉAL PARIS",
+    "logo_url": "https://leclerc.solidwind.io/v2/datafiles/88882c18d59c08a92653f53a9daeb72a",
+    "ban_url": "https://leclerc.solidwind.io/v2/datafiles/7ade8c26bad450b7ee65f57e4fc06618"
+   }
+  ],
+  "errata": [
+   {
+    "product_uid": "d7abe4a52a5342c3f16d42277f1ee23a",
+    "file_url": "https://leclerc.solidwind.io/v2/datafiles/21a3c275ee169161cd067245f62c33f2"
+   },
+   {
+    "product_uid": "6069e4ca56fb19368ac24f67c3b82682",
+    "file_url": "https://leclerc.solidwind.io/v2/datafiles/dd7dafc0c9f7c833b5ad9016a6ec1716"
+   },
+   {
+    "product_uid": "190c1055227934987200d5f6bf0473c7",
+    "file_url": "https://leclerc.solidwind.io/v2/datafiles/ec8a2bf8f663e6b5b0c0100cd5022ce6"
+   },
+   {
+    "product_uid": "7e9eb9fbd8e01b016783938cbe7ff6a8",
+    "file_url": "https://leclerc.solidwind.io/v2/datafiles/dfdf9cbf4d4b3883a726d7168d8eca2e"
+   },
+   {
+    "product_uid": "7d1d84f81ff30c68a7f057ec33e491f1",
+    "file_url": "https://leclerc.solidwind.io/v2/datafiles/4b94bb7378f257aba969833515562b04"
+   }
+  ],
+  "activities": [
+   "101-1"
+  ],
+  "display_catalog": true,
+  "is_food": false,
+  "starting_date_from": false,
+  "theme": null,
+  "activity": null,
+  "geo_area": "",
+  "tags": [],
+  "external_redirect": null
+ },
+ "26G016A": {
+  "uid": "3bc34c8cacced70df91791fceea83cfb",
+  "code": "26G016A",
+  "name": "OP16 - THEMATIQUE NOEL",
+  "catch_phrase": "Idées cadeaux à L'Auto",
+  "start_date": "2026-12-01T00:00:00Z",
+  "display_start_date": "2026-11-29T00:00:00Z",
+  "end_date": "2026-12-26T23:59:59Z",
+  "updatedDate": "2026-12-01T08:06:25Z",
+  "pageCount": "16",
+  "shop": {
+   "name": "SAINTE EULALIE",
+   "centrale": "SCASO",
+   "zone": "3",
+   "coords": {
+    "lat": "44.906420",
+    "long": "-0.489199"
+   },
+   "sue_url": "https://e.leclerc/mag/e-leclerc-sainte-eulalie",
+   "caterer_url": "",
+   "contact_info": {
+    "address": "AVENUE DE L'AQUITAINE CENTRE COMM. GRAND TOUR",
+    "city": "SAINTE EULALIE",
+    "country": "France",
+    "email": "romain.bazouin@scaso.fr, alexandra.garces@scaso.fr, damien.favre@scaso.fr, elodie.amilhat@scaso.fr, florian.chaput@scaso.fr",
+    "location_code": "33560",
+    "phone": "05.56.77.35.35"
+   },
+   "opening_hours": null
+  },
+  "exclusions": "",
+  "is_paf": false,
+  "show_paf": true,
+  "catalogVisibilityMax": false,
+  "show_zone": false,
+  "documentUid": "c48f2a3c5da43bbad1ea961bcd2ce24b",
+  "background_url": "",
+  "trade_brands": [],
+  "errata": [],
+  "activities": [
+   "010-1"
+  ],
+  "display_catalog": true,
+  "is_food": true,
+  "starting_date_from": false,
+  "theme": null,
+  "activity": {
+   "inactive": false,
+   "name": "AUT",
+   "sector_uids": [
+    "b51d8788ca43bc20400aaf7a4da02b86",
+    "c2d57325c9797baf5e3f852eb5b96152",
+    "1e7c2fb3aef9e8ceef5756667f4e45a3",
+    "5ab38c4ed92151db0d744b8ea3d4c1c9",
+    "a6d66e09c7fd3cde5d059ddbc410bd3c",
+    "45943692ae4a8a65cb938ce1429be84b",
+    "93f1be6f60bc371ae55aae47bf850ee1",
+    "e1f9706d5c516fa0050efe68d8d18103",
+    "bf287cf6604cb4aabce359f07aac80f2"
+   ],
+   "uid": "cd4927230e21c32bbfa3a24639b2e629"
+  },
+  "geo_area": "",
+  "tags": [],
+  "external_redirect": null
+ },
+ "26G047G": {
+  "uid": "397bfc70b9582450baa308b245c46891",
+  "code": "26G047G",
+  "name": "JOUETS NOEL GSA",
+  "catch_phrase": "Jouets de Noël",
+  "start_date": "2026-10-20T00:00:00Z",
+  "display_start_date": "2026-10-18T00:00:00Z",
+  "end_date": "2026-12-05T23:59:59Z",
+  "updatedDate": "2026-12-01T08:07:04Z",
+  "pageCount": "84",
+  "shop": {
+   "name": "SAINTE EULALIE",
+   "centrale": "SCASO",
+   "zone": "3",
+   "coords": {
+    "lat": "44.906420",
+    "long": "-0.489199"
+   },
+   "sue_url": "https://e.leclerc/mag/e-leclerc-sainte-eulalie",
+   "caterer_url": "",
+   "contact_info": {
+    "address": "AVENUE DE L'AQUITAINE CENTRE COMM. GRAND TOUR",
+    "city": "SAINTE EULALIE",
+    "country": "France",
+    "email": "romain.bazouin@scaso.fr, alexandra.garces@scaso.fr, damien.favre@scaso.fr, elodie.amilhat@scaso.fr, florian.chaput@scaso.fr",
+    "location_code": "33560",
+    "phone": "05.56.77.35.35"
+   },
+   "opening_hours": null
+  },
+  "exclusions": "20/10 au 05/12/26 \nSCADIF \n77 CHELLES(1)  01 60 08 41 60 RCS 380 093 997 MEAUX - DAMMARIE LES LYS(2)  01 64 79 34 34 RCS 451 856 678 MELUN \nFONTENAY - TRÉSIGNY(3), 7 rue Marguerite Perey  09 78 31 78 30 RCS 803 627 645 MELUN \nMONTEVRAIN(4)  01 60 21 33 00 RCS 789 816 717 MEAUX - 78 ACHÈRES(5)  01 39 22 62 62 RCS 532 875 028 VERSAILLES \n92 COLOMBES Jules Michelet(6)  01 46 49 44 00 RCS 484 069 109 NANTERRE \nLEVALLOIS - PERRET(7), Rue d’Alsace  01 41 27 91 60 RCS 500 028 006 NANTERRE \n93 PANTIN(8)  01 48 10 54 54 RCS 487 890 782 BOBIGNY \n(1) Ne participe pas aux offres bazar technique, bricolage, multimédia, informatique, plein air, meubles et téléphonie. (2) Ne participe pas aux offres multimédia, meubles et sport. (3) Ne participe pas aux offres meubles, culturel et multimédia.   \nPour le cycle, voir sélection de produits en magasin. (4) Ne participe pas aux offres textile, chaussures, puériculture, cycles, mobilier et jeux de jardin, piscine, tondeuse, camping, gros électroménager et multimédia.   \n(5) Ne participe pas aux offres bricolage, sport, maison, multimédia et culturel. (6) Ne participe pas aux offres produits technique, culturel, jardin, multimédia et informatique. (7) Ne participe pas aux offres plein air, jardin et meubles.   \n(8) Ne participe pas aux offres micro-informatique, multimédia, jardin, plein air, sport, téléphonie portable, téléphonie GSM et mobilier. \n\nDU 20 OCTOBRE AU 5 DÉCEMBRE 2026\n04 MANOSQUE(1)(4)(6)(11)(12) 04 92 70 63 63 RCS 489 285 437 MANOSQUE - 07 AUBENAS(1) 04 75 88 42 00 RCS 387 020 522 AUBENAS\n13 ARLES(1)(17) 04 90 99 09 00 RCS 497 630 459 TARASCON - ISTRES(1)(11)(13)(16)(17) 04 42 11 15 00 RCS 385 235 239 SALON DE PROVENCE\n20 ALERIA*(1)(2)(3)(4)(5)(6)(8)(9)(10)(11)(12)(13)(14)(15)(16)(17)(18) 04 95 57 12 43 RCS 391 479 037 BASTIA\nALISTRO*(8) 04 95 38 80 24 RCS 309 718 682 BASTIA - GRAND BASTIA*(16) 04 95 30 14 50 RCS 344 125 984 BASTIA\n26 SAULCE-SUR-RHONE(1)(2)(3)(4)(6)(8)(9)(10)(11)(12)(14)(15)(22) 04 75 62 11 00 RCS 505 306 464 ROMANS\n30 ALES(1)(3)(6)(9)(11)(13)(17) 04 66 56 80 00 RCS 326 046 224 NIMES\n83 LA SEYNE SUR MER(1)(3)(8)(9)(13)(15)(16)(20) Quartier Lery 04 94 11 01 40 RCS 433 973 062 TOULON\nLE LUC 04 94 50 07 30 RCS 315 737 114 DRAGUIGNAN\n(1) Pas d’offre promotionnelle Textile. (2) Pas d’offre promotionnelle Bazar. (3) Pas d’offre promotionnelle Multimédia. (4) Pas d’offres promotionnelles Fleurs et Plantes.\n(5) Pas d’offre promotionnelle sur le pétrole Clam. (6) Pas d’offre promotionnelle Gros électroménager. (7) Pas d’offres promotionnelles Boulangerie/Pâtisserie. (8) Pas d’offre promotionnelle Téléphonie.\n(9) Pas d’offre promotionnelle Culturel. (10) Pas d’offre promotionnelle Jardin. (11) Pas d’offres promotionnelles Meubles. (12) Pas d’offres promotionnelles Cycles.\n(13) Pas d’offres promotionnelles Chaussures. (14) Pas d’offres promotionnelles Poissonnerie. (15) Pas d’offre promotionnelle outillage de jardin motorisé.\n(16) Ne dispose pas de terminal de cuisson certifié bio. (17) Pas d’offre promotionnelle Puériculture. (18) Pas d’offre promotionnelle Gaz. (19) Pas d’offre promotionnelle Petit électroménager.\n(20) Pas d’offre promotionnelle Plantes de jardin et d’extérieur. (21) Pas d’offres non alimentaires. (22) Pas de rayons traditionnels. *Offres promotionnelles valables du 21/10 au 05/12/2026.\n\nDU 27 OCTOBRE AU 5 DÉCEMBRE 2026\n06 GRASSE(1)(16) 04 97 05 27 27 RCS 440 237 667 GRASSE - LA COLLE SUR LOUP(1)(3)(6)(8)(11)(12)(13)(15)(16) 04 92 02 50 50 RCS 393 270 442 ANTIBES\nLE CANNET-ROCHEVILLE(1)(2)(3)(4)(5)(6)(7)(8)(9)(10)(11)(12)(13)(14)(15)(17)(18) 04 92 18 77 67 RCS 519 398 119 CANNES - NICE ST-ISIDORE(1)(4)(6)(13)(16)(17) 04 93 18 35 50 RCS 334 895 935 NICE\nNICE SAINT ROCH(1)(2)(3)(4)(6)(8)(9)(10)(11)(12)(13)(14)(15)(16)(17)(18)(20)(22) 04 97 12 69 50 RCS 383 033 586 NICE - VALLAURIS(1)(3)(4)(6)(8)(9)(12)(13) 04 97 28 85 50 RCS 789 123 148 ANTIBES\n13 MARIGNANE(5)(13)(16) 04 42 31 00 10 RCS 339 491 078 AIX EN PROVENCE - MARSEILLE(1)(6)(16)(17) Sormiou 04 96 14 07 30 RCS 452 407 778 MARSEILLE\nPLAN DE CAMPAGNE(1)(2)(3)(4)(6)(8)(9)(10)(11)(12)(13)(14)(15)(16)(17)(19)(20) 04 42 02 91 91 RCS 511 273 401 AIX EN PROVENCE\nSALON DE PROVENCE(5)(6)(9)(11)(12)(15)(20) (Magasin ouvert le dimanche de 8h45 à 12h30) 04 90 17 21 00 RCS 442 570 230 SALON DE PROVENCE\n20 AJACCIO BALÉONE*(1)(6) 04 95 50 47 50 RCS 809 720 337 AJACCIO - FOLELLI*(16) 04 95 59 70 20 RCS 448 439 794 BASTIA\nGHISONACCIA*(2)(3)(8)(16)(18) 04 95 56 52 30 RCS 333 707 933 BASTIA - OLETTA*(1)(3)(5)(6)(8)(9)(10)(11)(12)(13)(15)(16)(17) 04 95 55 55 25 RCS 533 217 766 BASTIA\n26 MONTÉLIMAR(1)(6) 04 75 00 75 40 RCS 349 891 523 MONTELIMAR - 30 LES ANGLES(1)(5)(6)(12)(15)(17)(18) 04 90 15 23 00 RCS 388 759 342 NIMES\nNIMES(1)(3)(4)(6)(11) 04 66 02 90 90 RCS 444 923 585 NIMES - 83 BRIGNOLES RN 7 Quartier St Jean 04 94 72 63 64 RCS 335 109 674 DRAGUIGNAN\nCOGOLIN(1)(4)(6)(16) 04 94 55 09 20 RCS 519 937 908 FREJUS - LA CRAU(1)(2)(3)(4)(6)(8)(9)(10)(11)(12)(13)(15)(16)(17)(19)(20) 04 22 59 07 80 RCS 901 996 553 TOULON\nMONTAUROUX(1)(4)(6)(12)(16) 04 94 60 43 00 RCS 532 247 913 DRAGUIGNAN - SAINT-RAPHAEL(6)(12)(15) 04 94 19 51 70 RCS 401 096 698 FREJUS\nSOLLIES-PONT(1)(2)(3)(4)(6)(8)(9)(10)(11)(12)(13)(15)(16)(17)(19)(20) RCS 991 026 568 TOULON - 84 APT(3)(6)(8) 04 90 74 05 04 RCS 330 221 110 AVIGNON\nBOLLÈNE 04 90 51 36 00 RCS 391 219 987 CARPENTRAS - CARPENTRAS(6)(16) 04 90 63 16 83 RCS 399 410 919 CARPENTRAS\n(1) Pas d’offre promotionnelle Textile. (2) Pas d’offre promotionnelle Bazar. (3) Pas d’offre promotionnelle Multimédia. (4) Pas d’offres promotionnelles Fleurs et Plantes. (5) Pas d’offre promotionnelle sur le pétrole Clam.\n(6) Pas d’offre promotionnelle Gros électroménager. (7) Pas d’offres promotionnelles Boulangerie/Pâtisserie. (8) Pas d’offre promotionnelle Téléphonie. (9) Pas d’offre promotionnelle Culturel. (10) Pas d’offre promotionnelle Jardin.\n(11) Pas d’offres promotionnelles Meubles. (12) Pas d’offres promotionnelles Cycles. (13) Pas d’offres promotionnelles Chaussures. (14) Pas d’offres promotionnelles Poissonnerie. (15) Pas d’offre promotionnelle outillage de jardin motorisé.\n(16) Ne dispose pas de terminal de cuisson certifié bio. (17) Pas d’offre promotionnelle Puériculture. (18) Pas d’offre promotionnelle Gaz. (19) Pas d’offre promotionnelle Petit électroménager. (20) Pas d’offre promotionnelle Plantes de jardin et d’extérieur.\n(21) Pas d’offres non alimentaires. (22) Pas de rayons traditionnels. *Offres promotionnelles valables du 28/10 au 05/12/2026.\n\n\nDU 20 OCTOBRE AU 5 DÉCEMBRE 2026\n15 SAINT-GEORGES(1)(2) Leclerc SAINT FLOUR, ZAC du Crozatier 04 71 20 10 00 RCS 538 672 601 AURILLAC\n18 SAINT AMAND MONTROND Route de Charenton 02 48 60 08 94 RCS 483 348 314 BOURGES\nVIERZON Centre Leclerc Rue du Mouton 02 48 53 00 10 RCS 322 463 837 VIERZON\n58 COULANGES-LES-NEVERS Bld Beauregard 03 86 71 84 10 RCS 327 098 364 NEVERS\nDECIZE Route de Champvert 03 86 25 50 00 RCS 507 757 672 NEVERS\n63 THIERS(1)(3) Avenue Léo Lagrange 04 73 80 02 22 RCS 480 903 954 CLERMONT-FERRAND\n71 DIGOIN Rue de la Faïencerie 03 85 53 75 00 RCS 352 158 851 CHAROLLES\nLE BREUIL(4) Avenue de Chambreuil 03 85 73 03 30 RCS 410 509 806 CHALON S/SAONE\nPARAY LE MONIAL ZA du Champ Bossu 03 85 81 92 92 RCS 337 515 936 MACON\n(1) Magasin non concerné par les offres Gros électroménager.\n(2) Magasin non concerné par les offres du rayon textile enfant et junior.\n(3) Magasin ne proposant pas les offres non alimentaires bazar et textile.\n(4) Magasin non concerné par les offres du rayon textile.\n\nDU 20 OCTOBRE AU 5 DÉCEMBRE 2026\n16 ANGOULÊME 05 45 69 64 64 RCS 343 120 994 ANGOULÊME - RUFFEC(1) 05 45 31 07 76 RCS 661 820 332 ANGOULÊME\n17 LA ROCHELLE(1) 05 46 34 18 67 RCS 316 238 989 LA ROCHELLE - MARENNES(2) 05 46 85 11 44 RCS 344 190 566 LA ROCHELLE\nPONS 05 46 90 97 80 RCS 487 816 308 SAINTES - SAINT JEAN D’ANGÉLY 05 46 32 11 83 RCS 325 962 207 SAINT JEAN D’ANGELY\nSAINT MARTIN DE RÉ(3) 05 46 09 42 80 RCS 399 579 903 LA ROCHELLE - SURGÈRES 05 46 27 63 90 RCS 417 080 066 ROCHEFORT\n19 USSEL Hypermarché E.Leclerc, Route de Ponty et Brico E.Leclerc, Zone commerciale Maison Rouge 05 55 46 17 90 RCS 322 304 296 BRIVE\n23 LA SOUTERRAINE 05 55 63 95 00 RCS 377 865 621 GUÉRET - 36 CHÂTEAUROUX/SAINT-MAUR(4) CAP SUD 02 54 08 99 00 RCS 523 846 905 CHÂTEAUROUX\nISSOUDUN 02 54 03 66 66 RCS 329 506 703 ISSOUDUN - LE BLANC(1) 02 54 28 38 48 RCS 325 559 193 CHÂTEAUROUX\n79 PARTHENAY 58, rue Léonard de Vinci 05 49 64 58 88 RCS 318 247 863 BRESSUIRE\nSAINT-MAIXENT-L’ÉCOLE(5) Route d’Azay-le-Brûlé 05 49 05 58 54 RCS 304 708 662 NIORT - 85 LUÇON 02 51 56 31 11 RCS 332 429 570 LA ROCHE-SUR-YON\n86 JARDRES-CHAUVIGNY 05 49 46 38 58 RCS 333 403 202 POITIERS - LOUDUN 05 49 98 81 81 RCS 331 502 161 POITIERS\nMONTMORILLON 05 49 84 08 40 RCS 326 880 291 POITIERS - 87 SAINT-JUNIEN 05 55 02 00 20 RCS 413 891 011 LIMOGES\n(1) Hors bazar, textile et culturel. (2) Hors textile. (3) Hors puériculture, textile et chaussures. (4) Hors culturel, fleurs, textile et chaussures. (5) Hors puériculture.\n\nDU 20 OCTOBRE AU 5 DÉCEMBRE 2026\n77 CHELLES(1) 01 60 08 41 60 RCS 380 093 997 MEAUX - DAMMARIE LES LYS(2) 01 64 79 34 34 RCS 451 856 678 MELUN\nFONTENAY - TRÉSIGNY(3), 7 rue Marguerite Perey 09 78 31 78 30 RCS 803 627 645 MELUN\nMONTEVRAIN(4) 01 60 21 33 00 RCS 789 816 717 MEAUX - 78 ACHÈRES(5) 01 39 22 62 62 RCS 532 875 028 VERSAILLES\nRAMBOUILLET, Place de l’Europe 01 30 41 08 12 RCS 447 921 990 VERSAILLES\n91 ÉTAMPES 01 60 81 16 91 RCS 500 319 173 ÉVRY\n92 COLOMBES Jules Michelet(6) 01 46 49 44 00 RCS 484 069 109 NANTERRE\nLEVALLOIS - PERRET(7), Rue d’Alsace 01 41 27 91 60 RCS 500 028 006 NANTERRE\n93 PANTIN(8) 01 48 10 54 54 RCS 487 890 782 BOBIGNY\n94 CHAMPIGNY SUR MARNE, 156 Rue Alexandre Fourny, Le Plateau 01 47 06 64 64 RCS 533 248 431 CRÉTEIL\nORLY, 8 Place Gaston Viens 01 48 92 18 18 RCS 381 499 151 CRÉTEIL\n(1) Ne participe pas aux offres bazar technique, bricolage, multimédia, informatique, plein air, meubles et téléphonie. (2) Ne participe pas aux offres multimédia, meubles et sport. (3) Ne participe pas aux offres meubles, culturel et multimédia.\nPour le cycle, voir sélection de produits en magasin. (4) Ne participe pas aux offres textile, chaussures, puériculture, cycles, mobilier et jeux de jardin, piscine, tondeuse, camping, gros électroménager et multimédia.\n(5) Ne participe pas aux offres bricolage, sport, maison, multimédia et culturel. (6) Ne participe pas aux offres produits technique, culturel, jardin, multimédia et informatique. (7) Ne participe pas aux offres plein air, jardin et meubles.\n(8) Ne participe pas aux offres micro-informatique, multimédia, jardin, plein air, sport, téléphonie portable, téléphonie GSM et mobilier.\n\nDU 27 OCTOBRE AU 5 DÉCEMBRE 2026\n16 COGNAC 05 45 36 17 17 RCS 906 820 089 COGNAC\n17 SAINTES, Centre Commercial Les Coteaux 05 46 93 26 96 RCS 527 280 218 SAINTES\n23 GUÉRET(3) 05 55 51 91 00 RCS 326 256 880 GUÉRET\n25 HOUTAUD-PONTARLIER(5)(6)(7)(8) 03 81 38 40 80 RCS 491 729 034 BESANÇON\n67 SOUFFLENHEIM 03 88 05 78 78 RCS 800 266 579 STRASBOURG - 68 ISSENHEIM 03 89 74 24 34 RCS 343 570 685 COLMAR\n85 FONTENAY LE COMTE(4) 02 51 50 13 13 RCS 303 644 850 LA ROCHE-SUR-YON\n86 CHATELLERAULT 05 49 20 04 50 RCS 384 756 276 CHATELLERAULT\nPOITIERS Espace Culturel, Parapharmacie, Optique, Manège à Bijoux, Drive, L’Auto, Location, Voyages 05 49 42 20 00 RCS 327 280 319 POITIERS\n89 AUXERRE(2) 03 86 46 46 00 RCS 323 875 567 AUXERRE\n92 NANTERRE(1) 01 47 24 45 54 RCS 349 324 442 NANTERRE\n(1) Ne participe pas aux offres sport, meuble, papeterie et multimédia. (2) Le gros électroménager n’est pas proposé dans le centre E.Leclerc et l’Espace culturel d’Auxerre (89).\n(3) Hors bazar, puériculture, vêtements de dessus et chaussures. (4) Hors textile, chaussures et gros électroménager. (5) Ne participe pas à l’offre textile. (6) Ne participe pas à l’offre chaussures.\n(7) Ne participe pas à l’offre puériculture. (8) Ne participe pas à l’offre plantes et végétaux d’extérieurs.\n\nDU 20 OCTOBRE AU 5 DÉCEMBRE 2026\nRCS B330 515 941 AUCH - RCS B896 950 177 MONT DE MARSAN\n32 EAUZE 05 62 08 12 50 - 40 BISCARROSSE(1) 05 58 82 83 83\nRCS B320 530 215 DAX - RCS B334 937 364 AGEN\nSOUSTONS 05 58 41 40 00 - 47 AGEN BON ENCONTRE(7) 05 53 77 08 08\nRCS B320 880 446 AGEN - RCS B344 501 648 BAYONNE - RCS B331 618 207 BAYONNE\nCASTELJALOUX(3) 05 53 93 94 41 - 64 AICIRITS(5) ZAC de Targa 05 59 65 83 09 - ANGLET(4) Boulevard du BAB 05 59 03 99 28\nRCS B847 690 070 BAYONNE - RCS B324 559 616 BAYONNE\nANGLET LE BUSQUET(6) 77 Av de Bayonne 05 59 52 54 00 - BAYONNE(8) 05 59 50 30 50\nRCS B348 865 353 PAU - RCS B520 425 810 PAU - RCS B319 469 698 PAU\nMAZÈRES - PAU SUD(2) 05 59 06 99 80 - MOURENX 05 59 60 00 32 - ORTHEZ 05 59 69 42 22\nRCS B342 802 196 PAU - RCS B333 542 710 BAYONNE\nPAU TEMPO 05 59 80 80 80 - URRUGNE 05 59 47 07 66\n(1) Ne participe pas aux offres Produits Culturels et Textile. (2) Ne participe pas aux offres CD/DVD et Gros électroménager. (3) Ne participe pas aux offres fleurs, plantes, CD et DVD. (4) Ne participe pas aux offres Cycles et Gros électroménager.\n(5) Ne participe pas aux offres Produits Techniques, Culturels et Textile. (6) Ne participe pas aux offres CD, DVD, Mobilier, manège à bijoux et Gros électroménager. (7) Ne participe pas aux offres fleurs, plantes, CD, DVD, informatique,\nmultimédia, culturel, bazar, textile, petit et gros électroménager. (8) Ne participe pas aux offres CD, DVD, informatique, multimédia, bazar, petit et gros électroménager, cycles, textile et vignettage.\n\nDU 20 OCTOBRE AU 5 DÉCEMBRE 2026\n14 ARGENCES(1) 02 31 23 95 30 RCS 339 257 297 ARGENCES - CAEN(2) 02 31 85 75 61 RCS 315 606 764 CAEN\nFALAISE(3) 02 31 41 60 60 RCS 304 235 559 CAEN - TOUQUES/DEAUVILLE 02 31 14 40 50 RCS 334 139 763 HONFLEUR\nVAUDRY/VIRE(4) 02 31 66 17 66 RCS 316 278 548 CONDÉ SUR NOIREAU - VILLERS-BOCAGE(5) 02 31 73 73 90 RCS 818 808 016 COUTANCES\n50 COUTANCES 02 33 76 63 63 RCS 509 291 407 COUTANCES - VALOGNES 02 33 21 61 61 RCS 452 522 196 COUTANCES\n61 L’AIGLE 02 33 24 44 44 RCS 423 734 367 ALENÇON - 76 LE HOULME 02 35 76 86 20 RCS 322 982 810 ROUEN\nST ÉTIENNE DU ROUVRAY(6) 02 35 64 36 00 RCS 312 562 515 ROUEN - ST VALERY EN CAUX 02 35 57 84 20 RCS 301 463 196 ROUEN\n(1) Ne participe pas aux offres culturelles, bazar technique et textile. (2) Ne participe pas aux offres fleurs, plantes, textile et bazar.\n(3) Ne participe pas aux offres chaussures de villes enfants, femmes et hommes. (4) Ne participe pas aux offres textile et chaussures.\n(5) Ne participe pas aux offres textile, culturelles, bazar technique, poissonnerie et crèmerie coupe. (6) Ne participe pas aux offres meubles, gros électroménager, vélos et véhicules de loisirs motorisés.\n\nDU 27 OCTOBRE AU 5 DÉCEMBRE 2026\n35 PLEUMELEUC(4) 02 99 06 15 15 RCS 413 395 369 RENNES\n44 BLAIN(4)(P) 02 40 51 74 03 RCS 751 323 494 SAINT-NAZAIRE\n49 BRISSAC-QUINCÉ(4) Parc d’activités des Fontenelles 02 41 54 50 50 RCS 490 172 376 ANGERS\nCHOLET RIBOU(1)(2)(4) 02 41 75 27 77 RCS 400 461 497 ANGERS\n79 BRESSUIRE 05 49 74 24 44 RCS 327 775 524 BRESSUIRE\n85 LA ROCHE S/YON La Roche Sud(P) 02 51 47 81 00 RCS 307 132 001 LA ROCHE-SUR-YON\nLA ROCHE S/YON Les Oudairies(P) 02 51 24 18 00 RCS 350 056 339 LA ROCHE-SUR-YON\nLE POIRE SUR VIE(2)(3) 02 51 31 42 48 RCS 512 556 051 LA ROCHE-SUR-YON\nMONTAIGU(4)(P) 02 51 48 89 30 RCS 302 517 917 LA ROCHE-SUR-YON\n(1) Les produits micro informatique ne sont pas suivis par le Centre E.LECLERC de Cholet Ribou (49).\n(2) La Téléphonie GSM n’est pas suivie par les Centres E.LECLERC de Cholet Ribou (49) et du Poiré Sur Vie (85).\n(3) Les produits culturel et multimédia ne sont pas suivis par le Centre E.LECLERC du Poiré Sur Vie (85).\n(4) Les produits cycles ne sont pas suivis par les Centres E.LECLERC de Pleumeleuc (35), de Blain (44), de Brissac-Quincé (49), de Cholet Ribou (49) et de Montaigu (85). (P) Parking couvert.\n\nDU 20 OCTOBRE AU 5 DÉCEMBRE 2026\n21 AUXONNE(1) 03 80 10 01 30 RCS 419 610 183 DIJON\n67 OBERNAI(3)(6)(8)(9)(10)(11) 03 88 48 47 00 RCS 800 259 566 SAVERNE\nSOULTZ-SOUS-FORÊTS 03 88 05 67 00 RCS 800 251 654 STRASBOURG\n68 COLMAR L’ORANGERIE 03 89 20 00 00 RCS 348 463 316 COLMAR\nMASEVAUX(15)(17) 03 89 38 08 10 RCS 800 251 068 MULHOUSE\n70 HÉRICOURT 03 84 46 18 10 RCS 518 162 953 LURE\n88 RAON L’ÉTAPE(4)(12) 03 29 42 90 00 RCS 350 152 781 SAINT DIÉ\n(1) Ne participe pas à l’offre multimédia. (3) Ne participe pas à l’offre textile. (4) Ne participe pas à l’offre chaussures. (6) Ne participe pas à l’offre puériculture.\n(8) Ne participe pas à l’offre sport. (9) Ne participe pas à l’offre végétaux. (10) Ne participe pas à l’offre ustensiles de cuisine et accessoires de maison.\n(11) Ne participe pas à l’offre mobilier. (12) Ne participe pas à l’offre sous-vêtements. (15) Ne participe pas à l’offre non alimentaire. (17) Ne participe pas à l’offre poissonnerie.\n\nDU 20 OCTOBRE AU 5 DÉCEMBRE 2026\n59 AULNOYE AYMERIES 03 27 56 53 50 RCS 529 403 354 VALENCIENNES - BUGNICOURT(1) 03 27 08 86 65 RCS 843 726 191 DOUAI\nDOUAI(2) 03 27 87 18 06 RCS 520 323 668 DOUAI - LILLENIUM(3) Rue du Faubourg des Postes 03 62 26 40 00 RCS 832 607 436 LILLE\nQUAEDYPRE-BERGUES 03 28 65 99 65 RCS 329 855 910 DUNKERQUE - ROSENDAEL(4) 03 28 69 06 84 RCS 321 523 797 DUNKERQUE\nSECLIN(5) 03 20 90 70 60 RCS 452 913 700 LILLE - TEMPLEUVE(6) Pévèle 03 20 59 10 10 RCS 778 148 312 LILLE\n60 BRETEUIL 03 44 04 50 50 RCS 529 372 674 BEAUVAIS\n62 AIRE SUR LA LYS(7) 03 21 38 21 73 RCS 821 602 166 BOULOGNE SUR MER - COURCELLES LES LENS(8) 03 91 83 05 40 RCS 509 815 205 ARRAS\nDAINVILLE 03 21 51 11 45 RCS 385 110 085 ARRAS - HERLIN-LE-SEC(9) 03 21 47 53 70 RCS 819 731 589 ARRAS\nSAMER(10) 03 21 10 95 00 RCS 829 087 493 BOULOGNE SUR MER - ST NICOLAS LEZ ARRAS(11) 03 21 55 51 00 RCS 350 241 766 ARRAS\nVERMELLES(12) 03 21 26 28 66 RCS 309 868 818 ARRAS - VIOLAINES(12) 03 62 26 35 40 RCS 529 112 237 ARRAS\n80 HAM - MUILLE-VILLETTE 03 23 36 44 44 RCS 324 166 941 AMIENS - PERONNE 03 22 73 36 00 RCS 807 567 698 AMIENS\nPONT REMY(13) 03 22 29 61 00 RCS 822 855 375 AMIENS\n(1) Ne participe pas aux offres culturelles, téléphonie, multimédia et technique. (2) Ne participe pas aux offres culturelles, multimédia, téléphonie, meubles, gros et moyen électroménager.\n(3) Ne participe pas aux offres gros électroménager, meubles, culturel, multimédia, vélos, jardin et plein air. (4) Ne participe pas aux offres culturelles, multimédia, gros et moyen électroménager, téléphonie, jardin, bazar.\n(5) Ne participe pas aux offres meubles, gros électroménager, cycles et TV. (6) Ne participe pas aux offres PC portables. (7) Ne participe pas aux offres meubles, gros électroménager. (8) Ne participe pas aux offres culturelles, multimédia, téléphonie, vélos,\nmeubles, mobilier de jardin, gros et moyen électroménager. (9) Ne participe pas aux offres produits techniques, gros électroménager, multimédia et espace culturel. (10) Ne participe pas aux offres culturelles, multimédia, téléphonie, mobilier,\ngros électroménager et vignettage (11) Ne participe pas aux offres culturelles, multimédia, téléphonie, meubles, vélos, moyen et gros électroménager, bricolage, jardinage. (12) Ne participe pas aux offres culturelles, multimédia, électroménager,\nproduits technique et cycles. (13) Ne participe pas aux offres multimédia, culturelles et téléphonie. Les offres des rayons traditionnels ne sont pas disponibles au Drive.\n\nDU 20 OCTOBRE AU 5 DÉCEMBRE 2026\n02 HARLY SAINT-QUENTIN* 03 23 50 77 88 RCS 314 866 419 SAINT QUENTIN - HIRSON 03 23 58 39 06 RCS 538 559 873 VERVINS\n08 VOUZIERS 03 24 71 70 58 RCS 321 850 836 CHARLEVILLE MEZIÈRES\n52 SAINT DIZIER(1) Centre Commercial du Chêne St Amand 03 25 56 37 37 RCS 343 478 103 SAINT DIZIER\n54 DOMMARTIN-LES-TOUL*(2) Centre Commercial Jeanne d’Arc, Autoroute A31, sortie 15 03 83 65 12 20 RCS 783 279 961 NANCY\nLEXY*(3) Zone des Maragolles - N18 03 82 24 82 20 RCS 811 774 439 BRIEY - LUNEVILLE 03 83 73 61 53 RCS 490 581 584 NANCY\nVANDOEUVRE LES NANCY(4) Boulevard de l’Europe 03 83 50 80 00 RCS 507 608 578 NANCY\n57 AMNEVILLE*(5) Rue Clémenceau ☎ 03 87 72 49 10 RCS 851 310 474 METZ\nMARLY METZ METROPOLE(5) 1, La Belle Fontaine 03 87 62 80 00 RCS 326 233 574 METZ - WOIPPY 03 54 17 09 50 RCS 943 882 290 METZ\n60 LE PLESSIS BELLEVILLE 03 44 60 71 44 RCS 330 200 098 SENLIS - 77 LA FERTÉ SOUS JOUARRE 01 60 24 22 77 RCS 434 327 102 MEAUX\nMAREUIL LES MEAUX(6) 01 60 32 27 35 RCS 498 820 828 MEAUX - 89 TONNERRE*(7) 03 86 55 05 09 RCS 434 305 827 AUXERRE\nMagasins agréés pour les activités de distribution de produits phytopharmaceutiques à des utilisateurs non professionnels, par le Ministère en charge de l’agriculture (*Sauf Harly Saint-Quentin, Dommartin-Les-Toul, Lexy, Amneville et Tonnerre).\n(1) Le gros électroménager, les articles textile (confection et chaussures) et les meubles ne sont plus disponibles dans le centre E.Leclerc de Saint-Dizier (52). (2) Les produits multimédia (TV, son, informatique, téléphonie, audio, photo), les produits culturel (musique et film),\nle gros électroménager, le mobilier, les appareils de fitness, les produits phytosanitaires et les articles textile (confection et chaussures) ne sont pas proposés dans le centre E.Leclerc de Dommartin-Les-Toul (54). (3) Les végétaux, articles fleurs et plantes, le gros électroménager,\nles produits informatique, les appareils photo, les télévisions, la téléphonie, la hifi, les livres, le son (appareils et CD), les DVD et Blu-ray ne sont pas proposés dans le centre E.Leclerc de Lexy (54). (4) Les articles textile Enfants et Juniors ne sont pas disponibles dans le centre\nE.Leclerc de Vandoeuvre (54). (5) Les articles fleurs et plantes ne sont pas disponibles dans les centres E.Leclerc d’Amneville (57) et de Marly Metz Métropole (57). (6) Les articles textiles, les chaussures ainsi que le matériel de puériculture ne sont pas disponibles dans le centre\nE.Leclerc de Mareuil-les-Meaux (77). (7) Les articles textile confection et chaussures ne sont pas disponibles dans le centre E.Leclerc de Tonnerre (89).\n\nDU 20 OCTOBRE AU 5 DÉCEMBRE 2026\n60 CAUFFRY Centre Commercial la Beronelle (ouvert du lundi au samedi de 8h30 à 20h et tous les dimanches de 9h à 12h45) 03 44 73 81 20 RCS 526 820 493 BEAUVAIS\nLA - CROIX - SAINT - OUEN(1) (ouvert tous les dimanches de 9h à 12h30) 03 44 91 46 26 RCS B823 492 905 COMPIÈGNE\nRIBÉCOURT - DRESLINCOURT (ouvert tous les dimanches de 9h à 12h30) 03 44 91 65 50 RCS 513 237 651 COMPIÈGNE\nSAINT - JUST - EN - CHAUSSÉE(2) (ouvert tous les dimanches de 9h à 12h) 03 44 78 78 11 RCS 319 861 704 BEAUVAIS\nTHIVERNY/MONTATAIRE(3) (ouvert tous les dimanches de 9h à 13h) 03 44 28 55 55 RCS 512 903 865 COMPIÈGNE\nTRIE - CHÂTEAU (ouvert du lundi au samedi de 8h30 à 20h et le dimanche de 9h à 12h45) 03 44 49 75 75 RCS 323 923 110 BEAUVAIS\n78 CONFLANS - SAINTE - HONORINE 01 39 72 12 12 RCS 390 549 780 VERSAILLES - 80 MONTDIDIER Rue de Roye (ouvert tous les dimanches de 9h à 12h30) 03 22 78 79 40 RCS 444 494 082 AMIENS\n93 BOBIGNY(4) Rond point Escadrille Normandie Niémen, 230 Avenue Jean Jaurès ZAC Matisse (ouvert tous les dimanches de 8h30 à 12h30) 01 41 50 58 90 RCS 754 073 021 BOBIGNY\nÉPINAY - SUR - SEINE L’ÎLOT(5) 5 Avenue De Lattre de Tassigny (ouvert le dimanche matin de 9h à 13h) 01 85 36 09 80 RCS 990 378 317 BOBIGNY\nÉPINAY - SUR - SEINE(5) Villetaneuse Gare (ouvert le dimanche matin de 8h30 à 13h) 01 42 35 49 17 RCS 792 399 461 BOBIGNY\nROSNY - SOUS - BOIS(6) (ouvert tous les dimanches de 9h à 13h) 01 45 28 14 10 RCS 311 146 435 BOBIGNY\n95 CERGY(7) 48 Avenue de la Plaine des Sports (ouvert du lundi au samedi de 8h30 à 20h30 et le dimanche de 9h à 12h45) 01 34 24 52 90 RCS 813 048 048 CERGY\nÉRAGNY(8) Centre Commercial ART DE VIVRE - 1 rue du Bas Noyer (ouvert le dimanche) 01 85 36 08 76 RCS 418 259 362 PONTOISE - GONESSE(9) 01 39 87 06 06 RCS 397 539 768 PONTOISE\nMAGNY - EN - VEXIN (ouvert le dimanche de 9h à 13h) 01 34 46 89 90 RCS 520 044 314 PONTOISE - PERSAN(10) (ouvert le dimanche de 9h à 12h30) 01 30 34 46 90 RCS 698 201 621 CERGY PONTOISE\nSAINT - OUEN - L’AUMÔNE(11) Centre Commercial d’Epluches - 27/31 rue d’Epluches (ouvert le dimanche de 9h à 12h45) 01 34 30 29 00 RCS 328 124 607 PONTOISE\n(1) Magasin ne disposant pas de rayon CD/DVD. Hors gros électroménager. (2) Magasin ne participant pas aux offres textiles, chaussures et puériculture. (3) Magasin ne participant pas aux offres culturelles. (4) Magasin ne participant pas aux offres culturelles, technique,\ntextiles, chaussures et puériculture. (5) Magasin ne participant pas aux offres non-alimentaires : bazar, multimédia et textile. Magasin ne disposant pas de rayons traditionnels, charcuterie coupe, fromage à la coupe, boucherie traditionnelle et poissonnerie traditionnelle.\n(6) Magasin ne participant pas aux offres textiles, chaussures, puériculture, bazar, produits culturels et bazar technique. (7) Magasin ne participant pas aux offres non-alimentaires : Brico-Jardin, automobiles, sport, maison, multimédia, culturelles et textiles.\n(8) Magasin ne participant pas aux offres produits traditionnels, techniques, culturels, électroménagers et textiles. (9) Magasin ne participant pas aux offres textiles, chaussures et puériculture. (10) Magasin ne participant pas aux offres textiles, bazar technique et bazar.\n(11) Magasin ne participant pas aux offres gros électroménager, appareils photo et micro informatique\n\nDU 27 OCTOBRE AU 5 DÉCEMBRE 2026\n22 LOUDÉAC (Sauf Vélos) 02 96 66 86 20 RCS 323 276 600 - PLANCOËT 09 70 72 75 00 RCS 752 810 028\nPLOUGUERNEVEL (Sauf Bazar) 02 96 29 16 87 RCS 344 774 393\n29 AUDIERNE 02 98 70 05 94 RCS 788 266 450\nBREST Phare de l’Europe (Produits disponibles au concept Jouet) 02 98 68 38 36 RCS 939 054 581\nCHÂTEAUNEUF-DU-FAOU (Sauf Produits Culturel et Multimédia) 02 98 81 73 75 RCS 377 280 292\nGUILERS 02 98 07 64 86 RCS 349 500 868 - LANNILIS (Sauf Produits Techniques et Culturels, Cycles) 02 98 04 17 93 RCS 403 220 221\nLE FOLGOËT 02 98 83 09 55 RCS 383 858 982 - MORLAIX (Sauf Sport et Cycles) 02 98 88 03 14 RCS 338 852 262\nPLOUDALMÉZEAU 02 98 38 12 12 RCS 309 598 019 - SCAER 02 98 59 41 65 RCS 377 280 193\n56 GOURIN 02 97 23 31 31 RCS 415 304 922 - LANESTER 02 97 76 98 76 RCS 403 168 628\nLARMOR PLAGE 02 97 37 60 33 RCS 401 397 351 - RIANTEC 02 97 11 29 15 RCS 529 555 633\n\nDU 20 OCTOBRE AU 5 DÉCEMBRE 2026\n22 PAIMPOL 02 96 55 30 00 RCS 329 803 415\n35 ST-MALO(4)(P) 02 99 19 97 97 RCS 340 982 149 ST-MALO\n49 ANGERS(P) 02 41 73 28 88 RCS 305 255 614 ANGERS\nCHEMILLÉ Sortie A 87 02 41 55 11 11 RCS 479 548 158 ANGERS\nST-JEAN DE LINIÈRES(1)(2)(3)(4) 02 41 81 10 00 RCS 482 895 224 ANGERS\n53 CHÂTEAU-GONTIER La Fougetterie 02 43 09 17 20 RCS 326 577 772 LAVAL\n56 AURAY(1)(2)(4) 02 97 24 20 93 RCS 387 761 927 LORIENT\n85 CHANTONNAY 02 51 34 41 60 RCS 501 499 677 LA ROCHE-SUR-YON\n(1) Les produits micro informatique ne sont pas suivis par les Centres E.LECLERC de St-Jean de Linières (49) et d’Auray (56).\n(2) La Téléphonie GSM n’est pas suivie par les Centres E.LECLERC de St-Jean de Linières (49) et d’Auray (56).\n(3) Les produits culturel et multimédia ne sont pas suivis par le Centre E.LECLERC de St-Jean de Linières (49).\n(4) Les produits cycles ne sont pas suivis par les Centres E.LECLERC de St-Malo (35), de St-Jean de Linières (49) et d’Auray (56).\n(P) Parking couvert.\n\nDU 20 OCTOBRE AU 5 DÉCEMBRE 2026\nRCS 314 018 383 BRIVE - RCS 388 162 000 TULLE - RCS 342 253 630 PÉRIGUEUX - RCS 319 227 559 BLAYE - RCS 344 978 747 BLANQUEFORT\nRCS 791 463 698 BORDEAUX - RCS 424 342 475 BORDEAUX - RCS 344 571 088 CAHORS - RCS 333 188 399 CAHORS - RCS 384 946 299 CAHORS\n19 BRIVE(1) 86 Av. Jacques et Bernadette Chirac 05 55 92 76 00\nTULLE 05 55 20 51 00\n33 BLAYE 05 57 42 60 60\nLE PIAN MÉDOC Ouvert du Lundi au Samedi de 9h à 20h et le Dimanche matin de 9h à 12h 05 56 95 58 00\nLE VERDON(2) - Horaires disponibles sur www.e-leclerc.com 05 56 41 49 41\nSAINTE EULALIE A10, Sortie 43 05 56 77 35 35\n46 GRAMAT Route de Brive 05 65 33 17 90\nSAINT LAURENT LES TOURS 05 65 38 00 65\nSOUILLAC Hyper 05 65 32 68 03 Brico 05 65 37 87 80\n(1) Hors CD, DVD, jeux vidéo, gros électroménagers, TV et librairie.\n(2) Seuls les produits alimentaires sont proposés à la vente, hors produits rayons frais traditionnels.\n\nDU 27 OCTOBRE AU 5 DÉCEMBRE 2026\n24 RIBÉRAC Ouvert du Lundi au Samedi de 8h30 à 19h30 et le Dimanche matin de 9h à 12h30 05 53 92 48 48 RCS 830 046 975 PÉRIGUEUX\n26 SAINT-RAMBERT D’ALBON(1) 04 75 23 89 30 RCS 508 821 386 ROMANS\n40 CAPBRETON(4) 05 58 41 86 20 RCS B987 020 203 DAX\nST-VINCENT-DE-TYROSSE(3) 05 58 77 15 71 RCS B310 162 417 DAX\n42 CHAVANAY(2) 04 74 87 20 00 RCS 403 210 610 SAINT-ÉTIENNE\nSAINT-CHAMOND 04 77 31 02 70 RCS 325 329 860 SAINT-ÉTIENNE\n47 MONTAYRAL 05 53 40 47 80 RCS B345 291 223 AGEN\n(1) Saint-Rambert d’Albon : Magasin ne détenant pas : d’informatique, TV, téléphonie, puériculture, produits culturels, multimédia, livres, meubles, textiles, chaussures et maquillage.\n(2) Chavanay : Magasin ne détenant pas : d’articles textiles et chaussures, multimédia, culturels, informatique, télévision, téléphonie et gros électroménager.\n(3) Ne participe pas à l’offre Gros électroménager.\n(4) Ne participe pas aux offres Gros électroménager et Mobilier.\n\nDU 3 NOVEMBRE AU 5 DÉCEMBRE 2026\n37 LA VILLE AUX DAMES(1)\n% 02 47 32 53 20 RCS 950 022 012 TOURS\n(1) Ne participe pas aux offres gros électroménagers, textile junior-enfant, mobilier et articles de sport.\n\nDU 20 OCTOBRE AU 5 DÉCEMBRE 2026\n28 DREUX(4) 02 37 38 01 70 RCS 413 736 356 DREUX\nNOGENT LE ROTROU 02 37 53 49 00 RCS 393 872 973 CHARTRES\nST - LUBIN - DES - JONCHERETS/NONANCOURT 02 32 58 23 34 RCS 395 202 336 DREUX\n41 BLOIS(1) 02 54 74 64 33 RCS 385 125 125 BLOIS\n45 GIEN(3) 02 38 05 16 30 RCS 522 914 886 ORLÉANS\nTAVERS/BEAUGENCY 02 38 46 92 00 RCS 330 317 322 ORLÉANS\n53 MAYENNE(2) 02 43 30 17 40 RCS 388 758 443 MAYENNE\n91 ANGERVILLE(5) 01 69 95 15 30 RCS 399 114 651 ÉVRY\n(1) Ne participe pas à l’offre chaussures. (2) Ne participe pas aux offres CD-DVD. (3) Ne participe pas aux offres fleurs et plantes d’extérieures.\n(4) Ne participe pas aux offres techniques, multimédia, gros électroménager, textile, chaussures et culturelles.\n(5) Ne participe pas aux offres techniques, culturelles, multimédia, gros électroménager, textile, chaussures et végétaux.\n\nDU 20 OCTOBRE AU 5 DÉCEMBRE 2026\n09 FOIX RCS 352 707 996 FOIX\nST JEAN DU FALGA(1) Hypermarché E.Leclerc 20, Avenue des Pyrénées RCS 323 900 795 FOIX\n11 LIMOUX RCS 337 797 211 CARCASSONNE - 12 CREISSELS/MILLAU Route de Saint Affrique RCS B 341 760 148 MILLAU\nVILLEFRANCHE DE ROUERGUE RCS 330 713 231 RODEZ\n31 ROQUES SUR GARONNE A64 sortie n°36, direction Foix/Tarbes - Parking couvert 3000 places\nAccès direct R - La Cave et hypermarché par entrée n°4 Niveau parking RDC RCS 301 795 597 TOULOUSE\nROUFFIAC RD 888, direction l’Union/St Jean, rocade sortie 14 RCS 327 216 883 TOULOUSE - VILLEMUR SUR TARN RCS 451 677 355 TOULOUSE\n34 BEZIERS ZAC de MONTIMARAN, Rue Jean Brulier du Vercors RCS 877 608 216 BEZIERS\n46 CAHORS/PRADINES(1)(2) RCS 383 794 013 CAHORS - CAPDENAC LE HAUT/FIGEAC(1)(3) Lieu dit Le Couquet RCS 334 065 968 CAHORS\n81 CASTRES(1) Route de Lautrec La Plombière RCS 499 129 674 CASTRES - CASTRES(1) Route de Mazamet Zone du Siala RCS 848 364 311 CASTRES\nGRAULHET RCS 326 652 526 CASTRES - 82 CASTELSARRASIN(1) RCS 343 528 741 MONTAUBAN\n(1) Les offres du rayon gros électroménager ne sont pas disponibles dans ce magasin.\n(2) Les offres fleurs coupées et bouquets de fleurs ne sont pas disponibles dans ce magasin.\n\nDU 27 OCTOBRE AU 5 DÉCEMBRE 2026\n11 CASTELNAUDARY RCS 848 345 641 CARCASSONNE\nNARBONNE RCS 350 532 289 NARBONNE\n34 LUNEL(1) Centre commercial E.Leclerc Rue du Levant - Ouvert le dimanche matin de 9h à 12h30\nParking couvert avec 20 bornes de recharge électrique RCS 539 293 290 MONTPELLIER\n66 LE BOULOU RD 900 - Ouvert le dimanche de 9h à 12h30 RCS 351 551 130 PERPIGNAN\n81 BOUT DU PONT DE L’ARN(2) RCS 338 257 157 CASTRES\n(1) Les offres du rayon gros électroménager ne sont pas disponibles dans ce magasin.\n(2) Les offres des rayons textile, chaussures, culturel et meubles ne sont pas disponibles dans ce magasin.\n\nDU 20 OCTOBRE AU 5 DÉCEMBRE 2026\n01 BEYNOST 04 72 01 32 01 RCS 397 436 767 BOURG-EN-BRESSE - 26 VALENCE(1) 04 75 41 33 00 RCS 315 681 890 ROMANS\n38 SAINT-MARCELLIN/CHATTE(2) 04 76 38 31 58 RCS 304 688 922 GRENOBLE\nTIGNIEU/PONT DE CHÉRUY 04 72 46 17 17 RCS 501 292 049 VIENNE - 42 FIRMINY 04 77 40 57 40 RCS 341 653 939 SAINT-ÉTIENNE\n69 CHAPONNAY 04 72 70 26 20 RCS 502 236 029 LYON - MEYZIEU(3) 04 78 31 58 62 RCS 379 633 522 LYON\nSAINT-GEORGES DE RENEINS(4) 04 74 02 70 00 RCS 491 792 677 VILLEFRANCHE-SUR-SAÔNE\nSAINT-PRIEST(5) 04 78 21 34 33 RCS 320 595 721 LYON - 71 CHALON SUD/LUX(6) 03 85 93 99 08 RCS 451 549 349 CHALON/SAÔNE\nCHALON-SUR-SAÔNE 03 85 97 94 94 RCS 519 585 137 CHALON/SAÔNE - LOUHANS(7) 03 85 75 70 30 RCS 972 508 998 CHALON/SAÔNE\nMÂCON(8) 03 85 29 58 50 RCS 434 277 372 MÂCON - 74 CRAN-GEVRIER/ANNECY(9) 04 50 69 30 46 RCS 328 668 090 ANNECY\n(1) Valence : Magasin ne détenant pas : d’articles du rayon bazar et les articles du rayon textile, chaussure et puériculture.\n(2) Saint-Marcellin/Chatte : Magasin ne détenant pas de : TV, multimédia, informatique, photos, articles de bricolage, articles de sport, vélos, meubles, tous les articles textiles, chaussures et accessoires de mode.\n(3) Meyzieu : Magasin ne détenant pas de : meubles, vélos, trottinettes, produits multimédia et culturels, grosse puériculture, toutes les tailles et coloris de textile.\n(4) Saint-Georges de Reneins : Magasin ne détenant pas d’articles textiles et chaussures.\n(5) Saint-Priest : Magasin ne détenant pas de : produits culturels et multimédia.\n(6) Chalon Sud/Lux : Magasin ne détenant pas tous les articles :TV, Hi-Fi, multimédia, informatique, téléphonie, photo, meubles, articles de bricolage, vélos et tous les modèles, tailles, coloris de textiles, chaussures.\n(7) Louhans : Magasin ne détenant pas de : TV, Hi-Fi, informatique, GSM, image, son, meubles et tous les coloris de textiles, chaussures.\n(8) Mâcon : Magasin ne détenant pas de : vélo, mobilier, TV, Hi-Fi, multimédia, informatique, téléphonie et gros électroménager.\n(9) Cran-Gevrier/Annecy : Magasin ne détenant pas : d’articles textiles, chaussures, vélos, fleurs et plantes à repiquer, TV, ordinateurs, Hi-Fi, son, consoles, jeux vidéo et téléphonie.",
+  "is_paf": false,
+  "show_paf": true,
+  "catalogVisibilityMax": true,
+  "show_zone": false,
+  "documentUid": "aa8b7dd86ee5db040dfa161bedbd826b",
+  "background_url": "",
+  "trade_brands": [],
+  "errata": [
+   {
+    "product_uid": "da44941ee33aa90493b1aca5f1f3150e",
+    "file_url": "https://leclerc.solidwind.io/v2/datafiles/d483ecb7139436d9e54ff4ba31d1409d"
+   },
+   {
+    "product_uid": "9bc64d7e518f1b1e38d52e75299a7553",
+    "file_url": "https://leclerc.solidwind.io/v2/datafiles/f4255067e9d4a0bf2e2f25fadbf443ae"
+   },
+   {
+    "product_uid": "fdb4d5f9b64e723b252b81d59043917c",
+    "file_url": "https://leclerc.solidwind.io/v2/datafiles/27b38361ed4a891476ee79f55f4cfad5"
+   },
+   {
+    "product_uid": "919ca8b6208ed9249a388bf48f5fa40c",
+    "file_url": "https://leclerc.solidwind.io/v2/datafiles/54e6b035520ad4beee4095a87ea8d14d"
+   },
+   {
+    "product_uid": "8fab3fdfb04d9d4ad241d7a125d51fc6",
+    "file_url": "https://leclerc.solidwind.io/v2/datafiles/3d6c84d802bdf9dabc014518e78f8e80"
+   },
+   {
+    "product_uid": "aad6bc02648ad9447d74620cc4bd3082",
+    "file_url": "https://leclerc.solidwind.io/v2/datafiles/f9342ea1c0bf3483c43ec9c80399b4e1"
+   },
+   {
+    "product_uid": "b4bec6b3d272b982d253867d57c7e206",
+    "file_url": "https://leclerc.solidwind.io/v2/datafiles/1e1c042a7e90ba00b19bdf33936a2fce"
+   },
+   {
+    "product_uid": "52d8801523e09e59ff30f229030c3067",
+    "file_url": "https://leclerc.solidwind.io/v2/datafiles/f5a779aa0edd0654b03c11199f843013"
+   },
+   {
+    "product_uid": "17b6e40348bc77de55b9489cea360003",
+    "file_url": "https://leclerc.solidwind.io/v2/datafiles/e74b54448ef87e25722beb5308127b1e"
+   },
+   {
+    "product_uid": "cb77086df9c8b09ca7a675846089c05d",
+    "file_url": "https://leclerc.solidwind.io/v2/datafiles/5230c17b9a9dfec76c5f212b7b4b7b1e"
+   },
+   {
+    "product_uid": "a06d016adc8226ba2047bc8cdcb305ee",
+    "file_url": "https://leclerc.solidwind.io/v2/datafiles/90a1a3329d0109c0bdf944b007279d8c"
+   },
+   {
+    "product_uid": "ced2e294c6c89cca8900455ae78efa86",
+    "file_url": "https://leclerc.solidwind.io/v2/datafiles/fed227cdd29c82bc5a074597ccbe4319"
+   },
+   {
+    "product_uid": "7d18a780e41b794e9d6073fb9c64bd73",
+    "file_url": "https://leclerc.solidwind.io/v2/datafiles/638a9d70a2491c19f3fb2729d613b77d"
+   },
+   {
+    "product_uid": "64c1d4f952cf0a88f6990900804bbc46",
+    "file_url": "https://leclerc.solidwind.io/v2/datafiles/3e3b52ae0bd453b528f25ae453bd922f"
+   },
+   {
+    "product_uid": "a41476fff8f732718f43f6584148570e",
+    "file_url": "https://leclerc.solidwind.io/v2/datafiles/69db02b5a018a3722aa227769f782c5a"
+   },
+   {
+    "product_uid": "b7108c369208c3aa7bbbf344617f0876",
+    "file_url": "https://leclerc.solidwind.io/v2/datafiles/3f286a0a0cec69e94f6197f25fe65792"
+   },
+   {
+    "product_uid": "ed8088078bab73e5fac22f62704a750c",
+    "file_url": "https://leclerc.solidwind.io/v2/datafiles/cb01afeb7b9cee1fbfd66c27e0835346"
+   }
+  ],
+  "activities": [
+   "101-1"
+  ],
+  "display_catalog": true,
+  "is_food": true,
+  "starting_date_from": false,
+  "theme": null,
+  "activity": null,
+  "geo_area": "",
+  "tags": [],
+  "external_redirect": null
+ },
+ "26G089G": {
+  "uid": "9777694fb57ec001c313601c8a293cf6",
+  "code": "26G089G",
+  "name": "HIGH-TECH NOËL",
+  "catch_phrase": "Sélection de Noël",
+  "start_date": "2026-12-01T00:00:00Z",
+  "display_start_date": "2026-11-29T00:00:00Z",
+  "end_date": "2026-12-19T23:59:59Z",
+  "updatedDate": "2026-12-01T08:08:46Z",
+  "pageCount": "16",
+  "shop": {
+   "name": "SAINTE EULALIE",
+   "centrale": "SCASO",
+   "zone": "3",
+   "coords": {
+    "lat": "44.906420",
+    "long": "-0.489199"
+   },
+   "sue_url": "https://e.leclerc/mag/e-leclerc-sainte-eulalie",
+   "caterer_url": "",
+   "contact_info": {
+    "address": "AVENUE DE L'AQUITAINE CENTRE COMM. GRAND TOUR",
+    "city": "SAINTE EULALIE",
+    "country": "France",
+    "email": "romain.bazouin@scaso.fr, alexandra.garces@scaso.fr, damien.favre@scaso.fr, elodie.amilhat@scaso.fr, florian.chaput@scaso.fr",
+    "location_code": "33560",
+    "phone": "05.56.77.35.35"
+   },
+   "opening_hours": null
+  },
+  "exclusions": "04 MANOSQUE(1)(4)(6)(11)(12)  04 92 70 63 63 RCS 489 285 437 MANOSQUE - 05 GAP(4)(11)(12)  04 92 52 52 30 RCS 513 287 383 GAP\n07 AUBENAS(1) Espace Culturel  04 75 88 42 00 RCS 387 020 522 AUBENAS\n20 AJACCIO BALÉODIS*(1)(6) Espace Culturel  04 95 50 47 52 RCS 809 720 337 AJACCIO\nGRAND BASTIA*(16)  04 95 30 14 50 RCS 344 125 984 BASTIA\nOLETTA*(1)(3)(5)(6)(8)(9)(10)(11)(12)(13)(15)(16)(17)  04 95 55 55 25 RCS 533 217 766 BASTIA\n30 LES ANGLES(1)(5)(6)(12)(15)(17)(18)  04 90 15 23 00 RCS 388 759 342 NIMES - NIMES(1)(3)(4)(6)(11)  04 66 02 90 90 RCS 444 923 585 NIMES\n83 BRIGNOLES RN 7 Quartier St Jean  04 94 72 63 64 RCS 335 109 674 DRAGUIGNAN\nHYÈRES(1)(3)(6)(8)(9)(11)(13)(15)(16)(17)  04 94 12 56 70 RCS 347 458 085 TOULON - LE LUC  04 94 50 07 30 RCS 315 737 114 DRAGUIGNAN\n84 BOLLÈNE  04 90 51 36 00 RCS 391 219 987 CARPENTRAS - CARPENTRAS(6)(16)  04 90 63 16 83 RCS 399 410 919 CARPENTRAS\n(1) Pas d’offre promotionnelle Textile. (2) Pas d’offre promotionnelle Bazar. (3) Pas d’offre promotionnelle Multimédia. (4) Pas d’offres promotionnelles Fleurs et Plantes.\n(5) Pas d’offre promotionnelle sur le pétrole Clam. (6) Pas d’offre promotionnelle Gros électroménager. (7) Pas d’offres promotionnelles Boulangerie/Pâtisserie. (8) Pas d’offre promotionnelle Téléphonie.\n(9) Pas d’offre promotionnelle Culturel. (10) Pas d’offre promotionnelle Jardin. (11) Pas d’offres promotionnelles Meubles. (12) Pas d’offres promotionnelles Cycles.\n(13) Pas d’offres promotionnelles Chaussures. (14) Pas d’offres promotionnelles Poissonnerie. (15) Pas d’offre promotionnelle outillage de jardin motorisé.\n(16) Ne dispose pas de terminal de cuisson certifié bio. (17) Pas d’offre promotionnelle Puériculture. (18) Pas d’offre promotionnelle Gaz. (19) Pas d’offre promotionnelle Petit électroménager.\n(20) Pas d’offre promotionnelle Plantes de jardin et d’extérieur. (21) Pas d’offres non alimentaires. (22) Pas de rayons traditionnels. *Offres promotionnelles valables du 02/12 au 19/12/2026.\n\n\n16 ANGOULæME 05 45 69 64 64 RCS 343 120 994 ANGOULæME - BARBEZIEUX Espace Culturel 05 45 78 09 55 RCS 316 620 483 ANGOULæME - COGNAC 05 45 36 17 17 RCS 906 820 089 COGNAC\nRIVIéRES/LA ROCHEFOUCAULD HypermarchŽ et Brico E.Leclerc, Route de Limoges 05 45 63 06 82 RCS 388 081 986 ANGOULæME\nRUFFEC Espace Culturel 05 45 31 07 76 RCS 661 820 332 ANGOULæME - 17 LAGORD Espace Culturel Parc Commercial du Fief Rose 05 46 34 93 39 RCS 781 622 378 LA ROCHELLE\nPONS HypermarchŽ et Espace Culturel 05 46 90 97 80 RCS 487 816 308 SAINTES - ROCHEFORT, HypermarchŽ E.Leclerc 05 46 82 12 80 RCS 417 180 155 ROCHEFORT \nROYAN Espace Culturel 05 16 65 31 04 RCS 309 812 881 SAINTES - SAINT JEAN D'ANGƒLY 05 46 32 11 83 RCS 325 962 207 SAINT JEAN D'ANGELY \nSAINT PIERRE D'OLƒRON Espace Culturel 05 46 47 14 66 RCS 401 988 423 LA ROCHELLE - SURGéRES Espace Culturel 05 46 27 63 90 RCS 417 080 066 ROCHEFORT \n19 USSEL Espace Culturel Rte de Ponty  05 55 46 17 92 RCS 322 304 296 BRIVE - 23 LA SOUTERRAINE Espace Culturel 05 55 63 95 00 RCS 377 865 621 GUæRET \n36 CHåTEAUROUX/SAINT-MAUR CAP SUD 02 54 08 99 00 RCS 523 846 905 CHåTEAUROUX\nISSOUDUN HypermarchŽ et Espace Culturel 02 54 03 66 66 RCS 329 506 703 ISSOUDUN - 79 NIORT Espace Culturel Espace Mends-France 05 49 17 39 10 RCS 331 302 562 NIORT\nPARTHENAY Espace Culturel 58, rue LŽonard de Vinci 05 49 64 58 88 RCS 318 247 863 BRESSUIRE - SAINT-MAIXENT-L'ƒCOLE Route d'Azay-le-BržlŽ 05 49 05 58 54 RCS 304 708 662 NIORT\n85 FONTENAY LE COMTE Espace Culturel 02 51 50 13 15 RCS 303 644 850 LA ROCHE-SUR-YON - LU‚ON 02 51 56 31 11 RCS 332 429 570 LA ROCHE-SUR-YON\n86 CHATELLERAULT Espace Culturel 05 49 20 04 50 RCS 384 756 276 CHATELLERAULT - JARDRES-CHAUVIGNY HypermarchŽ et Espace Culturel 05 49 46 38 58 RCS 333 403 202 POITIERS\nLOUDUN 05 49 98 81 81 RCS 331 502 161 POITIERS - MONTMORILLON 05 49 84 08 40 RCS 326 880 291 POITIERS\nPOITIERS Espace Culturel, Parapharmacie, Optique, Mange ˆ Bijoux, Drive, L'Auto, Location, Voyages 05 49 42 20 00 RCS 327 280 319 POITIERS\n87 LIMOGES Espace Culturel 05 55 38 14 28 RCS 322 033 036 LIMOGES - SAINT-JUNIEN Espace Culturel Saint Junien Rue Robert Doisneau 05 55 02 00 20 RCS 413 891 011 LIMOGES\n\n14 BAYEUX Espace Culturel 02 31 92 36 04 RCS 320 863 186 CAEN - IFS(1) 02 31 35 42 00 RCS 500 470 968 CAEN\nLISIEUX Espace Culturel 02 31 48 51 51 RCS 950 033 621 LISIEUX - TOUQUES/DEAUVILLE 02 31 14 40 50 RCS 334 139 763 HONFLEUR\nVIRE Espace Culturel 02 31 66 17 66 RCS 316 278 548 CONDƒ SUR NOIREAU\n27 BERNAY/MENNEVAL Espace Culturel 02 32 47 51 90 RCS 305 820 789 BERNAY\nLOUVIERS/INCARVILLE Espace Culturel 02 32 25 19 90 RCS 330 053 737 ƒVREUX\n50 AGNEAUX/ST-Lï 02 33 06 18 18 RCS 307 615 757 COUTANCES - COUTANCES 02 33 76 63 63 RCS 509 291 407 COUTANCES\nGRANVILLE Espace Culturel 02 33 91 34 34 RCS 325 397 859 COUTANCES - TOURLAVILLE Espace Culturel 02 33 23 65 65 RCS 327 193 249 CHERBOURG\n61 L'AIGLE 02 33 24 44 44 RCS 423 734 367 ALEN‚ON - 76 BAPEAUME LéS ROUEN Espace Culturel 02 32 83 23 00 RCS 338 135 486 ROUEN\nFƒCAMP/ST LƒONARD 02 35 10 98 50 RCS 514 248 426 LE HAVRE - GONFREVILLE L'ORCHER 02 35 13 45 00 RCS 321 377 079 LE HAVRE\nST ƒTIENNE DU ROUVRAY Espace Culturel 02 35 64 36 00 RCS 312 562 515 ROUEN\nST VALERY EN CAUX Espace Culturel 02 35 57 84 20 RCS 301 463 196 ROUEN - YVETOT 02 35 95 97 35 RCS 379 767 379 YVETOT\n(1) Ne participe pas aux offres gros Electromenager.\n\n22 DINAN(P) Pays de Rance et sa Galerie Commerciale  02 96 87 67 67 RCS 027 250 323 ST-MALO - 35 Espace Culturel BAIN DE BRETAGNE Centre Commercial “Les Estuaires”  02 99 43 78 79 RCS 495 405 029 RENNES\nFOUGÈRES(1)(P)  02 99 94 80 00 RCS 399 268 002 RENNES - PLEUMELEUC  02 99 06 15 15 RCS 413 395 369 RENNES\nEspace Culturel ST-GRÉGOIRE RENNES-NORD(P)  02 99 84 86 86 RCS 320 292 204 RENNES - Espace Culturel ST-MALO(P)  02 99 19 97 97 RCS 340 982 149 ST-MALO\nHyper(1) et Espace Culturel VERN VAL D’ORSON  02 99 77 50 50 RCS 418 691 465 RENNES - 44 Espace Culturel ANCENIS ST GÉRÉON(P)  02 40 96 12 44 RCS 328 400 023 NANTES\nBASSE GOULAINE “PÔLE SUD”(P)  02 51 79 54 54 RCS 330 981 416 NANTES - Hyper et Espace Culturel BLAIN(P)  02 40 51 74 03 RCS 751 323 494 SAINT-NAZAIRE\nCHÂTEAUBRIANT(1)(P) Route de St Nazaire  02 40 81 81 81 RCS 324 345 933 NANTES - Hyper et Espace Culturel CLISSON  02 40 36 17 90 RCS 872 801 089 NANTES\nGUÉRANDE Zac Villejames  02 40 62 48 48 RCS 329 764 302 SAINT-NAZAIRE - HERBIGNAC(P)  02 51 76 99 99 RCS 484 938 691 SAINT-NAZAIRE\nNANTES PARIDIS(P) Route de Paris  02 40 18 65 65 RCS 871 800 769 NANTES - ORVAULT “GRAND VAL”(1)(2)(P)  02 40 40 40 90 RCS 310 083 589 NANTES\nEspace Culturel PONTCHÂTEAU RIVE SUD  02 40 45 09 45 RCS 352 050 405 SAINT-NAZAIRE - PORNIC(P) Centre Commercial de l’Europe  02 51 74 00 20 RCS 332 908 854 NANTES\nREZÉ “ATOUT SUD”(P) Route de Pornic  02 51 70 70 70 RCS 788 213 882 NANTES - REZÉ “OCÉANE” Porte de Rezé n°49 Périphérique Sud(P)  02 51 11 51 11 RCS 872 800 883 NANTES\nST NICOLAS DE REDON  02 99 71 38 22 RCS 316 514 546 SAINT-NAZAIRE - ST-BREVIN LES PINS  02 40 39 17 40 RCS 868 800 483 NANTES\nEspace Culturel ST-HERBLAIN ATLANTIS(P)  02 40 92 09 10 RCS 869 800 508 NANTES - Espace Culturel ST-NAZAIRE(P) Centre Commercial Le Point du Jour  02 40 22 53 65 RCS 310 497 482 ST-NAZAIRE\n49 Hyper et Espace Culturel ANGERS(P)  02 41 73 28 88 RCS 305 255 614 ANGERS - Espace Culturel BRISSAC-QUINCÉ Parc d’activités des Fontenelles  02 41 54 50 50 RCS 490 172 376 ANGERS\nCHEMILLÉ Sortie A 87  02 41 55 11 11 RCS 479 548 158 ANGERS - CHOLET SUD(1)  02 41 75 34 00 RCS 849 902 457 ANGERS - Espace Culturel SAUMUR  02 41 83 54 54 RCS 882 146 509 SAUMUR\nSEGRÉ  02 41 92 25 54 RCS 070 201 132 ANGERS - 56 PLOËRMEL  02 97 74 23 10 RCS 389 036 237 VANNES - Espace Culturel VANNES(P) Parc-Lann  02 97 46 60 40 RCS 438 911 927 VANNES\n72 SABLÉ-SUR-SARTHE(P)  02 43 95 06 40 RCS 577 250 533 LE MANS - 79 BRESSUIRE  05 49 74 24 44 RCS 327 775 524 BRESSUIRE\nHyper et Espace Culturel THOUARS  05 49 68 11 33 RCS 626 920 342 BRESSUIRE - 85 CHALLANS  02 51 49 79 80 RCS 385 254 008 LA ROCHE-SUR-YON\nCHANTONNAY(1)  02 51 34 41 60 RCS 501 499 677 LA ROCHE-SUR-YON - LA ROCHE S/YON La Roche Sud(P)  02 51 47 81 00 RCS 307 132 001 LA ROCHE-SUR-YON\nLA ROCHE S/YON Les Oudairies(1)(P)  02 51 24 18 00 RCS 350 056 339 LA ROCHE-SUR-YON - LES SABLES-D’OLONNE(P)  02 51 23 84 84 RCS 350 665 022 LA ROCHE-SUR-YON\nEspace Culturel MONTAIGU(P)  02 51 48 89 30 RCS 302 517 917 LA ROCHE-SUR-YON - ST-GILLES CROIX-DE-VIE(P)  02 51 54 21 04 RCS 522 687 896 LA ROCHE-SUR-YON\n(1) Les produits gros électroménager ne sont pas suivis par les Centres E.LECLERC de Fougères (35), de Vern Val d’Orson (35), de Châteaubriant (44), d’Orvault “Grand Val” (44), de Cholet Sud (49), de Chantonnay (85) et de La Roche S/Yon Les Oudairies (85).\n(2) Les produits culturel et multimédia ne sont pas suivis par le Centre E.LECLERC d’Orvault “Grand Val” (44). (P) Parking couvert.\n\n\n21 BEAUNE(4)  03 80 22 98 50 RCS 414 652 776 DIJON - MARSANNAY LA CÔTE(3)(5)  03 80 58 71 00 RCS 319 764 148 DIJON\n25 MONTBÉLIARD Espace Culturel  03 81 99 58 58 RCS 349 213 983 BELFORT - 39 CHAMPAGNOLE(1)(2)(3)  03 84 53 12 40 RCS 509 185 260 LONS LE SAUNIER\n52 LANGRES  03 25 87 25 62 RCS 313 800 799 CHAUMONT - 57 CREUTZWALD  03 87 29 23 33 RCS 493 767 198 METZ\nEspace Culturel SARREBOURG  03 87 03 13 52 RCS 324 730 761 METZ - 67 Espace Culturel GEISPOLSHEIM Centre Commercial Porte Sud  03 88 55 34 00 RCS 800 252 389 STRASBOURG\nMARMOUTIER  03 88 71 64 00 RCS 800 261 323 SAVERNE - OBERNAI(3)(6)(8)(9)(10)(11)  03 88 48 47 00 RCS 800 259 566 SAVERNE\nSARRE-UNION(12)(13)(14)  03 88 01 14 40 RCS 333 401 768 SAVERNE - Espace Culturel SÉLESTAT Z.I. Nord  03 88 58 83 43 RCS 500 430 152 COLMAR\nWASSELONNE  03 88 04 80 60 RCS 450 331 301 SAVERNE - 68 Espace Culturel ALTKIRCH  03 89 40 14 14 RCS 342 520 632 MULHOUSE\nCERNAY  03 89 75 40 20 RCS 326 258 670 MULHOUSE - SAINT-LOUIS  03 89 70 97 00 RCS 388 344 814 SAINT-LOUIS\nEspace Culturel WINTZENHEIM-LOGELBACH  03 89 30 29 29 RCS 800 249 559 COLMAR - 70 LURE Centre Commercial des Cloyes  03 84 62 88 22 RCS 389 284 662 VESOUL\nEspace Culturel PUSEY  03 84 97 30 30 RCS 324 418 904 VESOUL - 88 BRUYÈRES(3)(11)(20)(21)  03 29 50 58 14 RCS 324 192 988 ÉPINAL\nSAINT DIÉ DES VOSGES  03 29 56 87 00 RCS 411 173 313 ÉPINAL - ST ÉTIENNE LES REMIREMONT  03 29 23 14 14 RCS 383 888 054 ÉPINAL\n90 BELFORT Avenue du Général De Gaulle  03 84 90 36 50 RCS 324 106 764 BELFORT - Espace Culturel BELFORT Avenue du Général De Gaulle  03 84 90 36 50 RCS 324 106 764 BELFORT\n(1) Ne participe pas à l’offre multimédia. (2) Ne participe pas à l’offre bazar. (3) Ne participe pas à l’offre textile. (4) Ne participe pas à l’offre chaussures. (5) Ne participe pas à l’offre bricolage. (6) Ne participe pas à l’offre puériculture.\n(8) Ne participe pas à l’offre sport. (9) Ne participe pas à l’offre végétaux. (10) Ne participe pas à l’offre ustensiles de cuisine et accessoires de maison. (11) Ne participe pas à l’offre mobilier. (12) Ne participe pas à l’offre sous-vêtements.\n(13) Ne participe pas à l’offre collants. (14) Ne participe pas à l’offre confection junior. (20) Ne participe pas à l’offre sur les cycles. (21) Ne participe pas à l’offre grosse puériculture.\n\n08 SEDAN 14 av. Pasteur  03 24 29 73 73 RCS 480 375 930 SEDAN\n10 ROMILLY SUR SEINE Zone commerciale “La belle idée” RD619  03 25 39 58 88 RCS 329 677 835 TROYES\nSAINT PARRES AUX TERTRES Centre Commercial E.Leclerc  03 25 72 16 16 RCS 452 013 667 TROYES\n51 Espace Culturel DIZY ÉPERNAY(1)  03 26 55 14 55 RCS 450 945 266 REIMS - FAGNIÈRES  03 26 69 35 35 RCS 306 216 482 CHÂLONS EN CHAMPAGNE\nPIERRY  03 26 54 06 33 RCS 488 768 284 REIMS - SAINT BRICE COURCELLES  03 26 86 98 00 RCS 352 711 147 REIMS\nSÉZANNE  03 26 81 76 76 RCS 306 473 596 REIMS - VITRY LE FRANÇOIS  03 26 74 27 27 RCS 442 365 375 CHÂLONS EN CHAMPAGNE\n52 SAINT DIZIER(2) Centre Commercial du Chêne St Amand  03 25 56 37 37 RCS 343 478 103 SAINT DIZIER\n54 FROUARD Autoroute A31 sortie 22  03 83 49 45 45 www.e-leclerc.com/frouard RCS 490 570 330 NANCY\nJARNISY ZI du Val de l’Orne CONFLANS-EN-JARNISY(3)  03 82 47 55 50 RCS 320 204 209 BRIEY - LUNEVILLE  03 83 73 61 53 RCS 490 581 584 NANCY\nVANDOEUVRE LES NANCY(4) Boulevard de l’Europe  03 83 50 80 00 RCS 507 608 578 NANCY\n55 BAR LE DUC(5) Centre Commercial de la Grande Terre  03 29 79 27 45 RCS 513 254 920 BAR LE DUC - 57 FAMECK A30  03 82 82 20 50 RCS 485 277 289 THIONVILLE\nEspace culturel FAMECK A30  03 82 82 20 50 RCS 485 277 289 THIONVILLE - HAUCONCOURT A31 Sortie Maizières les Metz  03 87 80 53 33 RCS 484 058 664 METZ\nTHIONVILLE Linkling III  03 82 59 50 00 RCS 302 572 227 THIONVILLE - 60 Espace Culturel LE PLESSIS BELLEVILLE  03 44 60 71 44 RCS 330 200 098 SENLIS\n77 COULOMMIERS ZI Boulevard de la Marne  01 64 03 62 12 RCS 325 437 622 MEAUX - PROVINS Z.I. de la Voulzie  01 60 67 61 62 RCS 451 156 244 PROVINS\nVARENNES SUR SEINE Espace Commercial E.Leclerc “Le Bréau” - Route du Bréau  01 64 70 55 10 RCS 498 417 005 MELUN\n89 Espace Culturel AUXERRE(6)  03 86 46 46 00 RCS 323 875 567 AUXERRE - SENS  03 86 64 40 00 RCS 331 260 927 SENS\nMagasins agréés pour les activités de distribution de produits phytopharmaceutiques à des utilisateurs non professionnels,\npar le Ministère en charge de l’agriculture (*Sauf Harly Saint-Quentin, Jonchery Sur Vesle, Audun Le Roman, Dommartin-Les-Toul, Lexy, Nancy, Amneville, Metz Amphithéâtre et Tonnerre).\n(1) Les articles textile ne sont pas disponibles dans le centre E.Leclerc de Dizy Epernay (51). (2) Le gros électroménager, les articles textile (confection et chaussures) et les meubles ne sont plus disponibles dans le centre E.Leclerc de Saint-Dizier (52).\n(3) Le gros électroménager n’est pas disponible dans le centre E.Leclerc de Jarnisy (54). (4) Les articles textile Enfants et Juniors ne sont pas disponibles dans le centre E.Leclerc de Vandoeuvre (54).\n(5) Les articles fleurs et plantes ne sont pas disponibles dans le centre E.Leclerc de Bar Le Duc (55). (6) Le gros électroménager n’est pas proposé dans le centre E.Leclerc et l’Espace culturel d’Auxerre (89).\n\n59 BAILLEUL  03 28 42 63 63 RCS 403 521 909 HAZEBROUCK - BELLAING entre Denain et Valenciennes  03 27 21 96 96 RCS 350 166 120 VALENCIENNES\nEspace Culturel ST AMAND LES EAUX  03 27 21 80 43 RCS 387 580 541 VALENCIENNES\n60 PONT - SAINTE - MAXENCE Centre Commercial VAL D’HALATTE (ouvert le dimanche de 9h à 12h30)  03 44 72 27 77 RCS 344 781 919 COMPIÈGNE\n62 ATTIN/MONTREUIL SUR MER(2)  03 21 81 35 25 RCS 398 400 812 BOULOGNE SUR MER\nETAPLES SUR MER / LE TOUQUET(3)  03 21 94 20 14 RCS 804 911 592 BOULOGNE SUR MER\nEspace Culturel OUTREAU(4)  03 21 10 28 17 RCS 400 149 092 BOULOGNE SUR MER - 76 Espace Culturel EU-ETALONDES(5)  02 35 50 06 82 RCS 398 366 047 DIEPPE\n78 BOIS D’ARCY  01 30 14 41 41 RCS 514 930 320 VERSAILLES - 92 LEVALLOIS - PERRET, Rue d’Alsace  01 41 27 91 60 RCS 500 028 006 NANTERRE\n93 CLICHY - SOUS - BOIS/LIVRY - GARGAN (ouvert tous les dimanches de 9h à 12h45)  01 43 01 50 00 RCS 328 762 570 BOBIGNY\nLE BLANC - MESNIL Centre Commercial PLEIN AIR - 192 Avenue Charles Floquet (ouvert le dimanche matin)  01 49 39 57 30 RCS 501 219 323 BOBIGNY\n94 ORLY, 8 Place Gaston Viens  01 48 92 18 18 RCS 381 499 151 CRÉTEIL - VITRY - SUR - SEINE  01 47 18 19 20 RCS 328 386 669 CRÉTEIL\n95 FOSSES/LA CHAPELLE - EN - SERVAL (ouvert tous les dimanches de 9h à 12h30)  01 34 31 96 00 RCS 332 824 903 COMPIÈGNE\nFRANCONVILLE  01 30 72 62 62 RCS 382 799 823 PONTOISE\nMOISSELLES/DOMONT(1) RN1 (ouvert tous les dimanches de 9h à 13h)  01 39 35 39 39 RCS 442 702 858 PONTOISE\nOSNY/PONTOISE (ouvert tous les dimanches de 8h30 à 12h45)  01 30 30 12 26 RCS 521 251 082 PONTOISE\n(1) Magasin ne participant pas aux offres textiles, chaussures et gros électroménager. (2) Ne participe pas aux offres téléphonie.\n(3) Ne participe pas aux offres CD-DVD-Vinyles et jeux vidéos. (4) Ne participe pas à l’opération vignettage. (5) Ne participe pas aux offres textile et chaussures.\n\n22 GUINGAMP  02 96 40 19 40 RCS 437 350 168 - LAMBALLE Espace Culturel  02 96 50 11 30 RCS 321 579 492\nLANNION Rte de Perros Hyper et Espace Culturel  02 96 48 00 94 RCS 331 901 371 - LOUDÉAC  02 96 66 86 20 RCS 323 276 600\nPAIMPOL  02 96 55 30 00 RCS 329 803 415 - PLÉRIN  02 96 79 27 92 RCS 309 410 025 - 29 CARHAIX  02 98 99 31 90 RCS 927 350 082\nCONCARNEAU Espace Culturel  02 98 50 43 00 RCS 377 080 221 - CROZON Espace Culturel  02 98 27 04 74 RCS 382 691 129\nDOUARNENEZ-TRÉBOUL  02 98 74 29 00 RCS 402 620 579 - FOUESNANT/PLEUVEN Espace Culturel  02 98 56 05 67 RCS 433 276 722\nGOUESNOU  02 98 41 20 20 RCS 802 611 095 - LANDERNEAU  02 98 21 47 11 RCS 442 439 873\nLANDIVISIAU  02 98 68 16 49 RCS 306 664 350 - LE FOLGOËT  02 98 83 09 55 RCS 383 858 982\nPLOUDALMÉZEAU Hyper et Espace Culturel  02 98 38 12 12 RCS 309 598 019 - PONT L’ABBÉ Espace Culturel  02 98 66 08 88 RCS 377 080 312\nQUIMPER Espace Culturel  02 98 95 48 49 et Hypermarché  02 98 98 50 50 RCS 339 838 559\nQUIMPERLÉ Hyper et Espace Culturel  02 98 06 28 28 RCS 414 787 283 - SCAER Espace Culturel  02 98 59 41 65 RCS 377 280 193\n56 GOURIN  02 97 23 31 31 RCS 415 304 922 - HENNEBONT Hyper et Espace Culturel  02 97 36 26 26 RCS 871 500 104\nPONTIVY Espace Culturel  02 97 25 42 66 RCS 306 534 975 - QUÉVEN Espace Culturel  02 97 80 13 13 RCS 344 309 703\n\nRCS 329 651 129 JONZAC - RCS 388 162 000 TULLE - RCS 389 881 343 BERGERAC - RCS 384 605 648 BERGERAC - RCS 395 363 450 PÉRIGUEUX - RCS 319 227 559 BLAYE - RCS 319 471 959 LIBOURNE - RCS 515 369 783 BORDEAUX - RCS 390 923 175 BORDEAUX - RCS 314 197 575 BORDEAUX - RCS 529 609 695 LIBOURNE - RCS 515 227 742 BORDEAUX - RCS 332 235 886 LIBOURNE - RCS 394 338 131 LIBOURNE - RCS 470 202 995 BORDEAUX - RCS 424 342 475 BORDEAUX - RCS 394 121 545 MONT-DE-MARSAN - RCS 341 055 705 CAHORS\n17 JONZAC Espace Culturel Av. Monseigneur Chauvin RCS 05 46 48 94 56 - 19 TULLE tél. 05 55 20 51 00\n24 BERGERAC Espace Culturel Route de Bordeaux tél. 05 53 63 68 68\nSARLAT LA CANÉDA Av. Simone Veil - Ouvert du lundi au samedi de 8h30 à 19h30 - vendredi de 8h30 à 20h (Été tous les jours de 8h30 à 20h) et le dimanche matin de 8h30 à 12h30 \ntél. Hyper 05 53 31 35 35 tél. Jardi 05 53 59 23 98 tél. Espace Culturel 05 53 31 35 55\nTRÉLISSAC La Feuilleraie - Ouvert du lundi au samedi de 9h à 19h30 tél. 05 53 35 75 73 et MARBOT Espace Culturel PÉRIGUEUX\nOuvert le Lundi de 11h à 19h et du Mardi au Samedi de 9h30 à 19h tél. 05 53 06 45 20 - 33 BLAYE tél. 05 57 42 60 60\nCOUTRAS Ouvert du lundi au samedi de 8h30 à 20h - Ouvert tous les dimanches matin de 8h45 à 12h15 tél. 05 57 56 02 56\nLE NOUVEL ESPACE - Ouvert du lundi au samedi de 9h à 12h et de 14h à 19h tél. 05 57 49 02 24 Drive - Ouvert du lundi au samedi de 8h30 à 20h tél. 05 57 56 02 55\nLA TESTE Ouvert du lundi au jeudi de 9h à 20h - vendredi et samedi de 9h à 20h30 tél. 05 57 52 10 10 - LANGON Espace Culturel C.C. Moléon LE CUBE - Ouvert de 8h30 à 20h tél. 05 57 98 19 60\nLESPARRE Espace Culturel 2 cours Victor Hugo - Horaires disponibles sur www.e-leclerc.com tél. 05 56 41 19 00\nLIBOURNE(1) Ouvert du lundi au samedi de 8h30 à 20h - Ouvert le dimanche matin de 9h à 12h15 tél. 05 57 55 08 08 - Drive Ouvert du lundi au samedi de 9h à 20h tél. 05 57 23 07 46\nMIOS RD 216 - Ouvert du Lundi au Samedi de 8h30 à 20h et le Dimanche matin de 9h à 12h45 tél. 05 56 82 78 37\nPINEUILH C.C. Grand Pineuilh - 80 Av. de la Résistance - Ouvert du Lundi au Samedi de 8h30 à 20h et le dimanche matin de 9h à 12h30 tél. 05 57 48 68 68\nSAINT MAGNE DE CASTILLON Ouvert le dimanche matin de 9h à 12h30 tél. Hyper 05 57 56 42 42 tél. Brico 05 57 56 42 40 tél. Drive 05 57 56 42 38\nSAINT MÉDARD EN JALLES 34 Av. Descartes, Sortie rocade 8 ou 9 tél. 05 56 70 80 80 - SAINTE EULALIE A10, Sortie 43 tél. 05 56 77 35 35\n40 MIMIZAN Espace Culturel tél. 05 58 09 04 04 - 46 BIARS SUR CERE Espace Culturel Av. de la République tél. 05 65 10 22 00\n(1) Hors textile.\n\n28 Espace Culturel ANET(3)  02 37 38 09 48 RCS 510 330 012 CHARTRES - CHARTRES/BARJOUVILLE  02 37 91 59 70 RCS 326 554 607 CHARTRES\nCHATEAUDUN/ST - DENIS LES PONTS  02 37 45 39 23 RCS 312 397 029 CHARTRES - Espace Culturel NOGENT LE ROTROU  02 37 53 49 00 RCS 393 872 973 CHARTRES\n35 Espace Culturel RENNES CLEUNAY  02 23 40 23 23 RCS 305 008 476 RENNES - VITRE(2)  02 99 75 20 40 RCS 304 690 332 RENNES\n37 CHINON  02 47 93 59 30 RCS 319 531 034 TOURS - JOUE - LES - TOURS  02 47 25 16 17 RCS 349 786 897 TOURS\nEspace Culturel TOURS NORD  02 47 51 68 09 RCS 402 379 093 TOURS - 41 BLOIS(1)  02 54 74 64 33 RCS 385 125 125 BLOIS\nROMORANTIN  02 54 95 49 50 RCS 317 306 116 ROMORANTIN - Espace Culturel ROMORANTIN  02 54 95 49 50 RCS 317 306 116 ROMORANTIN\nEspace Culturel VENDOME  02 54 77 28 82 RCS 597 320 548 BLOIS - 45 Espace Culturel AMILLY/MONTARGIS  02 38 95 05 15 RCS 330 066 531 MONTARGIS\nEspace Culturel CHÉCY  02 38 46 04 25 RCS 316 779 693 ORLÉANS - FLEURY - LES - AUBRAIS  02 38 61 43 69 RCS 399 766 831 ORLÉANS\nEspace Culturel OLIVET/LA SOURCE  02 38 41 79 60 RCS 325 184 596 ORLÉANS - 53 LAVAL  02 43 49 71 00 RCS 557 350 196 LAVAL\nST - BERTHEVIN - LES - LAVAL  02 43 64 62 00 RCS 556 850 378 LAVAL - 61 ALENÇON, Rte du Mans  02 33 81 41 00 RCS 312 068 307 MAMERS\nARGENTAN  02 33 12 18 00 RCS 347 220 089 ARGENTAN - Espace Culturel ARGENTAN  02 33 12 18 00 RCS 347 220 089 ARGENTAN\nFLERS  02 33 62 50 00 RCS 395 376 536 ALENÇON - Espace Culturel FLERS  02 33 62 50 00 RCS 395 376 536 ALENÇON\n72 ALLONNES  02 43 39 40 41 RCS 791 230 725 LE MANS - CHÂTEAU DU LOIR  02 43 44 05 15 RCS 577 251 028 LE MANS\nLA FLÈCHE  02 43 48 11 88 RCS 315 348 169 LE MANS - LE MANS  02 43 74 60 00 RCS 577 050 578 LE MANS\n(1) Ne participe pas à l’offre chaussures. (2) Ne participe pas aux offres gros électroménager et végétaux. (3) Vos articles SPORT, TECHNIQUE et CULTUREL sont disponibles exclusivement dans vos concepts spécialisés E.Leclerc.\n\n09 FOIX RCS 352 707 996 FOIX - 11 CARCASSONNE(4) 1, Rue Joséphine Baker RCS 310 727 110 CARCASSONNE - Espace Culturel CARCASSONNE(1) RCS 310 727 110 CARCASSONNE\nCASTELNAUDARY RCS 848 345 641 CARCASSONNE - 12 CREISSELS/MILLAU Route de Saint Affrique RCS B 341 760 148 MILLAU\nEspace Culturel E.Leclerc ONET - LE - CHÂTEAU Pôle Comtal Sud, L’Estréniol RCS 325 930 139 RODEZ - 15 Espace Culturel AURILLAC(2) 1 Boulevard de Verdun RCS 327 002 903 AURILLAC\n31 Espace Culturel et Centre Commercial BLAGNAC(3) Direction Aéroport - Rte de Cornebarrieu - Ligne de bus n°17 arrêt CCial Blagnac\nLigne de tram T1 : arrêts Grand Noble ou Place Georges Brassens (parking couvert) / www.e.leclerc/mag/e-leclerc-blagnac\nHoraires : du lundi au samedi 9h -21h - jeudi 8h30 - 21h - OUVERT TOUS LES DIMANCHES 9h - 12h30 RCS 388 231 847 TOULOUSE\nROQUES SUR GARONNE A64 sortie n°36, direction Foix/Tarbes - Parking couvert 3000 places\nAccès direct R - La Cave et hypermarché par entrée n°4 Niveau parking RDC RCS 301 795 597 TOULOUSE\nROUFFIAC RD 888, direction l’Union/St Jean, rocade sortie 14 RCS 327 216 883 TOULOUSE\n32 AUCH ZA Clarac - Ouvert du lundi au samedi de 8h30 à 20h, sauf le vendredi de 8h30 à 20h30 et le dimanche de 9h à 12h30 RCS 350 412 300 AUCH\n34 ST - AUNÈS RN 113 direction Nîmes ou autoroute A709 sortie 28 Vendargues - Ecoparc départemental - Parking couvert RCS 480 393 164 MONTPELLIER\n46 CAPDENAC LE HAUT/FIGEAC(1)(5) Lieu dit Le Couquet et Espace Culturel Lieu dit Le Couquet RCS 334 065 968 CAHORS\n66 PERPIGNAN Centre Commercial Perpignan POLYGONE RCS 348 284 597 PERPIGNAN - PERPIGNAN SUD RCS 316 539 071 PERPIGNAN\n81 Espace Culturel ALBI(1) Centre commercial “Les Portes d’Albi”, Fonlabour RCS 086 520 103 ALBI - BOUT DU PONT DE L’ARN(6) RCS 338 257 157 CASTRES\nEspace Culturel GAILLAC Route de Toulouse RCS 318 828 092 ALBI - 82 MONTAUBAN Aussonne(1) RCS 344 392 063 MONTAUBAN\nEspace Culturel MONTAUBAN Sapiac RCS 319 822 953 MONTAUBAN\n(1) Les offres du rayon gros électroménager ne sont pas disponibles dans ce magasin. (2) Les offres des rayons gros électroménager, bazar, textile et fleurs ne sont pas disponibles dans ce magasin.\n(3) Les offres des rayons meuble et appareil photo ne sont pas disponibles dans ce magasin. (4) Les offres des rayons gros électroménager et plantes ne sont pas disponibles dans ce magasin.\n(5) Les offres fleurs coupées et bouquets de fleurs ne sont pas disponibles dans ce magasin. (6) Les offres des rayons textile, chaussure, culturel et meuble ne sont pas disponibles dans ce magasin.\n\n01 BEYNOST Espace Culturel  04 78 55 78 11 RCS 397 436 767 BOURG-EN-BRESSE - BOURG-EN-BRESSE(3) Espace Culturel  04 74 22 54 41 RCS 326 684 917 BOURG-EN-BRESSE\n03 BELLERIVE SUR ALLIER Espace Culturel Rue Rhin et Danube 04 70 59 80 20 RCS 330 240 714 CUSSET\nCHATEAUGAY DOMERAT Espace Culturel(1) Rue de la Chevche 04 70 02 51 00 RCS 319 292 710 MONTLU‚ON - MOULINS Espace Culturel - Rue des Jardins Bas 04 70 20 53 51 RCS 525 215 745 CUSSET \nMOULINS Espace Technologie - Les Portes de l'Allier 04 70 46 22 46 RCS 525 215 745 CUSSET - 15 SAINT-GEORGES(1)(2) Leclerc SAINT FLOUR, ZAC du Crozatier 04 71 20 10 00 RCS 538 672 601 AURILLAC\n18 VIERZON Espace Culturel 48 Avenue de la RŽpublique 02 48 83 00 43 RCS 322 463 837 VIERZON - 26 SAINT-PAUL-LES-ROMANS  04 75 05 50 00 RCS 436 580 070 ROMANS\n38 BOURGOIN-JALLIEU  04 74 43 51 29 RCS 503 877 029 vienne - ƒCHIROLLES/COMBOIRE  04 76 33 31 38 RCS 493 150 239 GRENOBLE\nSAINT-CLAIR-DU-RHïNE  04 74 56 30 55 RCS 397 846 742 VIENNE - TIGNIEU/PONT DE CHƒRUY  04 72 46 17 17 RCS 501 292 049 VIENNE\n40 AIRE SUR L'ADOUR Espace Culturel 05 58 51 36 70 RCS B348 935 941 MONT DE MARSAN - CAPBRETON(4)  05 58 41 86 20 RCS B987 020 203 DAX\nST-PIERRE-DU-MONT Espace Culturel 05 58 05 54 54 RCS B384 612 016 MONT DE MARSAN - ST-VINCENT-DE-TYROSSE(1) 05 58 77 15 71 RCS B310 162 417 DAX\nST-PAUL-LES-DAX(5) 05 58 56 55 55 RCS B987 020 336 DAX - SOUSTONS 05 58 41 40 00 RCS B320 530 215 DAX - 47 MARMANDE 05 53 20 55 00 RCS B383 339 595 AGEN\nVILLENEUVE-SUR-LOT Hyper et Espace Culturel 05 53 01 58 58 RCS B340 683 473 AGEN - 58 COULANGES-LES-NEVERS Bld Beauregard 03 86 71 84 10 RCS 327 098 364 NEVERS\n63 CLERMONT-FERRAND Espace Culturel La Pardieu(1) 04 73 44 29 16 RCS 339 812 059 CLERMONT-FERRAND\nCLERMONT-FERRAND Espace Culturel Le Brezet(1) 04 73 98 04 20 RCS 320 826 159 CLERMONT-FERRAND - VOLVIC \"Espace Mozac\" Espace Culturel, Direction Volvic 04 73 63 23 70 RCS 332 201 821 RIOM\n64 PAU TEMPO Le Parvis Espace Culturel 05 59 80 80 91 RCS B342 802 196 PAU - URRUGNE Espace Culturel 05 59 47 07 66 RCS B333 542 710 BAYONNE\n65 LOURDES(6) Espace Culturel 05 62 42 77 77 RCS B421 237 454 TARBES - MƒRIDIEN IBOS/TARBES(7) Espace Culturel 05 62 90 62 26 RCS B592 780 043 TARBES\n69 TARARE Espace Culturel 04 74 05 39 93 RCS 418 074 449 VILLEFRANCHE-SUR-SAïNE - 71 AUTUN Espace Culturel Centre Commercial PORTE SAINT-ANDRƒ 03 85 86 52 80 RCS 448 848 507 CHALON S/SAONE\nCHALON-SUR-SAïNE  03 85 97 94 94 RCS 519 585 137 CHALON/SAïNE - DIGOIN Rue de la Fa•encerie 03 85 53 75 00 RCS 352 158 851 CHAROLLES\nDIGOIN Espace Culturel Rue de la Fa•encerie 03 85 53 75 00 RCS 352 158 851 CHAROLLES - MONTCEAU-LES-MINES Espace Culturel(1) Avenue du MarŽchal Leclerc 03 85 67 70 70 RCS 348 298 662 CHALON S/SAONE\n84 VALRƒAS Espace Techno.Logique  04 90 35 33 33 RCS 706 720 414 AVIGNON \n(1) Magasin non concernŽ par les offres gros ŽlectromŽnager. (2) Magasin non concernŽ par les offres du rayon textile enfant et junior. (3) Bourg-en-Bresse : Magasin ne dŽtenant pas certains des produits multimŽdia, culturel et meubles. (4) Ne participe pas aux offres Gros ŽlectromŽnager et Mobilier. (5) Ne participe pas aux offres Mobilier d'intŽrieur et Gros ŽlectromŽnager. (6) Ne participe pas aux offres Produits techniques et culturels. (7) Ne participe pas aux offres mobilier d'intŽrieur, produits de musculation, natation et sports collectifs. \n",
+  "is_paf": false,
+  "show_paf": true,
+  "catalogVisibilityMax": false,
+  "show_zone": false,
+  "documentUid": "6a67ac030c8cacc59548af4773473137",
+  "background_url": "",
+  "trade_brands": [],
+  "errata": [
+   {
+    "product_uid": "bc16829447f18ff1d535403b20c1c2c3",
+    "file_url": "https://leclerc.solidwind.io/v2/datafiles/97fd5571b2a1813fa51b646d678d2561"
+   },
+   {
+    "product_uid": "babd268a4150d7e5bdec09fd7dc7cfe1",
+    "file_url": "https://leclerc.solidwind.io/v2/datafiles/5c687d8160017fb139ab16214a0679b2"
+   },
+   {
+    "product_uid": "472398fd936b77bbd171d4e6b2685a57",
+    "file_url": "https://leclerc.solidwind.io/v2/datafiles/0b0c1f6f28df1bd9c06c56293111f23b"
+   },
+   {
+    "product_uid": "94a016b67da5d4d849e8dca0c388f9bf",
+    "file_url": "https://leclerc.solidwind.io/v2/datafiles/0373d7279717a10a92afd4c45aa60085"
+   },
+   {
+    "product_uid": "bcdac48d93462a5f771ff827f4fba64b",
+    "file_url": "https://leclerc.solidwind.io/v2/datafiles/6c0117bcdbffb8f12085b20eb093d659"
+   },
+   {
+    "product_uid": "72c1439c5043e3dc631d10f1fcc759f4",
+    "file_url": "https://leclerc.solidwind.io/v2/datafiles/258b9e8ec93fd8c7d14f73cf24e73cc4"
+   },
+   {
+    "product_uid": "a44843fa82d2d002752da6b6fd860973",
+    "file_url": "https://leclerc.solidwind.io/v2/datafiles/698497caa30fa5d31f674b2e233059c9"
+   },
+   {
+    "product_uid": "c11b66c4ca228c5203a3915db18c3960",
+    "file_url": "https://leclerc.solidwind.io/v2/datafiles/464effe00620704e4110e3cd5bd0193e"
+   }
+  ],
+  "activities": [
+   "101-1"
+  ],
+  "display_catalog": true,
+  "is_food": true,
+  "starting_date_from": false,
+  "theme": null,
+  "activity": null,
+  "geo_area": "",
+  "tags": [],
+  "external_redirect": null
+ },
+ "26G112J": {
+  "uid": "3dd83679714aa5ab8d40a6bb7947bab1",
+  "code": "26G112J",
+  "name": "TRAFIC BRICO 12",
+  "catch_phrase": "Les promos bricolage",
+  "start_date": "2026-12-01T00:00:00Z",
+  "display_start_date": "2026-11-29T00:00:00Z",
+  "end_date": "2026-12-19T23:59:59Z",
+  "updatedDate": "2026-12-01T08:09:26Z",
+  "pageCount": "12",
+  "shop": {
+   "name": "SAINTE EULALIE",
+   "centrale": "SCASO",
+   "zone": "3",
+   "coords": {
+    "lat": "44.906420",
+    "long": "-0.489199"
+   },
+   "sue_url": "https://e.leclerc/mag/e-leclerc-sainte-eulalie",
+   "caterer_url": "",
+   "contact_info": {
+    "address": "AVENUE DE L'AQUITAINE CENTRE COMM. GRAND TOUR",
+    "city": "SAINTE EULALIE",
+    "country": "France",
+    "email": "romain.bazouin@scaso.fr, alexandra.garces@scaso.fr, damien.favre@scaso.fr, elodie.amilhat@scaso.fr, florian.chaput@scaso.fr",
+    "location_code": "33560",
+    "phone": "05.56.77.35.35"
+   },
+   "opening_hours": null
+  },
+  "exclusions": "",
+  "is_paf": false,
+  "show_paf": true,
+  "catalogVisibilityMax": false,
+  "show_zone": false,
+  "documentUid": "8fcefc4827185f96ac53808a2f06d5a0",
+  "background_url": "",
+  "trade_brands": [],
+  "errata": [],
+  "activities": [
+   "111-1"
+  ],
+  "display_catalog": true,
+  "is_food": true,
+  "starting_date_from": false,
+  "theme": null,
+  "activity": {
+   "inactive": false,
+   "name": "BJA",
+   "sector_uids": [
+    "6ce9c8e45909be72db5bd6492a46f627",
+    "bb0c8a96cbb9c3f99179b389904b6531",
+    "5e7d69710655bdd9c9b594fc81c7d7c6",
+    "d06972690cd74849dad3173edd77aa27",
+    "783155b636835aacc24eea89a1816fd4",
+    "c08531739f2dcf1edf28ff19b09d9768",
+    "7f357ef38f752618cb4f311d9e952c2d",
+    "e03b73f5e85f4e10fd51e0e985325fe3",
+    "61050777c9723ac35b18ccd4012a8bcb",
+    "8bfe69ef1ad47a4b791797dfa64e109d",
+    "f7fccf1266aa678a2b6edb7bd3cbbf39",
+    "1b0b1c6e15fecfa287a041b8adae4604",
+    "5b847f4fe111ed7d83c9114306f6d126",
+    "e7b0ff14faa1ab3d5dc757d52287697a",
+    "4584b16560ad93884e997231892ee6f5",
+    "eab88e4d0faef3a743fa35422df318f9",
+    "54c5fad84f9d010a8249b37d70cde5e7",
+    "a2c18f0fabf672d8b4922b3ec2813114",
+    "58c5e8364e44aeefd8b4a92f4a86753f",
+    "c4738b61ec0ad85b100401bdbfc75622",
+    "b17d469ac180198f6fe209bcd27e80ac",
+    "4ed9a6b1ac3022ee0dd0b65bbd2fc561",
+    "7e9a19d74864353a849b4eecabeb160e",
+    "8bcb8ed4e8ccf654a7ac4e936c80a91d",
+    "f9476d0083f16fba834b033fed7e4e2a",
+    "7621f293590ca83eb2086bae79f4b939",
+    "48e2d87a0b70a8b6fedca4aca8adf776",
+    "d01797204d73baafa999f9ef39ba77d6",
+    "d1dba4def903e3d7789ba6f9b53a82cb",
+    "9b84def967ea270576bdd0542c037489",
+    "5b3cde7f04685d8071859186148c1d19",
+    "46a22b4b774d7692c3e078f09f858851",
+    "0f8a07eb053cbc208f39c575332ecde5",
+    "caaf4d78bcddbcaf2d449bf9bf12d587",
+    "b48a6d9b6f2677d13510bed714d14f09",
+    "238f2def4b43e05213003e77113d2b9b",
+    "05ae6641c1093b8a491f0d159ef4f86a",
+    "7cc75eff010f5eb2a4e3cfcea1493920"
+   ],
+   "uid": "1da2251f413d9d67947eefba7e6a1bd2"
+  },
+  "geo_area": "",
+  "tags": [],
+  "external_redirect": null
+ },
+ "26G125G": {
+  "uid": "2d8899986b1f3e8c2361b4166253fe3c",
+  "code": "26G125G",
+  "name": "DEPENSER MOINS 25",
+  "catch_phrase": "Aux petits soins !",
+  "start_date": "2026-11-24T00:00:00Z",
+  "display_start_date": "2026-11-22T00:00:00Z",
+  "end_date": "2026-12-05T23:59:59Z",
+  "updatedDate": "2026-12-01T08:10:11Z",
+  "pageCount": "48",
+  "shop": {
+   "name": "SAINTE EULALIE",
+   "centrale": "SCASO",
+   "zone": "3",
+   "coords": {
+    "lat": "44.906420",
+    "long": "-0.489199"
+   },
+   "sue_url": "https://e.leclerc/mag/e-leclerc-sainte-eulalie",
+   "caterer_url": "",
+   "contact_info": {
+    "address": "AVENUE DE L'AQUITAINE CENTRE COMM. GRAND TOUR",
+    "city": "SAINTE EULALIE",
+    "country": "France",
+    "email": "romain.bazouin@scaso.fr, alexandra.garces@scaso.fr, damien.favre@scaso.fr, elodie.amilhat@scaso.fr, florian.chaput@scaso.fr",
+    "location_code": "33560",
+    "phone": "05.56.77.35.35"
+   },
+   "opening_hours": null
+  },
+  "exclusions": "01 BOURG-EN-BRESSE(23)  04 74 22 54 41 RCS 326 684 917 BOURG-EN-BRESSE\nFERNEY-VOLTAIRE(24)  04 50 42 80 00 RCS 440 676 989 BOURG-EN-BRESSE\n06 LA COLLE SUR LOUP(1)(3)(6)(8)(11)(12)(13)(15)(16)  04 92 02 50 50 RCS 393 270 442 ANTIBES\nLE CANNET-ROCHEVILLE(1)(2)(3)(4)(5)(6)(7)(8)(9)(10)(11)(12)(13)(14)(15)(17)(18)  04 92 18 77 67 RCS 519 398 119 CANNES\n13 ARLES(1)(17)  04 90 99 09 00 RCS 497 630 459 TARASCON\n20 GRAND BASTIA*(16)  04 95 30 14 50 RCS 344 125 984 BASTIA\nOLETTA*(1)(3)(5)(6)(8)(9)(10)(11)(12)(13)(15)(16)(17)  04 95 55 55 25 RCS 533 217 766 BASTIA\n38 ÉCHIROLLES/COMBOIRE  04 76 33 31 38 RCS 493 150 239 GRENOBLE\nVIENNE  04 74 31 97 05 RCS 347 831 851 VIENNE\n42 ANDRÉZIEUX-BOUTHÉON  04 77 02 10 21 RCS 339 377 467 SAINT-ÉTIENNE\n63 VOLVIC “Espace Mozac”, Direction Volvic  04 73 63 23 70 RCS 332 201 821 RIOM\n84 BOLLÈNE  04 90 51 36 00 RCS 391 219 987 CARPENTRAS\n(1) Pas d’offre promotionnelle Textile. (2) Pas d’offre promotionnelle Bazar. (3) Pas d’offre promotionnelle Multimédia. (4) Pas d’offres promotionnelles Fleurs et Plantes. (5) Pas d’offre promotionnelle sur le pétrole Clam. (6) Pas d’offre promotionnelle Gros électroménager.\n(7) Pas d’offres promotionnelles Boulangerie/Pâtisserie. (8) Pas d’offre promotionnelle Téléphonie. (9) Pas d’offre promotionnelle Culturel. (10) Pas d’offre promotionnelle Jardin. (11) Pas d’offres promotionnelles Meubles. (12) Pas d’offres promotionnelles Cycles.\n(13) Pas d’offres promotionnelles Chaussures. (14) Pas d’offres promotionnelles Poissonnerie. (15) Pas d’offre promotionnelle outillage de jardin motorisé. (16) Ne dispose pas de terminal de cuisson certifié bio. (17) Pas d’offre promotionnelle Puériculture.\n(18) Pas d’offre promotionnelle Gaz. (19) Pas d’offre promotionnelle Petit électroménager. (20) Pas d’offre promotionnelle Plantes de jardin et d’extérieur. (21) Pas d’offres non alimentaires. (22) Pas de rayons traditionnels.\n(23) Bourg-en-Bresse : Magasin ne détenant pas : meubles, vélos, produits multimédias et culturel, gros électroménager et l’ensemble des produits petits électroménagers.\n(24) Ferney-Voltaire : Magasin ne détenant pas l’ensemble des articles textiles, chaussures, sous-vêtements, chaussants, accessoires de mode, linge de maison et d’office.\n*Offres promotionnelles valables du 25/11 au 05/12/2026.\n\n16 RIVIÈRES/LA ROCHEFOUCAULD Hypermarché et Brico E.Leclerc, Route de Limoges\n 05 45 63 06 82 RCS 388 081 986 ANGOULÊME\n19 USSEL(1) Hypermarché E.Leclerc, Route de Ponty et Brico E.Leclerc, Zone commerciale Maison Rouge\n 05 55 46 17 90 RCS 322 304 296 BRIVE\n79 NIORT Espace Mendès-France  05 49 17 80 00 RCS 331 302 562 NIORT\n86 POITIERS Espace Culturel, Parapharmacie, Optique, Manège à Bijoux, Drive, L’Auto, Location, Voyages\n 05 49 42 20 00 RCS 327 280 319 POITIERS\n87 SAINT-JUNIEN(1)  05 55 02 00 20 RCS 413 891 011 LIMOGES\n(1) Ne dispose pas de terminal de cuisson certifié bio.\n\n14 BAYEUX  02 31 92 36 04 RCS 320 863 186 CAEN\nLISIEUX  02 31 48 51 51 RCS 950 033 621 LISIEUX\n27 LE NEUBOURG(1)*  02 32 35 09 53 RCS 348 568 072 ÉVREUX\nLOUVIERS/INCARVILLE*  02 32 25 19 90 RCS 330 053 737 ÉVREUX\n61 L’AIGLE*  02 33 24 44 44 RCS 423 734 367 ALENÇON\nLA FERTÉ MACÉ  02 33 37 51 00 RCS 344 681 473 ALENÇON\n76 FÉCAMP/ST LÉONARD*  02 35 10 98 50 RCS 514 248 426 LE HAVRE\nGONFREVILLE L’ORCHER  02 35 13 45 00 RCS 321 377 079 LE HAVRE\nYVETOT  02 35 95 97 35 RCS 379 767 379 YVETOT\n(1) Ne participe pas aux offres appareils photos numériques, DVD, Blu-ray et audio (sauf vinyles).\n*Ne dispose pas de terminal de cuisson certifié bio.\n\n21 MARSANNAY LA CÔTE(3)(5)  03 80 58 71 00 RCS 319 764 148 DIJON - 25 MONTBÉLIARD*  03 81 99 58 58 RCS 349 213 983 BELFORT\n39 DOLE*(3)(22)  03 84 79 74 00 RCS 851 388 140 DOLE - 57 CREUTZWALD*  03 87 29 23 33 RCS 493 767 198 METZ\nFREYMING MERLEBACH*  03 87 29 77 90 RCS 831 677 661 SARREGUEMINES - SARREBOURG  03 87 03 13 52 RCS 324 730 761 METZ\n67 GEISPOLSHEIM Centre Commercial Porte Sud  03 88 55 34 00 RCS 800 252 389 STRASBOURG - MARMOUTIER  03 88 71 64 00 RCS 800 261 323 SAVERNE\n68 WINTZENHEIM-LOGELBACH*  03 89 30 29 29 RCS 800 249 559 COLMAR\n70 LURE* Centre Commercial des Cloyes  03 84 62 88 22 RCS 389 284 662 VESOUL - PUSEY*  03 84 97 30 30 RCS 324 418 904 VESOUL\n88 GOLBEY*  03 29 31 40 00 RCS 380 824 243 ÉPINAL - 90 BELFORT Avenue du Général De Gaulle  03 84 90 36 50 RCS 324 106 764 BELFORT\n*Ne dispose pas de terminal de cuisson certifié bio. (3) Ne participe pas à l’offre textile. (5) Ne participe pas à l’offre bricolage. (22) Ne participe pas à l’offre chaussant.\n\n59 BAILLEUL*  03 28 42 63 63 RCS 403 521 909 HAZEBROUCK - BELLAING* entre Denain et Valenciennes  03 27 21 96 96 RCS 350 166 120 VALENCIENNES\nST AMAND LES EAUX  03 27 21 67 30 RCS 387 580 541 VALENCIENNES - VALENCIENNES(1)*  03 27 28 47 30 RCS 509 102 877 VALENCIENNES\n62 ETAPLES SUR MER / LE TOUQUET(2)*  03 21 94 20 14 RCS 804 911 592 BOULOGNE SUR MER\nNOEUX-LES-MINES(3)*  03 21 61 06 00 RCS 323 859 249 ARRAS - OUTREAU(4)*  03 21 10 28 28 RCS 400 149 092 BOULOGNE SUR MER\n76 EU-ETALONDES(5)*  02 35 50 06 82 RCS 398 366 047 DIEPPE\n(1) Ne participe pas aux offres vélo, textile, puériculture, culturelles, multimédia, téléphonie, jardin, meubles, gros et moyen électroménager, plein air, brico, auto, arts ménagers et déco.\n(2) Ne participe pas aux offres CD-DVD-Vinyles et jeux vidéos. (3) Ne participe pas à l’offre téléphonie mobile. (4) Ne participe pas à l’offre vignettage. (5) Ne participe pas aux offres textile et chaussures.\n*Ne dispose pas de terminal de cuisson certifié bio.\n\n02 CHÂTEAU THIERRY(1)(2)  03 23 84 28 72 RCS 716 980 297 SOISSONS\n10 SAINT PARRES AUX TERTRES Centre Commercial E.Leclerc  03 25 72 16 16 RCS 452 013 667 TROYES\n51 CHAMPFLEURY(3)  03 26 36 07 07 RCS 332 691 278 REIMS - FAGNIÈRES(1)  03 26 69 35 35 RCS 306 216 482 CHÂLONS EN CHAMPAGNE\nSAINT BRICE COURCELLES(1)  03 26 86 98 00 RCS 352 711 147 REIMS - VITRY LE FRANÇOIS(1)  03 26 74 27 27 RCS 442 365 375 CHÂLONS EN CHAMPAGNE\n54 FROUARD Autoroute A31 sortie 22  03 83 49 45 45 www.e-leclerc.com/frouard RCS 490 570 330 NANCY\n57 FAMECK A30  03 82 82 20 50 RCS 485 277 289 THIONVILLE - HAUCONCOURT A31 Sortie Maizières les Metz  03 87 80 53 33 RCS 484 058 664 METZ\nMARLY METZ METROPOLE(1)(4) 1, La Belle Fontaine  03 87 62 80 00 RCS 326 233 574 METZ - THIONVILLE Linkling III  03 82 59 50 00 RCS 302 572 227 THIONVILLE\n77 COULOMMIERS ZI Boulevard de la Marne  01 64 03 62 12 RCS 325 437 622 MEAUX - PROVINS Z.I. de la Voulzie  01 60 67 61 62 RCS 451 156 244 PROVINS\nVARENNES SUR SEINE(1) Espace Commercial E.Leclerc “Le Bréau” - Route du Bréau  01 64 70 55 10 RCS 498 417 005 MELUN\n89 SENS(1)  03 86 64 40 00 RCS 331 260 927 SENS\nMagasins agréés pour les activités de distribution de produits phytopharmaceutiques à des utilisateurs non professionnels, par le Ministère en charge de l’agriculture.\n(1) Ne dispose pas de terminal de cuisson certifié bio. (2) Le textile (confection et chaussures), le gros électroménager, l’image, le son, l’informatique et la téléphonie ne sont plus proposés dans le centre E.Leclerc de Château Thierry (02).\n(3) Les meubles, le mobilier de jardin et les vélos adultes ne sont plus disponibles dans le centre E.Leclerc de Champfleury (51). (4) Les articles fleurs et plantes ne sont pas disponibles dans le centre E.Leclerc de Marly Metz Métropole (57).\n\n60 CHAMBLY*  01 30 28 93 00 RCS 318 978 103 COMPIÈGNE\nPONT - SAINTE - MAXENCE* Centre Commercial VAL D’HALATTE (ouvert le dimanche de 9h à 12h30)  03 44 72 27 77 RCS 344 781 919 COMPIÈGNE\n77 VILLEPARISIS (ouvert le dimanche de 9h à 13h)  01 64 27 07 64 RCS 746 950 559 MEAUX\n78 BOIS D’ARCY  01 30 14 41 41 RCS 514 930 320 VERSAILLES\n91 VIRY - CHATILLON(1)*  01 69 12 51 51 RCS 407 500 974 ÉVRY\n92 RUEIL - MALMAISON(2)  01 47 10 04 50 RCS 353 649 577 NANTERRE\n93 CLICHY - SOUS - BOIS/LIVRY - GARGAN* (ouvert tous les dimanches de 9h à 12h45)  01 43 01 50 00 RCS 328 762 570 BOBIGNY\nLE BLANC - MESNIL* Centre Commercial PLEIN AIR - 192 Avenue Charles Floquet (ouvert le dimanche matin)  01 49 39 57 30 RCS 501 219 323 BOBIGNY\n94 BONNEUIL SUR MARNE(3), 1 et 3 avenue du Bicentenaire  01 56 71 70 00 RCS 521 165 654 CRÉTEIL\n(1) Ne participe pas aux offres meubles, CD/DVD.\n(2) Ne participe pas aux offres textile, bricolage, meubles, tondeuse, gros outillage, abris de jardin, chaussures et fitness.\n(3) Ne participe pas aux offres CD, DVD, textile et chaussures.\n*Ne dispose pas de terminal de cuisson certifié bio.\n\n29 FOUESNANT/PLEUVEN  02 98 56 05 67 RCS 433 276 722 - GOUESNOU*  02 98 41 20 20 RCS 802 611 095\nLANDERNEAU  02 98 21 47 11 RCS 442 439 873 - LANDIVISIAU* (Sauf Textile et Chaussures)  02 98 68 16 49 RCS 306 664 350\nMORLAIX (Sauf Bazar)  02 98 88 03 14 RCS 338 852 262 - QUIMPER*  02 98 98 50 50 RCS 339 838 559\n35 ST-GRÉGOIRE RENNES-NORD(P)*  02 99 84 86 86 RCS 320 292 204 RENNES\n44 ANCENIS ST GÉRÉON(P)  02 40 96 12 44 RCS 328 400 023 NANTES - BLAIN(P)  02 40 51 74 03 RCS 751 323 494 SAINT-NAZAIRE\nGUÉRANDE Zac Villejames  02 40 62 48 48 RCS 329 764 302 SAINT-NAZAIRE - HERBIGNAC(P)  02 51 76 99 99 RCS 484 938 691 SAINT-NAZAIRE\nNANTES PARIDIS(P)* Route de Paris  02 40 18 65 65 RCS 871 800 769 NANTES - ST NICOLAS DE REDON  02 99 71 38 22 RCS 316 514 546 SAINT-NAZAIRE\nST-HERBLAIN ATLANTIS(2)(P)  02 40 92 09 10 RCS 869 800 508 NANTES - 49 SAUMUR  02 41 83 54 54 RCS 882 146 509 SAUMUR\nSEGRÉ  02 41 92 25 54 RCS 070 201 132 ANGERS - 56 QUÉVEN* (Sauf Gros électroménager, Textile et Chaussures)  02 97 80 13 13 RCS 344 309 703\nVANNES(P) Parc-Lann  02 97 46 60 40 RCS 438 911 927 VANNES - 85 CHALLANS*  02 51 49 79 80 RCS 385 254 008 LA ROCHE-SUR-YON\n(P) Parking couvert. *Ne dispose pas de terminal de cuisson certifié bio\n\nRCS 319 863 825 BERGERAC - RCS 389 881 343 BERGERAC - RCS 319 471 959 LIBOURNE - RCS 515 369 783 BORDEAUX - RCS 314 197 575 BORDEAUX\nRCS 332 235 886 LIBOURNE - RCS 394 338 131 LIBOURNE - RCS 470 202 995 BORDEAUX - RCS 424 342 475 BORDEAUX\n24 BERGERAC(1)* Route de Périgueux  05 53 63 59 59\nBERGERAC* Route de Bordeaux  05 53 63 68 68\n33 COUTRAS Ouvert du Lundi au Samedi de 8h30 à 20h - Ouvert tous les Dimanches matin de 8h45 à 12h15  05 57 56 02 56\nLE NOUVEL ESPACE - Ouvert du Lundi au Samedi de 9h à 12h et de 14h à 19h  05 57 49 02 24 Drive - Ouvert du Lundi au Samedi de 8h30 à 20h  05 57 56 02 55\nLA TESTE* Ouvert du Lundi au Jeudi de 9h à 20h - Vendredi et Samedi de 9h à 20h30  05 57 52 10 10\nLESPARRE* RD 1215 C.C. Terre Rouge - ZAC de Belloc - Horaires disponibles sur www.e-leclerc.com  05 56 73 25 00\nPINEUILH C.C. Grand Pineuilh - 80 Av. de la Résistance - Ouvert du Lundi au Samedi de 8h30 à 20h et le Dimanche matin de 9h à 12h30  05 57 48 68 68\nSAINT MAGNE DE CASTILLON* Ouvert le Dimanche matin de 9h à 12h30  Hyper 05 57 56 42 42  Brico 05 57 56 42 40  Drive 05 57 56 42 38\nSAINT MÉDARD EN JALLES 34 Av. Descartes, Sortie rocade 8 ou 9  05 56 70 80 80\nSAINTE EULALIE* A10, Sortie 43  05 56 77 35 35\n(1) Hors produits rayons textile et bazar.\n*Ne dispose pas de terminal de cuisson certifié bio.\n\n28 CHARTRES/BARJOUVILLE*  02 37 91 59 70 RCS 326 554 607 CHARTRES\nCHATEAUDUN/ST - DENIS LES PONTS  02 37 45 39 23 RCS 312 397 029 CHARTRES\n35 RENNES CLEUNAY  02 23 40 23 23 RCS 305 008 476 RENNES - 37 CHINON  02 47 93 59 30 RCS 319 531 034 TOURS\nTOURS NORD  02 47 51 68 09 RCS 402 379 093 TOURS - 41 BLOIS(1)  02 54 74 64 33 RCS 385 125 125 BLOIS\n45 AMILLY/MONTARGIS  02 38 95 05 15 RCS 330 066 531 MONTARGIS - CHÉCY(2)*  02 38 46 55 50 RCS 316 779 693 ORLÉANS\nFLEURY - LES - AUBRAIS  02 38 61 43 69 RCS 399 766 831 ORLÉANS\net/ou FLEURY - LES - AUBRAIS* JARDI BRICO ANIMALERIE  02 38 84 66 20 RCS 428 889 422 ORLÉANS\nOLIVET/LA SOURCE  02 38 41 79 79 RCS 325 184 596 ORLÉANS\n61 ALENÇON*, Rte du Mans  02 33 81 41 00 RCS 312 068 307 MAMERS\n72 ALLONNES  02 43 39 40 41 RCS 791 230 725 LE MANS - LE MANS  02 43 74 60 00 RCS 577 050 578 LE MANS\n(1) Ne participe pas à l’offre chaussures. (2) Ne participe pas aux offres textile et chaussures.\n*Ne dispose pas de terminal de cuisson certifié bio.\n\n12 ONET - LE - CHÂTEAU Pôle commercial Comtal Sud, L’Estréniol Hypermarché  05 65 74 59 00 et Espace Culturel  05 65 76 58 58 RCS 325 930 139 RODEZ\n40 AIRE SUR L’ADOUR*  05 58 51 36 70 RCS B348 935 941 MONT DE MARSAN - DAX-ST-PIERRE(2) Ouvert tous les dimanches de 9h à 12h30  05 58 56 68 00 RCS B353 548 456 DAX\nST-PIERRE-DU-MONT  05 58 05 54 54 RCS B322 376 161 MONT DE MARSAN - ST-PAUL-LES-DAX(3)  05 58 56 55 55 RCS B987 020 336 DAX\n47 CASTELJALOUX(4)  05 53 93 94 41 RCS B320 880 446 AGEN - 64 PAU TEMPO(7)  05 59 80 80 80 RCS B342 802 196 PAU\n65 LOURDES(5) Ouvert le dimanche de 8h30 à 12h30  05 62 42 77 77 RCS B421 237 454 TARBES - MÉRIDIEN IBOS/TARBES(6)  05 62 90 62 62 RCS B592 780 043 TARBES\nORLEIX(5)  05 62 53 30 30 RCS B332 454 883 TARBES - 81 GAILLAC Route de Toulouse  05 63 57 30 00 RCS 318 828 092 ALBI\n82 MONTAUBAN Aussonne(1)  05 63 66 03 00 RCS 344 392 063 MONTAUBAN - MONTAUBAN Sapiac  05 63 63 62 66 RCS 319 822 953 MONTAUBAN\n(1) Les offres du rayon gros électroménager ne sont pas disponibles dans ce magasin.\n(2) Ne participe pas aux offres Produits Techniques, Gros électroménager, Gros végétaux, Ameublement, Cycles, Puériculture, Mode et Chaussures enfants. (3) Ne participe pas aux offres Mobilier d’intérieur et Gros électroménager.\n(4) Ne participe pas aux offres fleurs, plantes, CD et DVD. (5) Ne participe pas aux offres Produits Techniques, Culturels et Textile. (6) Ne participe pas aux offres mobilier d’intérieur, produits de musculation, natation et sports collectifs.\n(7) Ne participe pas à l’offre textile junior.\n*Ne dispose pas de terminal de cuisson certifié bio.\n\n\n\n\n\n\n01 BOURG-EN-BRESSE(23)  04 74 22 54 41 RCS 326 684 917 BOURG-EN-BRESSE\nFERNEY-VOLTAIRE(24)  04 50 42 80 00 RCS 440 676 989 BOURG-EN-BRESSE\n06 LA COLLE SUR LOUP(1)(3)(6)(8)(11)(12)(13)(15)(16)  04 92 02 50 50 RCS 393 270 442 ANTIBES\nLE CANNET-ROCHEVILLE(1)(2)(3)(4)(5)(6)(7)(8)(9)(10)(11)(12)(13)(14)(15)(17)(18)  04 92 18 77 67 RCS 519 398 119 CANNES\n13 ARLES(1)(17)  04 90 99 09 00 RCS 497 630 459 TARASCON\n20 GRAND BASTIA*(16)  04 95 30 14 50 RCS 344 125 984 BASTIA\nOLETTA*(1)(3)(5)(6)(8)(9)(10)(11)(12)(13)(15)(16)(17)  04 95 55 55 25 RCS 533 217 766 BASTIA\n38 ÉCHIROLLES/COMBOIRE  04 76 33 31 38 RCS 493 150 239 GRENOBLE\nVIENNE  04 74 31 97 05 RCS 347 831 851 VIENNE\n42 ANDRÉZIEUX-BOUTHÉON  04 77 02 10 21 RCS 339 377 467 SAINT-ÉTIENNE\n63 VOLVIC “Espace Mozac”, Direction Volvic  04 73 63 23 70 RCS 332 201 821 RIOM\n84 BOLLÈNE  04 90 51 36 00 RCS 391 219 987 CARPENTRAS\n(1) Pas d’offre promotionnelle Textile. (2) Pas d’offre promotionnelle Bazar. (3) Pas d’offre promotionnelle Multimédia. (4) Pas d’offres promotionnelles Fleurs et Plantes. (5) Pas d’offre promotionnelle sur le pétrole Clam. (6) Pas d’offre promotionnelle Gros électroménager.\n(7) Pas d’offres promotionnelles Boulangerie/Pâtisserie. (8) Pas d’offre promotionnelle Téléphonie. (9) Pas d’offre promotionnelle Culturel. (10) Pas d’offre promotionnelle Jardin. (11) Pas d’offres promotionnelles Meubles. (12) Pas d’offres promotionnelles Cycles.\n(13) Pas d’offres promotionnelles Chaussures. (14) Pas d’offres promotionnelles Poissonnerie. (15) Pas d’offre promotionnelle outillage de jardin motorisé. (16) Ne dispose pas de terminal de cuisson certifié bio. (17) Pas d’offre promotionnelle Puériculture.\n(18) Pas d’offre promotionnelle Gaz. (19) Pas d’offre promotionnelle Petit électroménager. (20) Pas d’offre promotionnelle Plantes de jardin et d’extérieur. (21) Pas d’offres non alimentaires. (22) Pas de rayons traditionnels.\n(23) Bourg-en-Bresse : Magasin ne détenant pas : meubles, vélos, produits multimédias et culturel, gros électroménager et l’ensemble des produits petits électroménagers.\n(24) Ferney-Voltaire : Magasin ne détenant pas l’ensemble des articles textiles, chaussures, sous-vêtements, chaussants, accessoires de mode, linge de maison et d’office.\n*Offres promotionnelles valables du 25/11 au 05/12/2026.\n\n16 RIVIÈRES/LA ROCHEFOUCAULD Hypermarché et Brico E.Leclerc, Route de Limoges\n 05 45 63 06 82 RCS 388 081 986 ANGOULÊME\n19 USSEL(1) Hypermarché E.Leclerc, Route de Ponty et Brico E.Leclerc, Zone commerciale Maison Rouge\n 05 55 46 17 90 RCS 322 304 296 BRIVE\n79 NIORT Espace Mendès-France  05 49 17 80 00 RCS 331 302 562 NIORT\n86 POITIERS Espace Culturel, Parapharmacie, Optique, Manège à Bijoux, Drive, L’Auto, Location, Voyages\n 05 49 42 20 00 RCS 327 280 319 POITIERS\n87 SAINT-JUNIEN(1)  05 55 02 00 20 RCS 413 891 011 LIMOGES\n(1) Ne dispose pas de terminal de cuisson certifié bio.\n\n14 BAYEUX  02 31 92 36 04 RCS 320 863 186 CAEN\nLISIEUX  02 31 48 51 51 RCS 950 033 621 LISIEUX\n27 LE NEUBOURG(1)*  02 32 35 09 53 RCS 348 568 072 ÉVREUX\nLOUVIERS/INCARVILLE*  02 32 25 19 90 RCS 330 053 737 ÉVREUX\n61 L’AIGLE*  02 33 24 44 44 RCS 423 734 367 ALENÇON\nLA FERTÉ MACÉ  02 33 37 51 00 RCS 344 681 473 ALENÇON\n76 FÉCAMP/ST LÉONARD*  02 35 10 98 50 RCS 514 248 426 LE HAVRE\nGONFREVILLE L’ORCHER  02 35 13 45 00 RCS 321 377 079 LE HAVRE\nYVETOT  02 35 95 97 35 RCS 379 767 379 YVETOT\n(1) Ne participe pas aux offres appareils photos numériques, DVD, Blu-ray et audio (sauf vinyles).\n*Ne dispose pas de terminal de cuisson certifié bio.\n\n21 MARSANNAY LA CÔTE(3)(5)  03 80 58 71 00 RCS 319 764 148 DIJON - 25 MONTBÉLIARD*  03 81 99 58 58 RCS 349 213 983 BELFORT\n39 DOLE*(3)(22)  03 84 79 74 00 RCS 851 388 140 DOLE - 57 CREUTZWALD*  03 87 29 23 33 RCS 493 767 198 METZ\nFREYMING MERLEBACH*  03 87 29 77 90 RCS 831 677 661 SARREGUEMINES - SARREBOURG  03 87 03 13 52 RCS 324 730 761 METZ\n67 GEISPOLSHEIM Centre Commercial Porte Sud  03 88 55 34 00 RCS 800 252 389 STRASBOURG - MARMOUTIER  03 88 71 64 00 RCS 800 261 323 SAVERNE\n68 WINTZENHEIM-LOGELBACH*  03 89 30 29 29 RCS 800 249 559 COLMAR\n70 LURE* Centre Commercial des Cloyes  03 84 62 88 22 RCS 389 284 662 VESOUL - PUSEY*  03 84 97 30 30 RCS 324 418 904 VESOUL\n88 GOLBEY*  03 29 31 40 00 RCS 380 824 243 ÉPINAL - 90 BELFORT Avenue du Général De Gaulle  03 84 90 36 50 RCS 324 106 764 BELFORT\n*Ne dispose pas de terminal de cuisson certifié bio. (3) Ne participe pas à l’offre textile. (5) Ne participe pas à l’offre bricolage. (22) Ne participe pas à l’offre chaussant.\n\n59 BAILLEUL*  03 28 42 63 63 RCS 403 521 909 HAZEBROUCK - BELLAING* entre Denain et Valenciennes  03 27 21 96 96 RCS 350 166 120 VALENCIENNES\nST AMAND LES EAUX  03 27 21 67 30 RCS 387 580 541 VALENCIENNES - VALENCIENNES(1)*  03 27 28 47 30 RCS 509 102 877 VALENCIENNES\n62 ETAPLES SUR MER / LE TOUQUET(2)*  03 21 94 20 14 RCS 804 911 592 BOULOGNE SUR MER\nNOEUX-LES-MINES(3)*  03 21 61 06 00 RCS 323 859 249 ARRAS - OUTREAU(4)*  03 21 10 28 28 RCS 400 149 092 BOULOGNE SUR MER\n76 EU-ETALONDES(5)*  02 35 50 06 82 RCS 398 366 047 DIEPPE\n(1) Ne participe pas aux offres vélo, textile, puériculture, culturelles, multimédia, téléphonie, jardin, meubles, gros et moyen électroménager, plein air, brico, auto, arts ménagers et déco.\n(2) Ne participe pas aux offres CD-DVD-Vinyles et jeux vidéos. (3) Ne participe pas à l’offre téléphonie mobile. (4) Ne participe pas à l’offre vignettage. (5) Ne participe pas aux offres textile et chaussures.\n*Ne dispose pas de terminal de cuisson certifié bio.\n\n02 CHÂTEAU THIERRY(1)(2)  03 23 84 28 72 RCS 716 980 297 SOISSONS\n10 SAINT PARRES AUX TERTRES Centre Commercial E.Leclerc  03 25 72 16 16 RCS 452 013 667 TROYES\n51 CHAMPFLEURY(3)  03 26 36 07 07 RCS 332 691 278 REIMS - FAGNIÈRES(1)  03 26 69 35 35 RCS 306 216 482 CHÂLONS EN CHAMPAGNE\nSAINT BRICE COURCELLES(1)  03 26 86 98 00 RCS 352 711 147 REIMS - VITRY LE FRANÇOIS(1)  03 26 74 27 27 RCS 442 365 375 CHÂLONS EN CHAMPAGNE\n54 FROUARD Autoroute A31 sortie 22  03 83 49 45 45 www.e-leclerc.com/frouard RCS 490 570 330 NANCY\n57 FAMECK A30  03 82 82 20 50 RCS 485 277 289 THIONVILLE - HAUCONCOURT A31 Sortie Maizières les Metz  03 87 80 53 33 RCS 484 058 664 METZ\nMARLY METZ METROPOLE(1)(4) 1, La Belle Fontaine  03 87 62 80 00 RCS 326 233 574 METZ - THIONVILLE Linkling III  03 82 59 50 00 RCS 302 572 227 THIONVILLE\n77 COULOMMIERS ZI Boulevard de la Marne  01 64 03 62 12 RCS 325 437 622 MEAUX - PROVINS Z.I. de la Voulzie  01 60 67 61 62 RCS 451 156 244 PROVINS\nVARENNES SUR SEINE(1) Espace Commercial E.Leclerc “Le Bréau” - Route du Bréau  01 64 70 55 10 RCS 498 417 005 MELUN\n89 SENS(1)  03 86 64 40 00 RCS 331 260 927 SENS\nMagasins agréés pour les activités de distribution de produits phytopharmaceutiques à des utilisateurs non professionnels, par le Ministère en charge de l’agriculture.\n(1) Ne dispose pas de terminal de cuisson certifié bio. (2) Le textile (confection et chaussures), le gros électroménager, l’image, le son, l’informatique et la téléphonie ne sont plus proposés dans le centre E.Leclerc de Château Thierry (02).\n(3) Les meubles, le mobilier de jardin et les vélos adultes ne sont plus disponibles dans le centre E.Leclerc de Champfleury (51). (4) Les articles fleurs et plantes ne sont pas disponibles dans le centre E.Leclerc de Marly Metz Métropole (57).\n\n60 CHAMBLY*  01 30 28 93 00 RCS 318 978 103 COMPIÈGNE\nPONT - SAINTE - MAXENCE* Centre Commercial VAL D’HALATTE (ouvert le dimanche de 9h à 12h30)  03 44 72 27 77 RCS 344 781 919 COMPIÈGNE\n77 VILLEPARISIS (ouvert le dimanche de 9h à 13h)  01 64 27 07 64 RCS 746 950 559 MEAUX\n78 BOIS D’ARCY  01 30 14 41 41 RCS 514 930 320 VERSAILLES\n91 VIRY - CHATILLON(1)*  01 69 12 51 51 RCS 407 500 974 ÉVRY\n92 RUEIL - MALMAISON(2)  01 47 10 04 50 RCS 353 649 577 NANTERRE\n93 CLICHY - SOUS - BOIS/LIVRY - GARGAN* (ouvert tous les dimanches de 9h à 12h45)  01 43 01 50 00 RCS 328 762 570 BOBIGNY\nLE BLANC - MESNIL* Centre Commercial PLEIN AIR - 192 Avenue Charles Floquet (ouvert le dimanche matin)  01 49 39 57 30 RCS 501 219 323 BOBIGNY\n94 BONNEUIL SUR MARNE(3), 1 et 3 avenue du Bicentenaire  01 56 71 70 00 RCS 521 165 654 CRÉTEIL\n(1) Ne participe pas aux offres meubles, CD/DVD.\n(2) Ne participe pas aux offres textile, bricolage, meubles, tondeuse, gros outillage, abris de jardin, chaussures et fitness.\n(3) Ne participe pas aux offres CD, DVD, textile et chaussures.\n*Ne dispose pas de terminal de cuisson certifié bio.\n\n29 FOUESNANT/PLEUVEN  02 98 56 05 67 RCS 433 276 722 - GOUESNOU*  02 98 41 20 20 RCS 802 611 095\nLANDERNEAU  02 98 21 47 11 RCS 442 439 873 - LANDIVISIAU* (Sauf Textile et Chaussures)  02 98 68 16 49 RCS 306 664 350\nMORLAIX (Sauf Bazar)  02 98 88 03 14 RCS 338 852 262 - QUIMPER*  02 98 98 50 50 RCS 339 838 559\n35 ST-GRÉGOIRE RENNES-NORD(P)*  02 99 84 86 86 RCS 320 292 204 RENNES\n44 ANCENIS ST GÉRÉON(P)  02 40 96 12 44 RCS 328 400 023 NANTES - BLAIN(P)  02 40 51 74 03 RCS 751 323 494 SAINT-NAZAIRE\nGUÉRANDE Zac Villejames  02 40 62 48 48 RCS 329 764 302 SAINT-NAZAIRE - HERBIGNAC(P)  02 51 76 99 99 RCS 484 938 691 SAINT-NAZAIRE\nNANTES PARIDIS(P)* Route de Paris  02 40 18 65 65 RCS 871 800 769 NANTES - ST NICOLAS DE REDON  02 99 71 38 22 RCS 316 514 546 SAINT-NAZAIRE\nST-HERBLAIN ATLANTIS(2)(P)  02 40 92 09 10 RCS 869 800 508 NANTES - 49 SAUMUR  02 41 83 54 54 RCS 882 146 509 SAUMUR\nSEGRÉ  02 41 92 25 54 RCS 070 201 132 ANGERS - 56 QUÉVEN* (Sauf Gros électroménager, Textile et Chaussures)  02 97 80 13 13 RCS 344 309 703\nVANNES(P) Parc-Lann  02 97 46 60 40 RCS 438 911 927 VANNES - 85 CHALLANS*  02 51 49 79 80 RCS 385 254 008 LA ROCHE-SUR-YON\n(P) Parking couvert. *Ne dispose pas de terminal de cuisson certifié bio\n\nRCS 319 863 825 BERGERAC - RCS 389 881 343 BERGERAC - RCS 319 471 959 LIBOURNE - RCS 515 369 783 BORDEAUX - RCS 314 197 575 BORDEAUX\nRCS 332 235 886 LIBOURNE - RCS 394 338 131 LIBOURNE - RCS 470 202 995 BORDEAUX - RCS 424 342 475 BORDEAUX\n24 BERGERAC(1)* Route de Périgueux  05 53 63 59 59\nBERGERAC* Route de Bordeaux  05 53 63 68 68\n33 COUTRAS Ouvert du Lundi au Samedi de 8h30 à 20h - Ouvert tous les Dimanches matin de 8h45 à 12h15  05 57 56 02 56\nLE NOUVEL ESPACE - Ouvert du Lundi au Samedi de 9h à 12h et de 14h à 19h  05 57 49 02 24 Drive - Ouvert du Lundi au Samedi de 8h30 à 20h  05 57 56 02 55\nLA TESTE* Ouvert du Lundi au Jeudi de 9h à 20h - Vendredi et Samedi de 9h à 20h30  05 57 52 10 10\nLESPARRE* RD 1215 C.C. Terre Rouge - ZAC de Belloc - Horaires disponibles sur www.e-leclerc.com  05 56 73 25 00\nPINEUILH C.C. Grand Pineuilh - 80 Av. de la Résistance - Ouvert du Lundi au Samedi de 8h30 à 20h et le Dimanche matin de 9h à 12h30  05 57 48 68 68\nSAINT MAGNE DE CASTILLON* Ouvert le Dimanche matin de 9h à 12h30  Hyper 05 57 56 42 42  Brico 05 57 56 42 40  Drive 05 57 56 42 38\nSAINT MÉDARD EN JALLES 34 Av. Descartes, Sortie rocade 8 ou 9  05 56 70 80 80\nSAINTE EULALIE* A10, Sortie 43  05 56 77 35 35\n(1) Hors produits rayons textile et bazar.\n*Ne dispose pas de terminal de cuisson certifié bio.\n\n28 CHARTRES/BARJOUVILLE*  02 37 91 59 70 RCS 326 554 607 CHARTRES\nCHATEAUDUN/ST - DENIS LES PONTS  02 37 45 39 23 RCS 312 397 029 CHARTRES\n35 RENNES CLEUNAY  02 23 40 23 23 RCS 305 008 476 RENNES - 37 CHINON  02 47 93 59 30 RCS 319 531 034 TOURS\nTOURS NORD  02 47 51 68 09 RCS 402 379 093 TOURS - 41 BLOIS(1)  02 54 74 64 33 RCS 385 125 125 BLOIS\n45 AMILLY/MONTARGIS  02 38 95 05 15 RCS 330 066 531 MONTARGIS - CHÉCY(2)*  02 38 46 55 50 RCS 316 779 693 ORLÉANS\nFLEURY - LES - AUBRAIS  02 38 61 43 69 RCS 399 766 831 ORLÉANS\net/ou FLEURY - LES - AUBRAIS* JARDI BRICO ANIMALERIE  02 38 84 66 20 RCS 428 889 422 ORLÉANS\nOLIVET/LA SOURCE  02 38 41 79 79 RCS 325 184 596 ORLÉANS\n61 ALENÇON*, Rte du Mans  02 33 81 41 00 RCS 312 068 307 MAMERS\n72 ALLONNES  02 43 39 40 41 RCS 791 230 725 LE MANS - LE MANS  02 43 74 60 00 RCS 577 050 578 LE MANS\n(1) Ne participe pas à l’offre chaussures. (2) Ne participe pas aux offres textile et chaussures.\n*Ne dispose pas de terminal de cuisson certifié bio.\n\n12 ONET - LE - CHÂTEAU Pôle commercial Comtal Sud, L’Estréniol Hypermarché  05 65 74 59 00 et Espace Culturel  05 65 76 58 58 RCS 325 930 139 RODEZ\n40 AIRE SUR L’ADOUR*  05 58 51 36 70 RCS B348 935 941 MONT DE MARSAN - DAX-ST-PIERRE(2) Ouvert tous les dimanches de 9h à 12h30  05 58 56 68 00 RCS B353 548 456 DAX\nST-PIERRE-DU-MONT  05 58 05 54 54 RCS B322 376 161 MONT DE MARSAN - ST-PAUL-LES-DAX(3)  05 58 56 55 55 RCS B987 020 336 DAX\n47 CASTELJALOUX(4)  05 53 93 94 41 RCS B320 880 446 AGEN - 64 PAU TEMPO(7)  05 59 80 80 80 RCS B342 802 196 PAU\n65 LOURDES(5) Ouvert le dimanche de 8h30 à 12h30  05 62 42 77 77 RCS B421 237 454 TARBES - MÉRIDIEN IBOS/TARBES(6)  05 62 90 62 62 RCS B592 780 043 TARBES\nORLEIX(5)  05 62 53 30 30 RCS B332 454 883 TARBES - 81 GAILLAC Route de Toulouse  05 63 57 30 00 RCS 318 828 092 ALBI\n82 MONTAUBAN Aussonne(1)  05 63 66 03 00 RCS 344 392 063 MONTAUBAN - MONTAUBAN Sapiac  05 63 63 62 66 RCS 319 822 953 MONTAUBAN\n(1) Les offres du rayon gros électroménager ne sont pas disponibles dans ce magasin.\n(2) Ne participe pas aux offres Produits Techniques, Gros électroménager, Gros végétaux, Ameublement, Cycles, Puériculture, Mode et Chaussures enfants. (3) Ne participe pas aux offres Mobilier d’intérieur et Gros électroménager.\n(4) Ne participe pas aux offres fleurs, plantes, CD et DVD. (5) Ne participe pas aux offres Produits Techniques, Culturels et Textile. (6) Ne participe pas aux offres mobilier d’intérieur, produits de musculation, natation et sports collectifs.\n(7) Ne participe pas à l’offre textile junior.\n*Ne dispose pas de terminal de cuisson certifié bio.\n\n\n\n\n\n\n\n\n\n\n\n\n",
+  "is_paf": false,
+  "show_paf": true,
+  "catalogVisibilityMax": false,
+  "show_zone": false,
+  "documentUid": "5140e5c8b0f138436ba16b009eb9359f",
+  "background_url": "",
+  "trade_brands": [
+   {
+    "name": "CAPRICE DES DIEUX",
+    "logo_url": "https://leclerc.solidwind.io/v2/datafiles/52cf781a150227dc9098059cba2d87d5",
+    "ban_url": "https://leclerc.solidwind.io/v2/datafiles/c59379e0d2d8d9cb295f797eba921e47"
+   },
+   {
+    "name": "LICENCES DIVERSES",
+    "logo_url": "https://leclerc.solidwind.io/v2/datafiles/cd90c73ecd6bee10dab6956af77bf2bf",
+    "ban_url": "https://leclerc.solidwind.io/v2/datafiles/8be544be2cfdd242cf1c0a85d0fbbfb7"
+   }
+  ],
+  "errata": [
+   {
+    "product_uid": "41f88e9dbe931e25ee1fad0bdff20511",
+    "file_url": "https://leclerc.solidwind.io/v2/datafiles/de06f09bd72dde4aa9d375ba80d416c0"
+   },
+   {
+    "product_uid": "6118d0d421b0812e3dbfaeab2b954aba",
+    "file_url": "https://leclerc.solidwind.io/v2/datafiles/c8be2afb6af88109da1720f797de5f55"
+   },
+   {
+    "product_uid": "8373d330ff56b8dac20be149c8d30b11",
+    "file_url": "https://leclerc.solidwind.io/v2/datafiles/3d2af5807f47434eb46e5b071f764245"
+   },
+   {
+    "product_uid": "bf912255ebc2d29610fbbdf4d74ea063",
+    "file_url": "https://leclerc.solidwind.io/v2/datafiles/067e80522367c969ea132540de3bcfaa"
+   },
+   {
+    "product_uid": "a8adf0342059a1596586f7660bd713c1",
+    "file_url": "https://leclerc.solidwind.io/v2/datafiles/683edb7cc4b4d0f82cbc09828856b6e3"
+   }
+  ],
+  "activities": [
+   "101-1"
+  ],
+  "display_catalog": true,
+  "is_food": true,
+  "starting_date_from": false,
+  "theme": null,
+  "activity": {
+   "inactive": false,
+   "name": "GSA",
+   "sector_uids": [
+    "d65ec4d37a06c782280d23ab7ef40e5e",
+    "a2557ce063b0e76c52a5a295987dbef2",
+    "ca1f1695d4836e6706a900cb14c588dd",
+    "8f2f8c2f0dde135ac53cd715cbb18f62",
+    "8a9b9464acbc2ddcb49fab782ddafcdc",
+    "8bfe69ef1ad47a4b791797dfa64e109d",
+    "49e66f23c2a7765e226dc4abbb94a415",
+    "545722bd400b1bfb70bbd4baa387240c",
+    "c1e14e044d1c6006218e65eb2f414a00",
+    "69aaf3919084cac24459ae3e73b04f20",
+    "06e0bb95e6427d4fd95aa5c2a52eb0ff",
+    "cad1ec7becdc689b4bb24a542bf8f261",
+    "5614d6ff35206a567f02faf5b5d99d81",
+    "39382a58ec21db9eef544971416881ff",
+    "fa56b7f74d8898775788c1c3053a4338",
+    "a026ba20eb1dd65d180840e4f0538e0d",
+    "00640f1972ef381b95cedfa80f9cc8f9",
+    "17ea91f02a16049f712c24b57b1d6e04",
+    "6da448c27725553bf20647563e043d7b",
+    "edf1e184b01e2b70ff99269244d0d328",
+    "ab87fb18f7a5d159a4e8ebd21e21ea22",
+    "26fb76e93788149b2c00425e3b04dc20",
+    "2b09252d7a5c896f8ca1db4ec60c8bcb",
+    "9b0228e73ad0c0e23733bac9514c9b9e",
+    "1de1b910db0c9606fb9023b0884c0876",
+    "559fe3041303809ce92df7d2cf9ba032",
+    "fcd064b77aa55f39943f533864019b58",
+    "47daeea45d1f6243d518431996c809a4",
+    "7480935f528108284dc4722586d3b115",
+    "e5b335d4b002b6408cfc0beece1855fd",
+    "3af428501d3940788bd699c84ae3b8ee",
+    "2900fa65469f9a81cba74832530b912c",
+    "fb0b689ca13963f4d29fb3e0202b3222",
+    "26595236eaaf672f1726062ec25f8710",
+    "b429720a9efedff398e3d16f66c60820",
+    "8cd16a05f37c65f3d1fa693a78d4780d",
+    "76ce72c6589c41bbee400f44a017f2c1",
+    "f6aba016186bd5826300efe9364121b6",
+    "911d8e3a742ad1d92e0aa49a83e7507c",
+    "62de2ec16b2ab193f66f178385c7379c",
+    "35a244300f7b590c91254b8e244c352f",
+    "99d63d5c1a44c0de27c15e74749d181a",
+    "3aa4d1321527c2fdae48b3022441b95b",
+    "c999965212fbe38ae834792e24be28c2",
+    "316f2e70da266599640cfd161800f316",
+    "286e5e9b0b399ab7258cf87d191e8c6d",
+    "de6915b1025ae2dc7c31968cd56d46e9",
+    "a8aedbda60a67a89c8b733aeee1510e3",
+    "774384e5b624acf50f2ae89225c8023d",
+    "e378ffe345e2dc231349cc920c58f6a4",
+    "0c91a87bfc68a611a0d9f120443648aa",
+    "9eaea248221978e602a6de192fb94e89",
+    "fda98c2fc37b7395d3d48a3d044e51e0",
+    "f7fa020c251e293260a4861486620f91",
+    "010795782a344c4f045d2d184f6b033f",
+    "0235f510ee82c9c60ff95f2cf942c7e3",
+    "7c1bc7282f8285a9d35ab8c32012b473",
+    "8b9c0bbd01c4ca7c007c7033c39fc4c2",
+    "cb5f925b49c45da4d90b2c35ce12787a",
+    "c746fe86bfca7bbba75b18bffddadedd",
+    "04ff4a71196e9c177a0f7fc9b065044b",
+    "e08da6503934874c9f8a3d0537922e17",
+    "39ffe0b89fc75085bb7596ef8830c4ea",
+    "4f65dbba932b96adc4cb5049115fe476",
+    "56fd86fe2f92e0e261fa36bbff63c842",
+    "148357cfa474ccae6f745f3536267174",
+    "1e8016f23a98e6f03db8555ba58db3db",
+    "0295164f29cbe5528afc07d81693cc2a",
+    "49491df7b6894a790606532f3c0de092",
+    "78141709e1740f021bc4669ad191f9d5",
+    "6719e5a871118bd65144d49d32499b3c",
+    "eea7ddec91377f84c5517c6c9770b9bb",
+    "789b718ac70193411aa89f182092932a",
+    "7069b57282962cca538ee8bf0c9dae5e",
+    "ecec9596baa519e8f60ed21087f7c482",
+    "ef010a64301d38b00037d5880a173bdd",
+    "9bfd0e0fbc6fb869a01a3fa01d0d5fe0",
+    "882c749f0771f73f46b9b9d98f7e8d0c",
+    "bd3d81258fe4ec0da9d479ca976216f0",
+    "44c14ffb0e50669c6dd3a8012932dcef",
+    "c53cd661bc9b7915715746ea9b34fac7",
+    "fd64314972c1c26a4a4227941c68b745",
+    "fc65df8a261e37bb904ef03a10410732",
+    "a844458d2e0659a240d205c68e0ca291"
+   ],
+   "uid": "e1ce25038615908bc1f0827dedabbbaa"
+  },
+  "geo_area": "",
+  "tags": [],
+  "external_redirect": null
+ },
+ "26G126G": {
+  "uid": "d8f9801f0388cb28c0dd160dcd937544",
+  "code": "26G126G",
+  "name": "DEPENSER MOINS 26 - MIXTE",
+  "catch_phrase": "Préparatifs des fêtes",
+  "start_date": "2026-12-01T00:00:00Z",
+  "display_start_date": "2026-11-29T00:00:00Z",
+  "end_date": "2026-12-12T23:59:59Z",
+  "updatedDate": "2026-11-30T09:12:40Z",
+  "pageCount": "56",
+  "shop": {
+   "name": "SAINTE EULALIE",
+   "centrale": "SCASO",
+   "zone": "3",
+   "coords": {
+    "lat": "44.906420",
+    "long": "-0.489199"
+   },
+   "sue_url": "https://e.leclerc/mag/e-leclerc-sainte-eulalie",
+   "caterer_url": "",
+   "contact_info": {
+    "address": "AVENUE DE L'AQUITAINE CENTRE COMM. GRAND TOUR",
+    "city": "SAINTE EULALIE",
+    "country": "France",
+    "email": "romain.bazouin@scaso.fr, alexandra.garces@scaso.fr, damien.favre@scaso.fr, elodie.amilhat@scaso.fr, florian.chaput@scaso.fr",
+    "location_code": "33560",
+    "phone": "05.56.77.35.35"
+   },
+   "opening_hours": null
+  },
+  "exclusions": "",
+  "is_paf": false,
+  "show_paf": true,
+  "catalogVisibilityMax": false,
+  "show_zone": false,
+  "documentUid": "ea918db69d4475d7c403a04786ceca2b",
+  "background_url": "",
+  "trade_brands": [
+   {
+    "name": "LE GAULOIS",
+    "logo_url": "https://leclerc.solidwind.io/v2/datafiles/376cb9691b1793f930342ec12fa096e7",
+    "ban_url": "https://leclerc.solidwind.io/v2/datafiles/fdedbd9ac7743d93a343ec313057677a"
+   },
+   {
+    "name": "COUVENT DES VISITANDINES",
+    "logo_url": "https://leclerc.solidwind.io/v2/datafiles/49d6174f73e9aac6663bb7d332730b74",
+    "ban_url": "https://leclerc.solidwind.io/v2/datafiles/b8a81bf8546862d8b24094e4aa96e8fa"
+   },
+   {
+    "name": "BRAUN",
+    "logo_url": "https://leclerc.solidwind.io/v2/datafiles/66b4a0bc0c75ece9b36825f892f2f74e",
+    "ban_url": "https://leclerc.solidwind.io/v2/datafiles/e58af044f00791313dc98a78f5d0b2c2"
+   }
+  ],
+  "errata": [
+   {
+    "product_uid": "deefae390b6569a7a30516ff3ec7351f",
+    "file_url": "https://leclerc.solidwind.io/v2/datafiles/c7afa33aaca26513fba728dc183ba79f"
+   },
+   {
+    "product_uid": "dde3a88f0f0db6646ff03f03a9c61d37",
+    "file_url": "https://nos-catalogues-promos-v2.e.leclerc/media/336d34fc88fbe204534c8104d07f87a0"
+   },
+   {
+    "product_uid": "0bce231ee66924aed3b08afc163cc8d1",
+    "file_url": "https://leclerc.solidwind.io/v2/datafiles/5bd6ddd459d48a08a06d7be9f59f3dc0"
+   },
+   {
+    "product_uid": "92eae48828010e1ea7705eda1f37e9e4",
+    "file_url": "https://leclerc.solidwind.io/v2/datafiles/541b38fc8baa83e1c32680823f83b880"
+   },
+   {
+    "product_uid": "20d7f02d43ed2dcbd700ebc7c840ac20",
+    "file_url": "https://leclerc.solidwind.io/v2/datafiles/bd82dc88dbf9b0e270eb94d7323dee1d"
+   },
+   {
+    "product_uid": "e255a4d5ae3accedf95f2bd1f4a1b9cd",
+    "file_url": "https://leclerc.solidwind.io/v2/datafiles/1e0b5a507d55c04a96c5820979e354be"
+   }
+  ],
+  "activities": [
+   "101-1"
+  ],
+  "display_catalog": true,
+  "is_food": true,
+  "starting_date_from": false,
+  "theme": null,
+  "activity": null,
+  "geo_area": "",
+  "tags": [],
+  "external_redirect": null
+ }
+}

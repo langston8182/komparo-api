@@ -1,0 +1,906 @@
+# Contrat de Komparo API (OpenAPI 3.0). Source de vérité : ce fichier.
+# Après modification : npm run docs:openapi (régénère docs/openapi.json, servi par GET /v1/openapi.json).
+openapi: 3.0.3
+info:
+  title: Komparo API
+  version: 1.0.0
+  description: >-
+    Comparateur de prix alimentaires à la demande (V1). Magasins : OpenStreetMap. Prix : prospectus E.Leclerc du magasin
+    (produits des catalogues en cours, période de validité indiquée) et Open Prices (Open Food Facts, relevés
+    participatifs datés et vérifiables). Les Drive E.Leclerc, Carrefour et Super U bloquent l'accès automatisé (test du
+    2026-11-30) : leurs sources sont signalées UNAVAILABLE, jamais simulées.
+
+
+    Authentification : `Authorization: Bearer <jeton d'accès Cognito>` (sauf /v1/health et /v1/openapi.json). En stage
+    dev uniquement, l'en-tête `x-user-id` est accepté.
+
+
+    Chaque réponse porte un en-tête `x-correlation-id` (repris de la requête s'il est fourni).
+servers:
+  - url: https://{apiId}.execute-api.eu-west-3.amazonaws.com
+    variables:
+      apiId:
+        default: xxxxxxxxxx
+security:
+  - bearerAuth: []
+tags:
+  - name: Service
+  - name: Magasins
+  - name: Produits
+  - name: Préférences
+paths:
+  /v1/health:
+    get:
+      tags:
+        - Service
+      summary: Santé du service
+      security: []
+      responses:
+        '200':
+          description: Service opérationnel
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  status:
+                    type: string
+                    example: ok
+                  service:
+                    type: string
+                  time:
+                    type: string
+                    format: date-time
+  /v1/openapi.json:
+    get:
+      tags:
+        - Service
+      summary: Cette documentation
+      security: []
+      responses:
+        '200':
+          description: Spécification OpenAPI
+  /v1/sources:
+    get:
+      tags:
+        - Service
+      summary: Sources de prix et disponibilité
+      responses:
+        '200':
+          description: Sources
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  sources:
+                    type: array
+                    items:
+                      $ref: '#/components/schemas/Source'
+        '401':
+          description: Non authentifié
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+  /v1/stores:
+    get:
+      tags:
+        - Magasins
+      summary: Magasins à proximité
+      description: >-
+        Interroge OpenStreetMap (Nominatim) puis met la zone en cache (STORE_SEARCH_CACHE_DAYS, 7 jours par défaut). Les
+        magasins et leurs correspondances catalogue sont conservés dans MongoDB.
+      parameters:
+        - name: latitude
+          in: query
+          required: true
+          schema:
+            type: number
+            minimum: -90
+            maximum: 90
+          example: 48.897
+        - name: longitude
+          in: query
+          required: true
+          schema:
+            type: number
+            minimum: -180
+            maximum: 180
+          example: 2.325
+        - name: radiusKm
+          in: query
+          schema:
+            type: number
+            minimum: 0.5
+            maximum: 30
+            default: 10
+        - name: chains
+          in: query
+          description: Enseignes séparées par des virgules
+          schema:
+            type: string
+            default: leclerc,carrefour,superu
+          example: leclerc,carrefour,superu
+      responses:
+        '200':
+          description: Magasins triés par distance
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/StoreSearchResponse'
+        '400':
+          description: Paramètres invalides
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+        '401':
+          description: Non authentifié
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+        '503':
+          description: OpenStreetMap indisponible et aucune donnée en cache
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+  /v1/stores/{storeId}:
+    get:
+      tags:
+        - Magasins
+      summary: Détail d'un magasin
+      parameters:
+        - name: storeId
+          in: path
+          required: true
+          schema:
+            type: string
+            pattern: ^(leclerc|carrefour|superu)-[nwr]\d+$
+          example: leclerc-w74471994
+      responses:
+        '200':
+          description: Magasin
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Store'
+        '400':
+          description: Identifiant invalide
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+        '401':
+          description: Non authentifié
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+        '404':
+          description: Magasin inconnu
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+  /v1/products/compare:
+    post:
+      tags:
+        - Produits
+      summary: Comparer un produit dans plusieurs magasins
+      description: >-
+        1. Validation ; 2. sélection des collecteurs de chaque magasin ; 3. lecture du cache (sauf forceRefresh) ; 4.
+        collectes en parallèle (délai COLLECTOR_TIMEOUT_MS par source, 1 nouvelle tentative, échéance globale
+        COMPARISON_DEADLINE_MS) ; 5. normalisation ; 6. classement IDENTICAL/EQUIVALENT/SIMILAR/NOT_COMPARABLE ; 7. prix
+        normalisés (kg, L, unité) après réductions immédiates uniquement ; 8. tri ; 9. réponse avec état par source et
+        erreurs partielles. L'échec d'une source n'échoue pas la comparaison (`partial: true`).
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/CompareRequest'
+      responses:
+        '200':
+          description: Résultats (éventuellement partiels)
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/CompareResponse'
+        '400':
+          description: Requête invalide
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+        '401':
+          description: Non authentifié
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+        '404':
+          description: Aucun magasin connu (appeler GET /v1/stores d'abord)
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+        '413':
+          description: Corps trop volumineux
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+  /v1/preferences:
+    get:
+      tags:
+        - Préférences
+      summary: Préférences de l'utilisateur
+      responses:
+        '200':
+          description: Préférences (valeurs par défaut si absentes)
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Preferences'
+        '401':
+          description: Non authentifié
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+    put:
+      tags:
+        - Préférences
+      summary: Mise à jour partielle
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Preferences'
+      responses:
+        '200':
+          description: Préférences mises à jour
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Preferences'
+        '400':
+          description: Données invalides
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+        '401':
+          description: Non authentifié
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+components:
+  securitySchemes:
+    bearerAuth:
+      type: http
+      scheme: bearer
+      bearerFormat: JWT (jeton d'accès Cognito)
+  schemas:
+    Error:
+      type: object
+      required:
+        - message
+      properties:
+        message:
+          type: string
+        details:
+          description: Erreurs par champ pour les 400
+          nullable: true
+    ChainId:
+      type: string
+      enum:
+        - leclerc
+        - carrefour
+        - superu
+    CollectorId:
+      type: string
+      enum:
+        - open-prices
+        - leclerc-prospectus
+        - leclerc-drive
+        - carrefour-drive
+        - superu-drive
+    Source:
+      type: object
+      properties:
+        collector:
+          $ref: '#/components/schemas/CollectorId'
+        label:
+          type: string
+        kind:
+          type: string
+          enum:
+            - CROWDSOURCED
+            - MERCHANT_SITE
+        chains:
+          oneOf:
+            - type: string
+              enum:
+                - all
+            - type: array
+              items:
+                $ref: '#/components/schemas/ChainId'
+        status:
+          type: string
+          enum:
+            - AVAILABLE
+            - UNAVAILABLE
+        reason:
+          type: string
+          nullable: true
+        testedAt:
+          type: string
+          format: date
+          nullable: true
+    CatalogLink:
+      type: object
+      description: Correspondance magasin physique -> catalogue.
+      properties:
+        collector:
+          $ref: '#/components/schemas/CollectorId'
+        status:
+          type: string
+          enum:
+            - AVAILABLE
+            - UNAVAILABLE
+        mapping:
+          type: string
+          enum:
+            - EXACT
+            - SHARED
+            - INFERRED
+            - UNRESOLVED
+          description: >-
+            EXACT : même objet OSM ; SHARED : catalogue commun à plusieurs magasins ; INFERRED : identifiant déduit (non
+            vérifié) ; UNRESOLVED : non déterminé.
+        merchantId:
+          type: string
+          nullable: true
+        url:
+          type: string
+          nullable: true
+        reason:
+          type: string
+          nullable: true
+    Store:
+      type: object
+      properties:
+        storeId:
+          type: string
+          example: leclerc-w74471994
+        chain:
+          $ref: '#/components/schemas/ChainId'
+        chainLabel:
+          type: string
+        name:
+          type: string
+        format:
+          type: string
+          example: HYPER
+        address:
+          type: object
+          properties:
+            street:
+              type: string
+              nullable: true
+            postcode:
+              type: string
+              nullable: true
+            city:
+              type: string
+              nullable: true
+            display:
+              type: string
+              nullable: true
+        latitude:
+          type: number
+        longitude:
+          type: number
+        distanceKm:
+          type: number
+        website:
+          type: string
+          nullable: true
+        openingHours:
+          type: string
+          nullable: true
+        osm:
+          type: object
+          properties:
+            type:
+              type: string
+            id:
+              type: integer
+            url:
+              type: string
+        catalogs:
+          type: array
+          items:
+            $ref: '#/components/schemas/CatalogLink'
+        priceLookupAvailable:
+          type: boolean
+        source:
+          type: string
+        updatedAt:
+          type: string
+          format: date-time
+    StoreSearchResponse:
+      type: object
+      properties:
+        query:
+          type: object
+        count:
+          type: integer
+        fromCache:
+          type: boolean
+        truncated:
+          type: boolean
+        warnings:
+          type: array
+          items:
+            type: string
+        stores:
+          type: array
+          items:
+            $ref: '#/components/schemas/Store'
+        attribution:
+          type: string
+    SortBy:
+      type: string
+      enum:
+        - NORMALIZED_PRICE
+        - PACKAGE_PRICE
+        - MATCH
+        - PRICE_PER_KG
+        - PRICE_PER_LITER
+        - PRICE_PER_UNIT
+      default: NORMALIZED_PRICE
+      description: >-
+        PRICE_PER_* sont des alias de NORMALIZED_PRICE. Les paliers (identiques/équivalents, similaires, non
+        comparables) sont conservés ; le critère trie chaque palier. MATCH : score décroissant.
+    CompareRequest:
+      type: object
+      required:
+        - query
+        - storeIds
+      properties:
+        query:
+          type: string
+          minLength: 2
+          maxLength: 120
+          example: steak haché 5%
+          description: Texte libre ou code-barres EAN
+        storeIds:
+          type: array
+          minItems: 1
+          maxItems: 10
+          items:
+            type: string
+          example:
+            - leclerc-w74471994
+            - carrefour-n6738523599
+            - superu-n12158256751
+        sortBy:
+          $ref: '#/components/schemas/SortBy'
+        forceRefresh:
+          type: boolean
+          default: false
+        includeNotComparable:
+          type: boolean
+          default: false
+    Promotion:
+      type: object
+      properties:
+        type:
+          type: string
+          enum:
+            - PERCENT_OFF
+            - AMOUNT_OFF
+            - NEW_PRICE
+            - CONDITIONAL
+            - LOYALTY
+            - UNKNOWN
+        label:
+          type: string
+        percent:
+          type: number
+          nullable: true
+        amount:
+          type: number
+          nullable: true
+        promoPrice:
+          type: number
+          nullable: true
+        condition:
+          type: object
+          properties:
+            minQuantity:
+              type: integer
+              nullable: true
+            description:
+              type: string
+          nullable: true
+        loyaltyProgram:
+          type: string
+          nullable: true
+        validFrom:
+          type: string
+          format: date
+          nullable: true
+        validTo:
+          type: string
+          format: date
+          nullable: true
+        observedOn:
+          type: string
+          format: date
+          description: Date de constat quand la validité est inconnue
+          nullable: true
+        applied:
+          type: boolean
+        notAppliedReason:
+          type: string
+          enum:
+            - CONDITIONAL
+            - LOYALTY_REQUIRED
+            - NOT_STARTED
+            - EXPIRED
+            - UNKNOWN_TERMS
+            - INCONSISTENT
+            - NOT_CUMULATIVE
+            - VALIDITY_UNKNOWN
+          nullable: true
+    NormalizedPrice:
+      type: object
+      properties:
+        value:
+          type: number
+        measure:
+          type: string
+          enum:
+            - PER_KG
+            - PER_L
+            - PER_UNIT
+        label:
+          type: string
+          example: EUR/kg
+    Result:
+      type: object
+      properties:
+        rank:
+          type: integer
+        resultId:
+          type: string
+        storeId:
+          type: string
+        collector:
+          $ref: '#/components/schemas/CollectorId'
+        productId:
+          type: string
+        ean:
+          type: string
+          nullable: true
+        name:
+          type: string
+        brand:
+          type: string
+          nullable: true
+        description:
+          type: string
+          nullable: true
+        category:
+          type: string
+          nullable: true
+        attributes:
+          type: object
+          additionalProperties: true
+          example:
+            fatPercentage: 5
+            animal: beef
+        quantity:
+          type: number
+          nullable: true
+        unit:
+          type: string
+          enum:
+            - g
+            - ml
+            - unit
+          nullable: true
+        packCount:
+          type: integer
+          nullable: true
+        packaging:
+          type: string
+          nullable: true
+        price:
+          type: object
+          properties:
+            regular:
+              type: number
+            effective:
+              type: number
+              description: Après réductions immédiates valides uniquement
+            currency:
+              type: string
+            pricedBy:
+              type: string
+              enum:
+                - PACKAGE
+                - KILOGRAM
+                - LITER
+                - UNIT
+            normalized:
+              $ref: '#/components/schemas/NormalizedPrice'
+              nullable: true
+            regularNormalized:
+              $ref: '#/components/schemas/NormalizedPrice'
+              nullable: true
+        promotions:
+          type: array
+          items:
+            $ref: '#/components/schemas/Promotion'
+        match:
+          type: object
+          properties:
+            level:
+              type: string
+              enum:
+                - IDENTICAL
+                - EQUIVALENT
+                - SIMILAR
+                - NOT_COMPARABLE
+            score:
+              type: number
+            checked:
+              type: array
+              items:
+                type: string
+            mismatched:
+              type: array
+              items:
+                type: string
+            unknown:
+              type: array
+              items:
+                type: string
+            reason:
+              type: string
+        availability:
+          type: string
+          enum:
+            - IN_STOCK
+            - OUT_OF_STOCK
+            - UNKNOWN
+        productUrl:
+          type: string
+          nullable: true
+        imageUrl:
+          type: string
+          nullable: true
+        source:
+          type: object
+          properties:
+            name:
+              type: string
+            kind:
+              type: string
+            url:
+              type: string
+              description: Page de vérification du prix
+              nullable: true
+            observedAt:
+              type: string
+              format: date
+              nullable: true
+            proofType:
+              type: string
+              nullable: true
+              description: PRICE_TAG, RECEIPT (Open Prices) ou CATALOGUE (prospectus)
+            reference:
+              type: string
+            collectedAt:
+              type: string
+              format: date-time
+            ageDays:
+              type: integer
+              nullable: true
+            stale:
+              type: boolean
+            validFrom:
+              type: string
+              format: date
+              nullable: true
+              description: Début de validité du prix (prospectus)
+            validTo:
+              type: string
+              format: date
+              nullable: true
+              description: Fin de validité du prix (prospectus)
+    SourceReport:
+      type: object
+      properties:
+        storeId:
+          type: string
+        collector:
+          $ref: '#/components/schemas/CollectorId'
+        status:
+          type: string
+          enum:
+            - OK
+            - EMPTY
+            - UNAVAILABLE
+            - TIMEOUT
+            - ERROR
+        fromCache:
+          type: boolean
+        collectedAt:
+          type: string
+          format: date-time
+          nullable: true
+        durationMs:
+          type: integer
+        resultCount:
+          type: integer
+        message:
+          type: string
+          nullable: true
+    CompareResponse:
+      type: object
+      properties:
+        searchId:
+          type: string
+          format: uuid
+        generatedAt:
+          type: string
+          format: date-time
+        query:
+          type: object
+          properties:
+            raw:
+              type: string
+            normalized:
+              type: string
+            ean:
+              type: string
+              nullable: true
+            tokens:
+              type: array
+              items:
+                type: string
+            category:
+              type: object
+              properties:
+                id:
+                  type: string
+                label:
+                  type: string
+              nullable: true
+            attributes:
+              type: object
+            interpretedBy:
+              type: string
+              enum:
+                - RULES
+                - AI
+        sortBy:
+          type: string
+          enum:
+            - NORMALIZED_PRICE
+            - PACKAGE_PRICE
+            - MATCH
+        stores:
+          type: array
+          items:
+            $ref: '#/components/schemas/Store'
+        sources:
+          type: array
+          items:
+            $ref: '#/components/schemas/SourceReport'
+        results:
+          type: array
+          items:
+            $ref: '#/components/schemas/Result'
+        cheapest:
+          type: object
+          properties:
+            resultId:
+              type: string
+            storeId:
+              type: string
+            value:
+              type: number
+            measure:
+              type: string
+            criteria:
+              type: object
+            explanation:
+              type: string
+          nullable: true
+        identicalGroups:
+          type: array
+          items:
+            type: object
+            properties:
+              ean:
+                type: string
+              name:
+                type: string
+              resultIds:
+                type: array
+                items:
+                  type: string
+              storeIds:
+                type: array
+                items:
+                  type: string
+              minPrice:
+                type: number
+              maxPrice:
+                type: number
+        summary:
+          type: object
+          properties:
+            resultCount:
+              type: integer
+            equivalentCount:
+              type: integer
+            similarCount:
+              type: integer
+            notComparableExcluded:
+              type: integer
+        partial:
+          type: boolean
+        errors:
+          type: array
+          items:
+            type: object
+            properties:
+              storeId:
+                type: string
+              collector:
+                type: string
+                nullable: true
+              code:
+                type: string
+                enum:
+                  - UNKNOWN_STORE
+                  - UNAVAILABLE
+                  - TIMEOUT
+                  - ERROR
+              message:
+                type: string
+                nullable: true
+        limitations:
+          type: array
+          items:
+            type: string
+    Preferences:
+      type: object
+      properties:
+        chains:
+          type: array
+          items:
+            $ref: '#/components/schemas/ChainId'
+        radiusKm:
+          type: number
+          minimum: 1
+          maximum: 30
+        favoriteStoreIds:
+          type: array
+          maxItems: 50
+          items:
+            type: string
+        sortBy:
+          $ref: '#/components/schemas/SortBy'

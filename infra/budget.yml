@@ -1,0 +1,33 @@
+AWSTemplateFormatVersion: '2010-09-09'
+Description: >
+  Alerte budgétaire mensuelle (à déployer une fois par compte). Le budget porte sur tout le compte
+  (Komparo + autres projets) : un filtre par tag `project` nécessite d'activer ce tag de répartition
+  des coûts dans la console Billing. Notifie à 50 % et 100 % du réel, et à 100 % du prévisionnel.
+
+Parameters:
+  NotificationEmail:
+    Type: String
+    Description: Adresse recevant les alertes
+  MonthlyLimitUsd:
+    Type: Number
+    Default: 2
+    Description: Budget mensuel (USD, devise de facturation AWS)
+
+Resources:
+  KomparoBudget:
+    Type: AWS::Budgets::Budget
+    Properties:
+      Budget:
+        BudgetName: komparo-api-monthly
+        BudgetType: COST
+        TimeUnit: MONTHLY
+        BudgetLimit:
+          Amount: !Ref MonthlyLimitUsd
+          Unit: USD
+      NotificationsWithSubscribers:
+        - Notification: { NotificationType: ACTUAL, ComparisonOperator: GREATER_THAN, Threshold: 50, ThresholdType: PERCENTAGE }
+          Subscribers: [{ SubscriptionType: EMAIL, Address: !Ref NotificationEmail }]
+        - Notification: { NotificationType: ACTUAL, ComparisonOperator: GREATER_THAN, Threshold: 100, ThresholdType: PERCENTAGE }
+          Subscribers: [{ SubscriptionType: EMAIL, Address: !Ref NotificationEmail }]
+        - Notification: { NotificationType: FORECASTED, ComparisonOperator: GREATER_THAN, Threshold: 100, ThresholdType: PERCENTAGE }
+          Subscribers: [{ SubscriptionType: EMAIL, Address: !Ref NotificationEmail }]

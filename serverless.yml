@@ -1,0 +1,173 @@
+service: komparo-api
+
+frameworkVersion: '3'
+
+useDotenv: true
+
+# Serverless v3 ne connaît pas encore nodejs22.x dans son schéma (simple avertissement) ;
+# Lambda le prend en charge et nodejs20.x est en fin de vie depuis avril 2026.
+configValidationMode: warn
+
+provider:
+  name: aws
+  runtime: nodejs22.x
+  # Graviton : ~20 % moins cher que x86 à durée égale.
+  architecture: arm64
+  region: ${opt:region, 'eu-west-3'}
+  stage: ${opt:stage, 'dev'}
+  memorySize: 256
+  timeout: 10
+  # Rétention courte pour maîtriser le coût CloudWatch Logs.
+  logRetentionInDays: ${self:custom.logRetention.${sls:stage}, 7}
+  versionFunctions: false
+  stackTags:
+    project: komparo
+    STAGE: ${sls:stage}
+  environment:
+    STAGE: ${sls:stage}
+    MONGODB_URI: ${env:MONGODB_URI}
+    MONGODB_DB_NAME: ${env:MONGODB_DB_NAME, 'komparo'}
+    CONTACT_EMAIL: ${env:CONTACT_EMAIL, ''}
+    LOG_LEVEL: ${env:LOG_LEVEL, 'info'}
+    STORE_LOCATOR: ${env:STORE_LOCATOR, 'nominatim'}
+    SEARCH_CACHE_TTL_MINUTES: ${env:SEARCH_CACHE_TTL_MINUTES, '360'}
+    AI_PROVIDER: ${env:AI_PROVIDER, 'none'}
+    # L'en-tête x-user-id (identité factice) n'est accepté qu'en dev.
+    ALLOW_DEV_USER_HEADER: ${self:custom.devUserHeader.${sls:stage}, 'false'}
+    # Identifiants publics (non secrets) du pool Cognito créé par ce stack.
+    COGNITO_USER_POOL_ID: { Ref: CognitoUserPool }
+    COGNITO_CLIENT_ID: { Ref: CognitoUserPoolClient }
+  httpApi:
+    # Application Android uniquement : pas de CORS.
+    payload: '2.0'
+
+plugins:
+  - serverless-esbuild
+  - serverless-dotenv-plugin
+  - serverless-offline
+
+custom:
+  devUserHeader:
+    dev: 'true'
+  logRetention:
+    dev: 3
+    prod: 14
+  throttling:
+    rate: 5
+    burst: 10
+  esbuild:
+    bundle: true
+    minify: true
+    sourcemap: false
+    target: node22
+    platform: node
+    concurrency: 2
+    exclude:
+      - '@aws-sdk/*'
+
+functions:
+  health:
+    handler: src/handlers/health/get.handler
+    memorySize: 128
+    events:
+      - httpApi: { path: /v1/health, method: get }
+  openapi:
+    handler: src/handlers/docs/openapi.handler
+    memorySize: 128
+    events:
+      - httpApi: { path: /v1/openapi.json, method: get }
+  listSources:
+    handler: src/handlers/sources/list.handler
+    memorySize: 128
+    events:
+      - httpApi: { path: /v1/sources, method: get }
+
+  searchStores:
+    handler: src/handlers/stores/search.handler
+    timeout: 25
+    reservedConcurrency: 3
+    events:
+      - httpApi: { path: /v1/stores, method: get }
+  getStore:
+    handler: src/handlers/stores/getById.handler
+    events:
+      - httpApi: { path: '/v1/stores/{storeId}', method: get }
+
+  compareProducts:
+    handler: src/handlers/products/compare.handler
+    # < 30 s (limite d'intégration HTTP API) ; échéance interne COMPARISON_DEADLINE_MS = 20 s.
+    timeout: 28
+    reservedConcurrency: 5
+    events:
+      - httpApi: { path: /v1/products/compare, method: post }
+
+  getPreferences:
+    handler: src/handlers/preferences/get.handler
+    events:
+      - httpApi: { path: /v1/preferences, method: get }
+  updatePreferences:
+    handler: src/handlers/preferences/update.handler
+    events:
+      - httpApi: { path: /v1/preferences, method: put }
+
+resources:
+  Resources:
+    # Utilisateur unique : création par l'administrateur seulement, palier Cognito Lite (gratuit < 10 000 MAU).
+    CognitoUserPool:
+      Type: AWS::Cognito::UserPool
+      Properties:
+        UserPoolName: komparo-${sls:stage}
+        UserPoolTier: LITE
+        UsernameAttributes: [email]
+        AutoVerifiedAttributes: [email]
+        AdminCreateUserConfig:
+          AllowAdminCreateUserOnly: true
+        Policies:
+          PasswordPolicy:
+            MinimumLength: 12
+            RequireLowercase: true
+            RequireUppercase: true
+            RequireNumbers: true
+            RequireSymbols: false
+        AccountRecoverySetting:
+          RecoveryMechanisms:
+            - { Name: verified_email, Priority: 1 }
+    CognitoUserPoolClient:
+      Type: AWS::Cognito::UserPoolClient
+      Properties:
+        ClientName: komparo-android-${sls:stage}
+        UserPoolId: { Ref: CognitoUserPool }
+        GenerateSecret: false
+        ExplicitAuthFlows:
+          - ALLOW_USER_SRP_AUTH
+          - ALLOW_USER_PASSWORD_AUTH
+          - ALLOW_REFRESH_TOKEN_AUTH
+        PreventUserExistenceErrors: ENABLED
+        AccessTokenValidity: 1
+        IdTokenValidity: 1
+        RefreshTokenValidity: 30
+        TokenValidityUnits:
+          AccessToken: hours
+          IdToken: hours
+          RefreshToken: days
+  extensions:
+    # Limitation de débit globale de l'API (protège le budget et les sources externes).
+    HttpApiStage:
+      Properties:
+        DefaultRouteSettings:
+          ThrottlingRateLimit: ${self:custom.throttling.rate}
+          ThrottlingBurstLimit: ${self:custom.throttling.burst}
+  Outputs:
+    CognitoUserPoolId:
+      Value: { Ref: CognitoUserPool }
+    CognitoUserPoolClientId:
+      Value: { Ref: CognitoUserPoolClient }
+
+package:
+  individually: false
+  patterns:
+    - '!tests/**'
+    - '!scripts/**'
+    - '!docs/**'
+    - '!infra/**'
+    - '!README.md'
