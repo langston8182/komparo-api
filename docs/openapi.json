@@ -505,7 +505,7 @@
           "Tickets de caisse"
         ],
         "summary": "Lire un ticket (photo ou PDF) sans l'enregistrer",
-        "description": "Envoie le document à un modèle de vision Amazon Bedrock (Nova 2 Lite, profil d'inférence UE) qui en extrait le magasin, la date, le total et les lignes. Le document n'est jamais conservé. La sortie du modèle est contrôlée (lignes invalides écartées, date et total vérifiés) et `warnings` signale tout écart (ex. somme des lignes différente du total) : l'utilisateur doit vérifier et corriger avant d'enregistrer le ticket avec `POST /v1/receipts`. Limité à 15 analyses par jour et par utilisateur. Document : 3,5 Mo maximum.",
+        "description": "Envoie le document à un modèle de vision Amazon Bedrock (Claude Sonnet 4.6, profil d'inférence UE) qui en extrait le magasin, la date, le total et les lignes. Le document n'est jamais conservé. La sortie du modèle est contrôlée (lignes invalides écartées, date et total vérifiés) et `warnings` signale tout écart (ex. somme des lignes différente du total) : l'utilisateur doit vérifier et corriger avant d'enregistrer le ticket avec `POST /v1/receipts`. Limité à 15 analyses par jour et par utilisateur. Document : 3,5 Mo maximum.",
         "requestBody": {
           "required": true,
           "content": {

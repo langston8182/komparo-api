@@ -32,7 +32,7 @@ provider:
     STORE_LOCATOR: ${env:STORE_LOCATOR, 'nominatim'}
     SEARCH_CACHE_TTL_MINUTES: ${env:SEARCH_CACHE_TTL_MINUTES, '360'}
     AI_PROVIDER: ${env:AI_PROVIDER, 'none'}
-    BEDROCK_MODEL_ID: ${env:BEDROCK_MODEL_ID, 'eu.amazon.nova-2-lite-v1:0'}
+    BEDROCK_MODEL_ID: ${env:BEDROCK_MODEL_ID, 'eu.anthropic.claude-sonnet-4-6'}
     RECEIPT_ANALYSES_PER_DAY: ${env:RECEIPT_ANALYSES_PER_DAY, '15'}
     # L'en-tête x-user-id (identité factice) n'est accepté qu'en dev.
     ALLOW_DEV_USER_HEADER: ${self:custom.devUserHeader.${sls:stage}, 'false'}
@@ -44,7 +44,7 @@ provider:
   httpApi:
     # Application Android uniquement : pas de CORS.
     payload: '2.0'
-  # Lecture des tickets : seul le modèle Nova 2 Lite (profil d'inférence UE) peut être invoqué.
+  # Lecture des tickets : seuls Claude Sonnet 4.6 (modèle retenu) et Nova 2 Lite (repli) peuvent être invoqués, via leurs profils d'inférence UE.
   iam:
     role:
       statements:
@@ -52,6 +52,8 @@ provider:
           Action:
             - bedrock:InvokeModel
           Resource:
+            - arn:aws:bedrock:*:${aws:accountId}:inference-profile/eu.anthropic.claude-sonnet-4-6
+            - arn:aws:bedrock:*::foundation-model/anthropic.claude-sonnet-4-6
             - arn:aws:bedrock:*:${aws:accountId}:inference-profile/eu.amazon.nova-2-lite-v1:0
             - arn:aws:bedrock:*::foundation-model/amazon.nova-2-lite-v1:0
 

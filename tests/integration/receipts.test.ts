@@ -17,9 +17,11 @@ class FakeReader implements ReceiptReader {
   readonly id = 'fake';
   calls = 0;
   fail = false;
+  queue: unknown[] = [];
   async read() {
     this.calls++;
     if (this.fail) throw new Error('Bedrock indisponible');
+    if (this.queue.length) return this.queue.shift();
     return {
       merchant: 'E.Leclerc',
       date: '2026-11-28',
@@ -58,6 +60,7 @@ beforeEach(async () => {
   });
   reader.calls = 0;
   reader.fail = false;
+  reader.queue = [];
   delete process.env.RECEIPT_ANALYSES_PER_DAY;
 });
 
@@ -110,6 +113,48 @@ describe('POST /v1/receipts/analyze', () => {
     expect(third.statusCode).toBe(429);
     expect(reader.calls).toBe(2);
     expect((await analyze(buildEvent({ userId: 'user-2', body: analyzeBody() }))).statusCode).toBe(200);
+  });
+
+  const ticket = (lines: number[], total: number) => ({ date: '2026-11-28', total, lines: lines.map((t, i) => ({ label: `Produit ${i} 1 kg`, quantity: 1, total: t })) });
+
+  it('relit le ticket une fois si la somme ne retombe pas sur le total, et garde la lecture la plus cohérente', async () => {
+    reader.queue = [ticket([1, 2], 6), ticket([1, 2, 3], 6)];
+    const res = await analyze(buildEvent({ body: analyzeBody() }));
+    expect(reader.calls).toBe(2);
+    expect(json(res)).toMatchObject({ sumOfLines: 6, warnings: [] });
+    expect(json(res).lines).toHaveLength(3);
+  });
+
+  it('garde la première lecture si la seconde est pire, et signale l’écart', async () => {
+    reader.queue = [ticket([1, 2, 2.5], 6), ticket([1], 6)];
+    const res = await analyze(buildEvent({ body: analyzeBody() }));
+    expect(reader.calls).toBe(2);
+    expect(json(res).lines).toHaveLength(3);
+    expect(json(res).warnings.join(' ')).toMatch(/somme des lignes/);
+  });
+
+  it('ne relit pas un ticket cohérent, et garde la première lecture si la relecture échoue', async () => {
+    reader.queue = [ticket([1, 2, 3], 6)];
+    await analyze(buildEvent({ body: analyzeBody() }));
+    expect(reader.calls).toBe(1);
+
+    reader.calls = 0;
+    reader.queue = [ticket([1, 2], 6)];
+    const failing = new (class extends FakeReader {
+      override async read() {
+        this.calls++;
+        if (this.calls > 1) throw new Error('timeout');
+        return ticket([1, 2], 6);
+      }
+    })();
+    setReceiptReader(failing);
+    try {
+      const res = await analyze(buildEvent({ body: analyzeBody() }));
+      expect(res.statusCode).toBe(200);
+      expect(json(res).lines).toHaveLength(2);
+    } finally {
+      setReceiptReader(reader);
+    }
   });
 
   it('répond 502 si le modèle échoue, sans détail interne', async () => {

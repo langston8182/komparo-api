@@ -12,6 +12,12 @@ export const MAX_DOCUMENT_BYTES = 3_500_000;
 export const MAX_ANALYZE_BODY_BYTES = 5_000_000;
 const MIME_TYPES: ReceiptMime[] = ['image/jpeg', 'image/png', 'image/webp', 'application/pdf'];
 const READ_TIMEOUT_MS = 24_000;
+const SUM_TOLERANCE_EUR = 0.05;
+
+/** Écart entre la somme des lignes et le total du ticket (0 si le total est inconnu : rien à comparer). */
+function gap(a: ReceiptAnalysis): number {
+  return a.total === null || !a.lines.length ? 0 : Math.abs(a.sumOfLines - a.total);
+}
 
 function startsWith(bytes: Buffer, signature: number[], offset = 0): boolean {
   return signature.every((b, i) => bytes[offset + i] === b);
@@ -65,14 +71,28 @@ export async function analyzeReceipt(
 ): Promise<ReceiptAnalysis & { reader: string }> {
   await consumeDailyQuota(userId, now);
   const reader = getReceiptReader();
-  let raw: unknown;
+  // Une seule échéance pour les deux lectures possibles : la Lambda ne dépasse pas ses 28 s.
+  const signal = AbortSignal.timeout(READ_TIMEOUT_MS);
+  const attempt = async () => sanitizeAnalysis(await reader.read(doc, signal), now);
+
+  let analysis: ReceiptAnalysis;
   try {
-    raw = await reader.read(doc, AbortSignal.timeout(READ_TIMEOUT_MS));
+    analysis = await attempt();
   } catch (err: any) {
     log.error('receipt.read_failed', { reader: reader.id, name: err?.name, message: err?.message });
     throw new HttpError(502, 'Lecture du ticket impossible pour le moment : réessayer ou saisir les lignes à la main');
   }
-  const analysis = sanitizeAnalysis(raw, now);
+  // Le modèle n'est pas parfaitement reproductible : si la somme des lignes ne retombe pas sur le total, une seconde lecture
+  // retrouve souvent la ligne manquante. On garde la lecture la plus cohérente ; l'écart restant est signalé à l'utilisateur.
+  if (gap(analysis) > SUM_TOLERANCE_EUR) {
+    try {
+      const second = await attempt();
+      if (gap(second) < gap(analysis)) analysis = second;
+      log.info('receipt.reread', { gapAfter: gap(analysis) });
+    } catch (err: any) {
+      log.warn('receipt.reread_failed', { name: err?.name, message: err?.message });
+    }
+  }
   log.info('receipt.analyzed', { reader: reader.id, lines: analysis.lines.length, warnings: analysis.warnings.length });
   return { ...analysis, reader: reader.id };
 }

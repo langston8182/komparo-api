@@ -40,7 +40,7 @@ export const config = {
     return int('STALE_PRICE_DAYS', 90, 1, 3650);
   },
   get bedrockModelId(): string {
-    return process.env.BEDROCK_MODEL_ID || 'eu.amazon.nova-2-lite-v1:0';
+    return process.env.BEDROCK_MODEL_ID || 'eu.anthropic.claude-sonnet-4-6';
   },
   get bedrockRegion(): string {
     return process.env.BEDROCK_REGION || process.env.AWS_REGION || 'eu-west-3';
