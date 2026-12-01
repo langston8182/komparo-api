@@ -59,8 +59,8 @@ custom:
       userPoolId: eu-west-3_uf1S5Ait8
       clientId: 7vppie98ppk5gc42fqabl92lhl
     prod:
-      userPoolId: ''
-      clientId: ''
+      userPoolId: eu-west-3_fkue7Shs5
+      clientId: 3qk7j8b3ehbbgjjo5gfvc43qol
   throttling:
     rate: 5
     burst: 10
